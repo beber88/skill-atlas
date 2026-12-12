@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Lead Magnet Fit"
+  short_description: "Create a useful resource that earns a qualified next conversation."
+  default_prompt: "Use $atlas-lead-magnet-fit for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

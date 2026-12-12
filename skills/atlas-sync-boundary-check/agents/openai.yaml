@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Sync Boundary Check"
+  short_description: "Set up synchronization without mixing accounts or data scopes."
+  default_prompt: "Use $atlas-sync-boundary-check for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

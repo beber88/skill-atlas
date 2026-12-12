@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-structured-data-check",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me make structured data match what the page actually says.",
+      "expected_artifact": "A JSON-LD block and validation checklist",
+      "checks": [
+        "Do not invent ratings, prices, availability, or reviews",
+        "Do not promise a rich result",
+        "Escape embedded data safely"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A database schema migration",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me make structured data match what the page actually says. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me make structured data match what the page actually says. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

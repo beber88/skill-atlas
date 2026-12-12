@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-project-story-film",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me turn a real project into a short, evidence-backed showcase.",
+      "expected_artifact": "A showcase storyboard or rendered video when tooling is available",
+      "checks": [
+        "Do not fabricate product behavior",
+        "Do not expose private screens or records",
+        "A storyboard is not a rendered video"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A corporate history film unrelated to a working project",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me turn a real project into a short, evidence-backed showcase. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me turn a real project into a short, evidence-backed showcase. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

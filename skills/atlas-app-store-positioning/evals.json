@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-app-store-positioning",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me build an app-store page around a clear discovery promise.",
+      "expected_artifact": "A localized listing package and measurement brief",
+      "checks": [
+        "Do not invent app ratings or capabilities",
+        "Verify store character limits",
+        "Distinguish search visibility from install quality"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A web landing page with no app-store context",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me build an app-store page around a clear discovery promise. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me build an app-store page around a clear discovery promise. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

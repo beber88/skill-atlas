@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Project Ledger Es"
+  short_description: "Keep a resumable project plan in Spanish."
+  default_prompt: "Use $atlas-project-ledger-es for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

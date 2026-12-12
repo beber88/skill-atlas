@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-timely-prompt",
+  "title": "Timely Prompt",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Use an interruptive prompt only when its timing earns the interruption.",
+  "trigger": "The user asks for a popup, banner, modal, or capture prompt.",
+  "output": "A prompt specification with targeting and accessibility checks",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "ab709656b4b7de45ef7981a9d5e09f626093eaf408148a115c265a2e1d0c5e87",
+    "SKILL.md": "006b6efe0d054c5e42e125e22cd2afdbc2d68b4e29a8e63bfda0419a983f8d00",
+    "agents/openai.yaml": "eb5f18871fe4b5c294bd06ed77acc393fc95f0a77254eb035a1e24676abbd25f",
+    "evals.json": "200d459eb09689baf9d0ba707cf1665ba34bf07885894b003f20dee796c1b054"
+  }
+}

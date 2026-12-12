@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-answer-discovery",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me make source-backed content easier to cite in AI answers.",
+      "expected_artifact": "An answer-discovery audit and edit backlog",
+      "checks": [
+        "Do not promise inclusion or ranking",
+        "Do not fabricate citation measurements",
+        "Verify platform guidance when making crawler changes"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A traditional keyword-only ranking report",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me make source-backed content easier to cite in AI answers. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me make source-backed content easier to cite in AI answers. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

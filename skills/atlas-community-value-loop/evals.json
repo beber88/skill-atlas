@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-community-value-loop",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me build community participation around a useful recurring exchange.",
+      "expected_artifact": "A community operating plan with a first-month cadence",
+      "checks": [
+        "Do not invent member testimonials",
+        "Respect the community's promotion rules",
+        "Keep moderation decisions tied to documented conduct"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A one-way social posting calendar",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me build community participation around a useful recurring exchange. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me build community participation around a useful recurring exchange. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Internal Decision Note"
+  short_description: "Write internal communication that makes the decision and next action clear."
+  default_prompt: "Use $atlas-internal-decision-note for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

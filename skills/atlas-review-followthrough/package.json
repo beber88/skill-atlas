@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-review-followthrough",
+  "title": "Review Followthrough",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Follow an authorized review cycle until its real stopping condition.",
+  "trigger": "The user asks to watch a PR or review cycle to readiness.",
+  "output": "A current review status with verified readiness evidence",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "3a3793af952384d76423ff9918270dfc0556dcc8dc4d94df53cb6d3fff79d839",
+    "SKILL.md": "cc1988d9581a9fe9dbaf7c6f6cf65b814743deea8f262f23ca71108b61b03617",
+    "agents/openai.yaml": "003b3a9855822fb8e6e370e84ab32e35899b19c2b6aaa960d5c381ce60f1cfac",
+    "evals.json": "64ebcb730d1d929986643b6cf6c86e5a8dbc2b52fb68470226ad9f2a088d06ba"
+  }
+}

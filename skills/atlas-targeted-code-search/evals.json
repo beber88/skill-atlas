@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-targeted-code-search",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me find the owning code with a narrow, evidence-driven search.",
+      "expected_artifact": "A focused code answer with exact file references",
+      "checks": [
+        "Do not read the whole repository by default",
+        "Do not treat a text match as behavioral proof",
+        "Respect ignored and secret-bearing paths"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A request for a complete repository architecture study",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me find the owning code with a narrow, evidence-driven search. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me find the owning code with a narrow, evidence-driven search. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

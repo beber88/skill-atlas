@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Artifact Theme"
+  short_description: "Give related artifacts a consistent visual theme."
+  default_prompt: "Use $atlas-artifact-theme for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

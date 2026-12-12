@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-channel-credit-map",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me explain channel contribution without pretending attribution is causality.",
+      "expected_artifact": "An attribution map with model limits and decision use",
+      "checks": [
+        "Do not add overlapping platform conversions",
+        "Preserve consent and identity boundaries",
+        "Separate measured lift from assigned credit"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A basic event naming plan",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me explain channel contribution without pretending attribution is causality. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me explain channel contribution without pretending attribution is causality. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

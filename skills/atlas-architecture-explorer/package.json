@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-architecture-explorer",
+  "title": "Architecture Explorer",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Turn an architecture map into a useful exploration interface.",
+  "trigger": "The user wants to view or build an interactive repository map.",
+  "output": "A usable map viewer or a clear viewer specification",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "8606bef18875d731b615df41a0057e6b44be2401449a26d967ca3fe4c0f2364f",
+    "SKILL.md": "0aea5d0e1e99b9886c40c021a74c96ad7681d3b40fe4dd9d728226d215dde941",
+    "agents/openai.yaml": "fd053a12fabb6ecb139e9556f8e0201891959e25e5e23c00956e19daf28773ec",
+    "evals.json": "e541a83717dbe7aba124552d559f8457dfbec4493c3d26a82f940a93fa858bea"
+  }
+}

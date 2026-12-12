@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-earned-link-plan",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me find reasons another site would genuinely reference your work.",
+      "expected_artifact": "An asset-led link plan and sourced outreach shortlist",
+      "checks": [
+        "Do not buy undisclosed links or fabricate relationships",
+        "Do not spam unrelated sites",
+        "Do not promise search ranking gains"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Submitting standard business details to directories",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me find reasons another site would genuinely reference your work. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me find reasons another site would genuinely reference your work. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

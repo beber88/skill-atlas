@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Visual Composition"
+  short_description: "Create a static visual with a clear focal point and export target."
+  default_prompt: "Use $atlas-visual-composition for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

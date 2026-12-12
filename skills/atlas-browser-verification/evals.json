@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-browser-verification",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תבדוק בדפדפן שתהליך ההרשמה עובד",
+      "expected_artifact": "A browser verification receipt with reproduction steps",
+      "checks": [
+        "Do not submit external forms or purchases without authorization",
+        "Do not claim unseen viewports passed",
+        "Do not confuse a local build with production"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A code-only review with no browser behavior to verify",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תבדוק בדפדפן שתהליך ההרשמה עובד Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תבדוק בדפדפן שתהליך ההרשמה עובד The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

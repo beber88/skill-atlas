@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Domain Language Map"
+  short_description: "Make the business concepts in a codebase explicit."
+  default_prompt: "Use $atlas-domain-language-map for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

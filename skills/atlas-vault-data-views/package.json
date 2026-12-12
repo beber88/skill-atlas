@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-vault-data-views",
+  "title": "Vault Data Views",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Build useful Obsidian Bases views from real note properties.",
+  "trigger": "The user wants a filtered, sorted, or calculated Bases view.",
+  "output": "A base definition with a worked property example",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "ccf733ef86094c52c587375877c7a0e9230813543df2587e6ed4f6aab60bf0d7",
+    "SKILL.md": "9bb02a747f118eabdbbbed9293129b42375a76ee8b6b22ecaecbb2ae42132133",
+    "agents/openai.yaml": "928b8cc85b9afe801483d21f9509de897202a768612bb675d015b6eba3560839",
+    "evals.json": "c1e8f9256dca8dc9ae35d8a6d9339a8c75e244bf1c2fbcc19d835b309321622b"
+  }
+}

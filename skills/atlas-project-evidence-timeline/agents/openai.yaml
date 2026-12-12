@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Project Evidence Timeline"
+  short_description: "Reconstruct a project's story without smoothing over uncertainty."
+  default_prompt: "Use $atlas-project-evidence-timeline for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-memory-policy-check",
+  "title": "Memory Policy Check",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Check a derived memory view against its declared boundaries.",
+  "trigger": "The user requests alignment or consistency review of a memory cache.",
+  "output": "A memory consistency report and correction plan",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "1b9cac60cbb018f8549ed82314072b90c01e3734f99ed5307f962daa4dc1f356",
+    "SKILL.md": "67e324017f4157003872a9d1ae99b168b39619698e46f00afc2a34c4999c970d",
+    "agents/openai.yaml": "048b7ee4ad58e67e9eb0623b6cff2083de7aef850f42fe205af85c307a4583f8",
+    "evals.json": "67a56e481e3ecd8a511430359fa331a5c6be4ceeb563ca3680e8ce898eec2369"
+  }
+}

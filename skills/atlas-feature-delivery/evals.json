@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-feature-delivery",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me deliver a scoped software change with evidence that it works.",
+      "expected_artifact": "A reviewable change with validation evidence",
+      "checks": [
+        "Do not claim production behavior from local tests",
+        "Do not expand into unrelated refactors",
+        "Use the host's approval rules for external changes"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Writing a plan without implementation",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me deliver a scoped software change with evidence that it works. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me deliver a scoped software change with evidence that it works. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

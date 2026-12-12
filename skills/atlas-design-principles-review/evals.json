@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-design-principles-review",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me review design quality through concrete user and product consequences.",
+      "expected_artifact": "A prioritized design review",
+      "checks": [
+        "Do not mistake personal taste for a usability defect",
+        "Preserve brand intent",
+        "Do not claim user research was conducted"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A request to implement an already approved layout",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me review design quality through concrete user and product consequences. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me review design quality through concrete user and product consequences. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

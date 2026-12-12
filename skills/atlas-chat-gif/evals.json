@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-chat-gif",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me make a small readable animation for chat.",
+      "expected_artifact": "A usable animated GIF with export details",
+      "checks": [
+        "Verify current platform size constraints",
+        "Do not claim animation from a still preview",
+        "Use authorized visual assets"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A long video with narration",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me make a small readable animation for chat. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me make a small readable animation for chat. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

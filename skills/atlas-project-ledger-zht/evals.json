@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-project-ledger-zht",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me keep a resumable project plan in Traditional Chinese.",
+      "expected_artifact": "A Traditional Chinese ledger with task, findings, and progress files",
+      "checks": [
+        "Do not write to global memory without instruction",
+        "Do not mark unverified work complete",
+        "Keep dates and owners explicit"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A one-step question that needs no persistent plan",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me keep a resumable project plan in Traditional Chinese. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me keep a resumable project plan in Traditional Chinese. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

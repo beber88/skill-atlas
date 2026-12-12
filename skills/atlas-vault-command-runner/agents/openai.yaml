@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Vault Command Runner"
+  short_description: "Make precise Obsidian CLI changes with verified targets."
+  default_prompt: "Use $atlas-vault-command-runner for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

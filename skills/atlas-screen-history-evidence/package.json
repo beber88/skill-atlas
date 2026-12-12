@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-screen-history-evidence",
+  "title": "Screen History Evidence",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Answer a screen-history question from a bounded authorized time window.",
+  "trigger": "The user explicitly asks to search recorded screen or audio history.",
+  "output": "A bounded history answer with timestamps",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "f0165d84942419b229d2913374b766df63548bb7457ab06a48ffbd8139d813bb",
+    "SKILL.md": "e5b41d524db393cddb8a8abe446dccc2b9ab73f83099ea80106e27bcf9e310f1",
+    "agents/openai.yaml": "e053323976266912ba1352b638de6ac65887fa4451bf87c6843a31bd126f5699",
+    "evals.json": "586a6d8a2103454dc85a2b7622bd7bfbeab64f53d1ba43c85f333b37f622db13"
+  }
+}

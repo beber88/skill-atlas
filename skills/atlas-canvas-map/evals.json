@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-canvas-map",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me turn connected ideas into a valid editable canvas.",
+      "expected_artifact": "An editable canvas file and a short navigation guide",
+      "checks": [
+        "Use the actual canvas schema",
+        "Do not invent a file target that was not supplied",
+        "Preserve IDs when editing"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A database view or ordinary prose summary",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me turn connected ideas into a valid editable canvas. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me turn connected ideas into a valid editable canvas. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

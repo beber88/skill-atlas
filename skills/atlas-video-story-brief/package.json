@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-video-story-brief",
+  "title": "Video Story Brief",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Turn one audience insight into a producible video story.",
+  "trigger": "The user needs a video concept, script, or production brief.",
+  "output": "A video script with shot and asset lists",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "51664f7f6d0289b33ae03ec75eb9582754da8ef689bfc12581a055fe614b5856",
+    "SKILL.md": "930f0eb4008867d6d68105e0d9e72b616d17254fe5a22380951da8531cce48ef",
+    "agents/openai.yaml": "f73a53b5297bfe6dad8afe387b7d7c7d406fb9a1636be6733321b27f14215552",
+    "evals.json": "4b6b521a3c2489a417fe183907bf29c33d2409f7d2e53419fa5e43abeb64f3f7"
+  }
+}

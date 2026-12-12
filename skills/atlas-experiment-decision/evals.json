@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-experiment-decision",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me design an experiment that can change a decision.",
+      "expected_artifact": "An experiment brief or evidence-limited decision memo",
+      "checks": [
+        "Do not call a noisy result a win",
+        "Separate exploratory segments from planned analysis",
+        "Check sample-ratio mismatch and time effects"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A general marketing brainstorm without an experiment",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me design an experiment that can change a decision. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me design an experiment that can change a decision. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

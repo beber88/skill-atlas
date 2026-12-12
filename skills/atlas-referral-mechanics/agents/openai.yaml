@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Referral Mechanics"
+  short_description: "Design a referral program that rewards real customer value."
+  default_prompt: "Use $atlas-referral-mechanics for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

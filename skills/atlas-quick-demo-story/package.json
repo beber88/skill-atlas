@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-quick-demo-story",
+  "title": "Quick Demo Story",
+  "version": "0.1.0-alpha.1",
+  "category": "Media",
+  "description": "Make a short product demo around one action and one result.",
+  "trigger": "The user wants a lean demo video with minimal production overhead.",
+  "output": "A concise demo storyboard or verified export",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "cb8bbfb079ec3589670b6950a50683b3706a2064ec918b5ce250e22ab820f805",
+    "SKILL.md": "6cbaebee3fe3539bb881db35c30729329305108c2be88f01e0a44de7dd8467e0",
+    "agents/openai.yaml": "d345e12cd709ef6838602d461514aef631068f3d3412a7d863321ee5b184524e",
+    "evals.json": "dade76dc7d4e70e76afb89839f984c2061f80ec8716ce818fa5465e88d091a80"
+  }
+}

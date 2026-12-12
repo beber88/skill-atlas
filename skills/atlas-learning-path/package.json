@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-learning-path",
+  "title": "Learning Path",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Find a learning path that matches the user's actual task.",
+  "trigger": "The user asks how to learn a tool, product, or technical capability.",
+  "output": "A current learning path with source links and exercises",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "ba7f731a9b0120c55014f6787b598e735aed97c4c4cfab7bc6df1809efeace05",
+    "SKILL.md": "f01a943461c4627305668a35d5ada1328002e91503fefc1ba1edab6f0996b093",
+    "agents/openai.yaml": "39919ee0dff012e24c64ca490696e6a97f4c0c64b1d58df18a0828dbd278aaac",
+    "evals.json": "6199592e16ff0fc23f37efd5eb25e3c45f36cf8dc05dfc9b8d93f60d0f11472f"
+  }
+}

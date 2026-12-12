@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-market-gap-map",
+  "title": "Market Gap Map",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Map the alternatives a buyer actually considers.",
+  "trigger": "The user wants a competitor landscape or market gap analysis.",
+  "output": "A buyer-centered alternatives map and testable positioning hypothesis",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "410b070f4cac4232fdae0cb42d14bc294344fb2fa83db9398d0a42777d6da3be",
+    "SKILL.md": "851c6257f2f5a46be36d8e578a0f2ae85c1c7caf0cfdbabd31fc79276b57cf7b",
+    "agents/openai.yaml": "1401718434c92c07426f14d74306369814bf60d12878a81e0f8ce5389446eda3",
+    "evals.json": "0bf8b2e400e060490d419b68b3d5d8bc58c1c00f2d3513718be2eeb5ed11070a"
+  }
+}

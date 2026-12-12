@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-artifact-theme",
+  "title": "Artifact Theme",
+  "version": "0.1.0-alpha.1",
+  "category": "Design",
+  "description": "Give related artifacts a consistent visual theme.",
+  "trigger": "The user wants a shared theme applied to slides, documents, pages, or reports.",
+  "output": "A theme specification and applied artifact sample",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "d46b23ecb6cccedc36da547546cdf92f833fa5605cb8001874085d471ad924fb",
+    "SKILL.md": "0b463473983de17cde7b4ca3392afe3c6e95710dd5c1ab766902bb0f2eb8213e",
+    "agents/openai.yaml": "ab5abfd5ecb808f84eddec77eae2a290f83dd2354647e909c9e1919aae7ab573",
+    "evals.json": "a4131535097222093c76e240b7e4e4b6cd35ce69518923d9761e2e70b7024cdf"
+  }
+}

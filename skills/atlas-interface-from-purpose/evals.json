@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-interface-from-purpose",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me build a distinctive interface from the product's purpose and user action.",
+      "expected_artifact": "A working interface with a coherent visual rationale",
+      "checks": [
+        "Do not substitute decorative effects for hierarchy",
+        "Do not claim responsive behavior without checking",
+        "Keep implementation details out of customer flows"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A narrowly scoped bug fix with no design decision",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me build a distinctive interface from the product's purpose and user action. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me build a distinctive interface from the product's purpose and user action. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

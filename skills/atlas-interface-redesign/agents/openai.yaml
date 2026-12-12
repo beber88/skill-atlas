@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Interface Redesign"
+  short_description: "Give an existing interface a deliberate visual hierarchy."
+  default_prompt: "Use $atlas-interface-redesign for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

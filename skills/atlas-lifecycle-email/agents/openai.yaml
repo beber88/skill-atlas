@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Lifecycle Email"
+  short_description: "Connect lifecycle messages to the next useful customer action."
+  default_prompt: "Use $atlas-lifecycle-email for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

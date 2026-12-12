@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-video-story-brief",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me turn one audience insight into a producible video story.",
+      "expected_artifact": "A video script with shot and asset lists",
+      "checks": [
+        "Do not claim footage exists when it is planned",
+        "Use authorized audio and imagery",
+        "Check captions and accessible viewing"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A request to generate a static promotional image",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me turn one audience insight into a producible video story. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me turn one audience insight into a producible video story. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

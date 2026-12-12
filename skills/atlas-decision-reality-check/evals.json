@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-decision-reality-check",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me add a useful reality check when an actionable answer depends on a weak assumption.",
+      "expected_artifact": "A complete answer with a brief proportionate reality check",
+      "checks": [
+        "Do not append generic disclaimers",
+        "Do not undermine well-supported work with hypothetical risks",
+        "Do not create a new approval flow"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A simple factual answer or routine reversible edit",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me add a useful reality check when an actionable answer depends on a weak assumption. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me add a useful reality check when an actionable answer depends on a weak assumption. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-word-workbench",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תיצור מסמך וורד מעוצב מהתוכן הזה",
+      "expected_artifact": "A usable Word file and a short verification note",
+      "checks": [
+        "Do not claim tracked changes were preserved without checking",
+        "Do not lose headers, footers, or document relationships",
+        "Keep supplied sources unchanged"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A plain-text draft with no Word file requirement",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תיצור מסמך וורד מעוצב מהתוכן הזה Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תיצור מסמך וורד מעוצב מהתוכן הזה The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

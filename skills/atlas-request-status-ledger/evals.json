@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-request-status-ledger",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me show progress against the user's outcomes rather than tool activity.",
+      "expected_artifact": "A concise outcome-status report with receipts",
+      "checks": [
+        "Do not label a draft as published",
+        "Do not infer inactivity from missing logs",
+        "Keep separate projects and source boundaries intact"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A cost or token-usage report",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me show progress against the user's outcomes rather than tool activity. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me show progress against the user's outcomes rather than tool activity. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Vault Sync Check"
+  short_description: "Diagnose a headless vault workflow without conflating local and synced state."
+  default_prompt: "Use $atlas-vault-sync-check for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

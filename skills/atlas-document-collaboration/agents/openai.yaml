@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Document Collaboration"
+  short_description: "Coauthor a document around the reader's decision and evidence needs."
+  default_prompt: "Use $atlas-document-collaboration for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

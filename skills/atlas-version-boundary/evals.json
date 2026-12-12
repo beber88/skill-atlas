@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-version-boundary",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me choose a version change from the project's real compatibility contract.",
+      "expected_artifact": "A consistent version change with rationale",
+      "checks": [
+        "Do not assume every project uses semantic versioning",
+        "Do not publish a tag without authorization",
+        "Do not bump unrelated dependencies"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A deployment with no requested version change",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me choose a version change from the project's real compatibility contract. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me choose a version change from the project's real compatibility contract. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-spreadsheet-workbench",
+  "title": "Spreadsheet Workbench",
+  "version": "0.1.0-alpha.1",
+  "category": "Documents",
+  "description": "Make spreadsheets whose formulas, data meaning, and layout can be checked.",
+  "trigger": "The user needs spreadsheet creation, analysis, editing, or repair.",
+  "output": "A usable workbook with calculation checks and assumption notes",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "480faa8fe8ec4a968c72d1e56d77fc91321b32dd9fcd8f579f80932162bd4be6",
+    "SKILL.md": "c5e0019e9a8aef0308c1c1b84fdb473b25b8b6589a3d8af1d7c09be11cab1f5c",
+    "agents/openai.yaml": "f32532052a69ab565944f5a2d5a1d1dc40f970c1e10fa5d10c77e3a75424a5be",
+    "evals.json": "07ea6d8d312ba7462e3a79a46f94c6241cb11996a45668eef7cbe8f7c8231c78"
+  }
+}

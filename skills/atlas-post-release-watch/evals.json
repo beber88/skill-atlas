@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-post-release-watch",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me verify a new release under real operating conditions.",
+      "expected_artifact": "A post-release verification receipt",
+      "checks": [
+        "Do not claim uptime for unobserved periods",
+        "Do not roll back without authorization",
+        "Keep monitoring within the requested duration"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Preparing a release that has not shipped",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me verify a new release under real operating conditions. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me verify a new release under real operating conditions. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

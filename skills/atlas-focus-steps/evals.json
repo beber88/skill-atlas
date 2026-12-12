@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-focus-steps",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "אני מוצף וצריך לפרק את המשימה לצעדים ברורים",
+      "expected_artifact": "A short action ladder with a visible completion condition",
+      "checks": [
+        "Do not infer a diagnosis",
+        "Do not invent precise time estimates",
+        "Apply this style only while it helps the current request"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A detailed technical reference that requires complete coverage",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "אני מוצף וצריך לפרק את המשימה לצעדים ברורים Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "אני מוצף וצריך לפרק את המשימה לצעדים ברורים The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

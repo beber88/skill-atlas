@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-signup-friction",
+  "title": "Signup Friction",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Make signup easy to understand and recover from.",
+  "trigger": "The user wants signup, registration, or account-creation improvements.",
+  "output": "A signup-flow revision and test cases",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "76b149e29e7fe4fd51436fa7ce45dbdd0697163a5b63ba444cb6f216c9dd02bd",
+    "SKILL.md": "44813b35cbc4540c752fda1cc0198bc00b3e5d0558abc4d6580049929904e6a5",
+    "agents/openai.yaml": "48c0a4a0c313c83a95d62af3a92af8e9e4803d9b701499c4909c2379583e4ec8",
+    "evals.json": "39e790a98fb22b397c74cc73eb7647351e0bb1c6205c4d81b97617383c2b570f"
+  }
+}

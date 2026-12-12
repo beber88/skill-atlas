@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Feature Delivery"
+  short_description: "Deliver a scoped software change with evidence that it works."
+  default_prompt: "Use $atlas-feature-delivery for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

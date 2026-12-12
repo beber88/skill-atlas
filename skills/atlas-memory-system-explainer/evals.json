@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-memory-system-explainer",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me explain a memory system from its actual data flow.",
+      "expected_artifact": "A source-backed architecture explanation",
+      "checks": [
+        "Do not infer enabled capture from installed skills",
+        "Do not promise deletion or privacy behavior without evidence",
+        "Do not inspect unrelated conversation data"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Searching for one past decision",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me explain a memory system from its actual data flow. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me explain a memory system from its actual data flow. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

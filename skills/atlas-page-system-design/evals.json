@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-page-system-design",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me design scalable pages that each answer a real distinct question.",
+      "expected_artifact": "A page-system specification and reviewed sample",
+      "checks": [
+        "Do not create thin location-swapped pages",
+        "Do not fabricate local facts",
+        "Make stale or missing data behavior explicit"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Writing one original editorial article",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me design scalable pages that each answer a real distinct question. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me design scalable pages that each answer a real distinct question. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

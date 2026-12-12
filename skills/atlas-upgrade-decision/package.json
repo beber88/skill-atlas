@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-upgrade-decision",
+  "title": "Upgrade Decision",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Make a paid upgrade understandable at the moment it matters.",
+  "trigger": "The user needs paywall or upgrade-flow design.",
+  "output": "An upgrade-flow specification and copy",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "bbad6d8a792cf1ee13f702a19bc8939dd229bee01ba1bba901c949078d6661e8",
+    "SKILL.md": "061a144e83c4603a68779f68c873f20894ca4f7a3f190c4e49c5b2ac20f48c84",
+    "agents/openai.yaml": "eda10af96a56e999cd00e3559598dc3f988fe0abd6cca2b1e52f03bff5bef862",
+    "evals.json": "6a6f51e941b080a8fc3cf019ab268a862874d7ac23f5647db09c7cad6d1154b7"
+  }
+}

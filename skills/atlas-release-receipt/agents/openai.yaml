@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Release Receipt"
+  short_description: "Ship a release with a clear version, rollback path, and readback."
+  default_prompt: "Use $atlas-release-receipt for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

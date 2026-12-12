@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-internal-decision-note",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me write internal communication that makes the decision and next action clear.",
+      "expected_artifact": "A ready-to-review internal communication",
+      "checks": [
+        "Do not invent approvals or commitments",
+        "Do not send messages without instruction",
+        "Keep internal-only details out of external drafts"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A public marketing announcement",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me write internal communication that makes the decision and next action clear. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me write internal communication that makes the decision and next action clear. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

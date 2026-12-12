@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-design-code-contract",
+  "title": "Design Code Contract",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Turn an authorized design into an implementable UI contract.",
+  "trigger": "The user wants to connect a Figma design to code or compare implementation.",
+  "output": "A design-to-code contract with verified references",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "bd546fe9e1ff83d54b469309006aa6071031d2d6f12f067624bda6e7897d389d",
+    "SKILL.md": "d4ab74490c0c66391b5e64600d61ce15ab59a607e3b6b90568a114251725e19e",
+    "agents/openai.yaml": "0c0fbbb16ec4ecf47917a664fb16006daf1a2d406ed230164db0ab59f17e3077",
+    "evals.json": "c24add73cfa4733fcf76b0489f87bfd5dcceef17b0445a77d0c0a2e26567dbbd"
+  }
+}

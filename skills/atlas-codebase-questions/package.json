@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-codebase-questions",
+  "title": "Codebase Questions",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Answer repository questions with a traceable chain of code evidence.",
+  "trigger": "The user asks how an existing codebase behaves.",
+  "output": "A concise answer with code evidence and scope limits",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "21f8069d165b47f7ebb816d522d7048b04d4030cee083f59a70ab02d75325119",
+    "SKILL.md": "6a7318b81dd0e5f2fee965e83419e232f8c040b196457f6a358f8b1d65f7f425",
+    "agents/openai.yaml": "409a1b4f3aaeb1ad069f8af38d8e060d4407ae5e4b9b7be6a92315c598ca5899",
+    "evals.json": "dff2102ee35135ac696cd1c4f22858d610df138fd4283c510867114a53fb2550"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-utility-led-growth",
+  "title": "Utility Led Growth",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Design a free tool people would use before they buy.",
+  "trigger": "The user wants a calculator, generator, checker, or useful acquisition tool.",
+  "output": "A tool specification or usable prototype",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "ceb2a651080a15b211cf4cc5094da6f0eeffd9069cce3eb3bee262c3e9d4e807",
+    "SKILL.md": "fab7f9aa039f1664f6dd087d67b981ff3561fccdd2f08c4173fa259c921f09b7",
+    "agents/openai.yaml": "19eb16f17cac01c30f55e4725fef36be5b1a2e55dcdf8dc9ce816e77b3a75a76",
+    "evals.json": "42c5dde3679a457eea3f2eb7ededb8e09b59c76247ecd7512b3f7f65badb08e3"
+  }
+}

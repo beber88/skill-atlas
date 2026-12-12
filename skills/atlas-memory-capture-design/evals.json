@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-memory-capture-design",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me define what a memory system should retain and why.",
+      "expected_artifact": "A capture-mode specification with examples and exclusions",
+      "checks": [
+        "Do not enable observation or external notifications implicitly",
+        "Do not retain credentials or raw private payloads",
+        "Verify the actual configuration schema"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A writing tone or roleplay persona",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me define what a memory system should retain and why. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me define what a memory system should retain and why. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-competitor-evidence",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me create a competitor profile that can be traced to evidence.",
+      "expected_artifact": "A dated competitor dossier with linked sources",
+      "checks": [
+        "Do not invent revenue or customer counts",
+        "Do not treat marketing claims as verified performance",
+        "Use public or authorized material"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A broad category map with many competitors",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me create a competitor profile that can be traced to evidence. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me create a competitor profile that can be traced to evidence. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

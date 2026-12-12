@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-code-explainer",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me explain a difficult code path at the reader's level.",
+      "expected_artifact": "A grounded explanation with a worked example",
+      "checks": [
+        "Do not invent runtime values",
+        "Explain side effects and error paths",
+        "Keep analogies subordinate to the code"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Changing behavior without a request for explanation",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me explain a difficult code path at the reader's level. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me explain a difficult code path at the reader's level. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

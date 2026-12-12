@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-utility-led-growth",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me design a free tool people would use before they buy.",
+      "expected_artifact": "A tool specification or usable prototype",
+      "checks": [
+        "Do not fabricate calculated outputs",
+        "Avoid collecting unnecessary personal data",
+        "Do not hide the useful result behind an unexpected gate"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A lead magnet that is a static downloadable document",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me design a free tool people would use before they buy. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me design a free tool people would use before they buy. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

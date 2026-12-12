@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Utility Led Growth"
+  short_description: "Design a free tool people would use before they buy."
+  default_prompt: "Use $atlas-utility-led-growth for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

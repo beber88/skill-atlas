@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Knowledge Evidence Map"
+  short_description: "Connect documents into a source-backed knowledge map."
+  default_prompt: "Use $atlas-knowledge-evidence-map for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-outbound-message",
+  "title": "Outbound Message",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Write a relevant cold email with one credible reason to reply.",
+  "trigger": "The user requests a cold outreach draft or sequence.",
+  "output": "A draft sequence with source notes and a stop condition",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "e23cf42f68282f1a99bbaf162134c6699c840464628e42218192f19cf897fdb5",
+    "SKILL.md": "c828c4e0c911df2c04dc0b33faea46d7243bd8491d36d304b2603c8e261a838b",
+    "agents/openai.yaml": "65a97ac4a04ea24eb87457c0230c2034d421c477bce2e2618b8cb86ef09546a6",
+    "evals.json": "44fdf12f01215f815a2954233d3b2b9165014069bd492eb0f4a7f58e494dcd20"
+  }
+}

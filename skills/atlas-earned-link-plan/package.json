@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-earned-link-plan",
+  "title": "Earned Link Plan",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Find reasons another site would genuinely reference your work.",
+  "trigger": "The user needs a link-building strategy or outreach asset.",
+  "output": "An asset-led link plan and sourced outreach shortlist",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "3bddda12e07174a312a3f19207ca1137321a57af0d29ca1c2f4b40ebfae278a4",
+    "SKILL.md": "794931a923ff534c333fa94c8efb95f35c0802f97ea831fe9c79d951f1caced0",
+    "agents/openai.yaml": "69291d8cf42352fa9075a12238d454e5b3f94dfbd4500d3e62986436e9db6771",
+    "evals.json": "8e1b92272fdee016dafb7e582fdb88c3ac26cdc5295309273dfb160a1656d62f"
+  }
+}

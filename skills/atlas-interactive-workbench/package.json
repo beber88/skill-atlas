@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-interactive-workbench",
+  "title": "Interactive Workbench",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Build an interactive artifact that works beyond its first screen.",
+  "trigger": "The user wants a browser-based tool, dashboard, or multi-state artifact.",
+  "output": "A working browser artifact with verification notes",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "42dc392aade40c636e90c185ce3d297e633f4fb19bc7326434583930d22540ab",
+    "SKILL.md": "c8d42c57d8ed5a43cc196a878183cd881c6f29a0135695358fab6b27610e471b",
+    "agents/openai.yaml": "ea8ab7650a0fe203d71143b4c2adbc5969ef1902b16d80e5fc4864c0cc542561",
+    "evals.json": "ad42797b8e8569841c9ea3ac82d2d17207eeeab9542dd5431ec2901017e08562"
+  }
+}

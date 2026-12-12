@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-continuation-packet",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me leave the next person enough context to continue without a restart.",
+      "expected_artifact": "A concise continuation document with reliable pointers",
+      "checks": [
+        "Do not include secrets",
+        "Do not describe proposed work as implemented",
+        "Verify paths and refs that matter"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A public project README for new users",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me leave the next person enough context to continue without a restart. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me leave the next person enough context to continue without a restart. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

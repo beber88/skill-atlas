@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-learning-path",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תבנה לי מסלול למידה שמתאים למשימה שלי",
+      "expected_artifact": "A current learning path with source links and exercises",
+      "checks": [
+        "Do not invent courses or completion claims",
+        "Do not force a tutorial into unrelated answers",
+        "Keep paid resources clearly identified"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A request to complete the task now rather than learn it",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תבנה לי מסלול למידה שמתאים למשימה שלי Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תבנה לי מסלול למידה שמתאים למשימה שלי The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

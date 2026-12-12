@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-weekly-outcome-digest",
+  "title": "Weekly Outcome Digest",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Summarize a week by outcomes, decisions, and unresolved work.",
+  "trigger": "The user wants a weekly digest from supplied project evidence.",
+  "output": "A weekly digest ready for review",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "2fdda18bed4ba0a627a618b6d0c6036909f6fede54ad4618aaf988cf2f596142",
+    "SKILL.md": "8f8cb7a26272b89d06a34ad050663fea719ad5554c2a43a72bb31ec61a33890d",
+    "agents/openai.yaml": "56efdc4a462f2bbf93ea5ec0a137508a3fd0dd1f99a98a6d6a169f03f2704410",
+    "evals.json": "32d5e22f00ff391fbce198448d1644addcbc4463b11b30f61f1cb4c8872d8ff3"
+  }
+}

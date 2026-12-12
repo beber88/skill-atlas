@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-source-to-deck",
+  "title": "Source To Deck",
+  "version": "0.1.0-alpha.1",
+  "category": "Documents",
+  "description": "Turn a source document into a clear, reviewable presentation story.",
+  "trigger": "The user wants a presentation based on supplied material.",
+  "output": "A presentation outline or verified deck file",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "5cd6dcb22924f4fdd990b7e6961d55045ef0278aa18e28fdd3159cf143b9b30e",
+    "SKILL.md": "f99e496e15d61934cdd732e815715e0c742ba8aa7c41e0307acd40052ba1169e",
+    "agents/openai.yaml": "72a597a9cb6885762d46a829a4f8a13fbed3919941320736720cb133b4fd703f",
+    "evals.json": "41253ea8dd11fadb35c67123d8a013e95dccd01b448fa497841975f3abb6553c"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-image-brief",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me turn a marketing message into a production-ready image brief.",
+      "expected_artifact": "An image brief and reviewed output when an image tool is available",
+      "checks": [
+        "Use authorized likenesses and assets",
+        "Do not claim generation occurred without a tool result",
+        "Check visible text carefully"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A fully animated advertisement",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me turn a marketing message into a production-ready image brief. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me turn a marketing message into a production-ready image brief. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

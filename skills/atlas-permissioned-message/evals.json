@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-permissioned-message",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me write a useful SMS sequence with clear timing and consent boundaries.",
+      "expected_artifact": "An SMS draft and send-rule specification",
+      "checks": [
+        "Do not send messages without instruction",
+        "Verify current carrier and legal constraints",
+        "Avoid sensitive personal information in message bodies"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A long-form email newsletter",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me write a useful SMS sequence with clear timing and consent boundaries. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me write a useful SMS sequence with clear timing and consent boundaries. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

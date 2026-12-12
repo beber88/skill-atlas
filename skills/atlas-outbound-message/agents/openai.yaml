@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Outbound Message"
+  short_description: "Write a relevant cold email with one credible reason to reply."
+  default_prompt: "Use $atlas-outbound-message for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Plain Language Brief"
+  short_description: "Explain a confusing artifact in plain language without losing the important parts."
+  default_prompt: "Use $atlas-plain-language-brief for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

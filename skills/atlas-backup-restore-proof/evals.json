@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-backup-restore-proof",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me make a backup useful by proving what it can restore.",
+      "expected_artifact": "A backup plan or tested restore receipt",
+      "checks": [
+        "Do not overwrite live data during a test",
+        "Do not publish backup contents",
+        "A copied file is not proof of application-level recovery"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A cloud synchronization configuration",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me make a backup useful by proving what it can restore. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me make a backup useful by proving what it can restore. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

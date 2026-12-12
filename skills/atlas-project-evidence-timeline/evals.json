@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-project-evidence-timeline",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me reconstruct a project's story without smoothing over uncertainty.",
+      "expected_artifact": "A sourced narrative timeline",
+      "checks": [
+        "Do not invent dates for undated material",
+        "Do not treat later recollection as contemporaneous evidence",
+        "Preserve superseded decisions as history"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A future project schedule",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me reconstruct a project's story without smoothing over uncertainty. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me reconstruct a project's story without smoothing over uncertainty. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

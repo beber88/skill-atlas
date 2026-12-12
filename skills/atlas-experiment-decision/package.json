@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-experiment-decision",
+  "title": "Experiment Decision",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Design an experiment that can change a decision.",
+  "trigger": "The user needs an A/B test hypothesis, measurement plan, or result review.",
+  "output": "An experiment brief or evidence-limited decision memo",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "7a06bf4de2aa4a109bd771f7f65c9695444c9810ba5ed040397de1afa01aa091",
+    "SKILL.md": "985f43fb2d1100814aab3dadfa4476995c2323dbba0eec7224e74bdf387720cf",
+    "agents/openai.yaml": "10579ada5bd5de72c30000c99e36ee84589f9ddcddfd6a22176c98f4d09b501f",
+    "evals.json": "b1be7f4293deec97e3613da38d069355509be5eadff30c54000ffa5b71fcceaf"
+  }
+}

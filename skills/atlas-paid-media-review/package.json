@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-paid-media-review",
+  "title": "Paid Media Review",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Turn paid-media data into a prioritized campaign decision.",
+  "trigger": "The user requests a paid advertising audit, plan, or optimization.",
+  "output": "A campaign review with proposed changes and measurement windows",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "015bda2fa305056d3f4f452cd677f6e92603b76228f539df31fb68c83049a137",
+    "SKILL.md": "48894dd551d23f4ba5a81f8b959bb55130a90cf631860a401b3839e980427c35",
+    "agents/openai.yaml": "f15902da303694c9b4108d40e6989e8c9f9906ca116d20aefaf2eb08326ee83f",
+    "evals.json": "471f85516e937e7fc2547b7dbd3e96181dcda872b082f6add50a6622b2711358"
+  }
+}

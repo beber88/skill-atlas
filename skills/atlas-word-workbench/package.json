@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-word-workbench",
+  "title": "Word Workbench",
+  "version": "0.1.0-alpha.1",
+  "category": "Documents",
+  "description": "Create and edit Word documents with a verified rendered result.",
+  "trigger": "The user needs a DOCX or DOTX document created, read, or edited.",
+  "output": "A usable Word file and a short verification note",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "3559033d4eb078cb4f4299a68e169a99ec84860063a93c2963acfb20b60e6522",
+    "SKILL.md": "220d454ba3a5d825283efa3088886806d82bff686e3de8a34ccd1596aa3b4b6f",
+    "agents/openai.yaml": "dddb2e30e9c96820778b5bc5e1fd1548adc6d100b33598e6dcc0a3e047760c0f",
+    "evals.json": "1f5d53877ce572cc951a933aa27eed44ac4653a3ef81da08ad23bae6496a18a9"
+  }
+}

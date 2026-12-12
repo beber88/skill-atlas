@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-memory-capture-design",
+  "title": "Memory Capture Design",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Define what a memory system should retain and why.",
+  "trigger": "The user wants a memory capture mode or retention configuration.",
+  "output": "A capture-mode specification with examples and exclusions",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "fb908d4156c34f275d3c2db4784a0dae326743f9341181ff216438c7e293be75",
+    "SKILL.md": "10677e0116ebbac844b1621c081d304c33465ef42cb5a7ef13ed28fa358b6d98",
+    "agents/openai.yaml": "98045c6f6cda13f35062f6ec5ffd2093ce8467fe12bfafe200fbc9e04ff0eb0a",
+    "evals.json": "97cfb4387b8037bf0f19ab08cc6574147dbc9816462917b5d755a785be53bae0"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Issue Root Causes"
+  short_description: "Turn an issue backlog into a small set of fixable causes."
+  default_prompt: "Use $atlas-issue-root-causes for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

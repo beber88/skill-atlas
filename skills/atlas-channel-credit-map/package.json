@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-channel-credit-map",
+  "title": "Channel Credit Map",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Explain channel contribution without pretending attribution is causality.",
+  "trigger": "The user needs attribution design or a cross-channel contribution review.",
+  "output": "An attribution map with model limits and decision use",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "9e4c9eaed47bdc096faf3fce354fa46e3b76807bbd9d1fc1f3405c589b8f5e63",
+    "SKILL.md": "90b2abfbdff0d4a69fe26f027d8eb3912a1dbd90318b1f2f927abcf3dd73f1c2",
+    "agents/openai.yaml": "54043dcebd5b00e4b530421293d6e6f3c2f24c7ab4361eafea365a2bc7931ffb",
+    "evals.json": "0a2ba3adefb70a34d3a1ad6ebb86df6d63de4e02ab8eb6e156087a86cf31b6d4"
+  }
+}

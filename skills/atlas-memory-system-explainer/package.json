@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-memory-system-explainer",
+  "title": "Memory System Explainer",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Explain a memory system from its actual data flow.",
+  "trigger": "The user asks how a connected or local agent memory system works.",
+  "output": "A source-backed architecture explanation",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "c473c1d50ff5cab18d40f23d0d29a42aa711ebdbbbf482556cf2e641c7c5bb0e",
+    "SKILL.md": "d1e1997c9764acaddfde5ceacba4ee8dad3181e5dffee46dd1fa63ba80fe5316",
+    "agents/openai.yaml": "8f7518b895f65c257e13f6cc704dc0aa43c067e47f69033d6f4aca28494b397c",
+    "evals.json": "25436457fef4706f82fa07c115ae28f4dccd1c2c3a3bbf96f4ef9f2262276b1c"
+  }
+}

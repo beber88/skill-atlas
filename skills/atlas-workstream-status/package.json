@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-workstream-status",
+  "title": "Workstream Status",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Make parallel work visible without inventing coordination.",
+  "trigger": "The user requests a standup across authorized workstreams or contributors.",
+  "output": "A workstream status note with source freshness",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "4830500802de68e9b35cd8b7d4c1eeb64a54b3ed9888cdb0e99898a566e79340",
+    "SKILL.md": "86515d0e080944d4f3698e2e190f3e643823529585a5073c8f147143804b8830",
+    "agents/openai.yaml": "145a282928ecf2bb903624eb4fb660e4d4f3da4c8d877470e3ae0362460b2c0a",
+    "evals.json": "c14627ed69f90bb6f7a935459c73d54c86157086feb73a96a88e2ce48fe96bfb"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Slide Workbench"
+  short_description: "Build editable slides whose story and layout survive export."
+  default_prompt: "Use $atlas-slide-workbench for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

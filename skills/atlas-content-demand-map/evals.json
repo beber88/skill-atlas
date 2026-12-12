@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-content-demand-map",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me turn audience questions into a content portfolio with a purpose.",
+      "expected_artifact": "A prioritized content map and editorial backlog",
+      "checks": [
+        "Do not invent search volume",
+        "Separate original evidence from summaries",
+        "Avoid pages that repeat the same answer with swapped keywords"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Editing the wording of a supplied article",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me turn audience questions into a content portfolio with a purpose. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me turn audience questions into a content portfolio with a purpose. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

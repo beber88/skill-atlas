@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-generative-sketch",
+  "title": "Generative Sketch",
+  "version": "0.1.0-alpha.1",
+  "category": "Design",
+  "description": "Create a reproducible generative artwork with intentional parameters.",
+  "trigger": "The user requests art made with code or an interactive generative sketch.",
+  "output": "A working generative sketch and reproducible seed notes",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "d4a83fefc7405752e0655d1ecf3891d5c283e8d2442ae0bf7af35772effc3c46",
+    "SKILL.md": "f2294bb8e2f9f947bc17c837a2182fec073b57f09d64aabeaaa45d81ada1b10e",
+    "agents/openai.yaml": "f660449c01e51e28d1b01641b17877930371dd04b6fd12151641b1284579fdf2",
+    "evals.json": "d32ff8d4257d42ba11874a8cecb9cdacd4b8caed03d9f74704a7d4a06663a3d8"
+  }
+}

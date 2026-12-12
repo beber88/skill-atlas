@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Search Foundations"
+  short_description: "Prioritize search problems using crawl, content, and business evidence."
+  default_prompt: "Use $atlas-search-foundations for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

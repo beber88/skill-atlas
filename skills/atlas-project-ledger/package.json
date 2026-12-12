@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-project-ledger",
+  "title": "Project Ledger",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Make long work resumable through a small evidence ledger.",
+  "trigger": "The user needs a persistent plan for a multi-step project.",
+  "output": "Task, findings, and progress files with clear status",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "25f855456c39814c154fa13c291583cccf9d9e1e8f5ffae7c91aa4ccfc1f431a",
+    "SKILL.md": "f889e1c32b4aaebe2e7bcec244ea045b59592b3b049dad31320353c4fc3c5a27",
+    "agents/openai.yaml": "d3e2075277c198986d1bd6e311d4c145ae1abfaa2b9bd2a664b15720e61dd4a9",
+    "evals.json": "3736dbdf0701572a4f1cf874b12ab039369d29403edbe07f412dd4a862f173dd"
+  }
+}

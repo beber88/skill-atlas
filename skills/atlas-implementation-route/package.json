@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-implementation-route",
+  "title": "Implementation Route",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Turn a software goal into ordered, verifiable work.",
+  "trigger": "The user requests an implementation plan.",
+  "output": "An implementation plan ready for execution",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "dcc48417e0138a67f10177afc711dce177b90177ca3865ea5fd21ebc89f87536",
+    "SKILL.md": "b55bfe37b7252a74729c75008c332c9407ee70b54d5c14873d843d980c1d097c",
+    "agents/openai.yaml": "0f0cdc39a0b80228dea3f2ec9359bbba2b7f98f5e9d1754f23cc1b219f23ce0f",
+    "evals.json": "865ce4b6bd5e8442d66cf1c7e7dc88d6cb33bf5141d75f023da8f854f11d152a"
+  }
+}

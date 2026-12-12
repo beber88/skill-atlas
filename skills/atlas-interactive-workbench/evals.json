@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-interactive-workbench",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me build an interactive artifact that works beyond its first screen.",
+      "expected_artifact": "A working browser artifact with verification notes",
+      "checks": [
+        "Keep demonstration data labeled",
+        "Do not claim persistence or synchronization without implementing it",
+        "Do not expose private data in shareable builds"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A static illustration or prose-only explanation",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me build an interactive artifact that works beyond its first screen. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me build an interactive artifact that works beyond its first screen. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

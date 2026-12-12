@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-past-work-retrieval",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "מה החלטנו בפעם הקודמת בפרויקט הזה",
+      "expected_artifact": "A sourced answer about past work",
+      "checks": [
+        "Do not mix accounts or projects",
+        "Memory is historical context, not proof of current state",
+        "Do not write new memory unless requested"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A question answerable from the current conversation alone",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "מה החלטנו בפעם הקודמת בפרויקט הזה Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "מה החלטנו בפעם הקודמת בפרויקט הזה The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

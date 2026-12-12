@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Paid Media Review"
+  short_description: "Turn paid-media data into a prioritized campaign decision."
+  default_prompt: "Use $atlas-paid-media-review for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

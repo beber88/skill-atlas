@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Backup Restore Proof"
+  short_description: "Make a backup useful by proving what it can restore."
+  default_prompt: "Use $atlas-backup-restore-proof for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

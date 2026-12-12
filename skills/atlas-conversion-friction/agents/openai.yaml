@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Conversion Friction"
+  short_description: "Find the friction preventing a real user from taking the next step."
+  default_prompt: "Use $atlas-conversion-friction for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

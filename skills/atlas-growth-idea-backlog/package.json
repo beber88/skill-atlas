@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-growth-idea-backlog",
+  "title": "Growth Idea Backlog",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Generate growth ideas that fit the business's actual constraints.",
+  "trigger": "The user asks for marketing ideas or experiments.",
+  "output": "A prioritized experiment backlog",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "69dc42789882b9ef94eb5e42bf6262dea345347d86eb44316f19c540efeab7eb",
+    "SKILL.md": "d8cb22a82bc230dd0589a153e7511309ff8be02b2a97ea3ebe14dcc92c9cb232",
+    "agents/openai.yaml": "3c7c44afa356a73a323bd68b1bd6425052632428c51f86e7831a675ff2ba7e9c",
+    "evals.json": "a4897695ef4852b00f9269ee806ef774412ef6abb0299d3edfd42f144c3ab398"
+  }
+}

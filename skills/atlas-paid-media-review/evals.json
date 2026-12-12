@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-paid-media-review",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me turn paid-media data into a prioritized campaign decision.",
+      "expected_artifact": "A campaign review with proposed changes and measurement windows",
+      "checks": [
+        "Do not infer causation from one metric",
+        "Verify current platform behavior",
+        "Execute changes only within the user's authorized campaign scope"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Writing a single ad headline without campaign analysis",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me turn paid-media data into a prioritized campaign decision. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me turn paid-media data into a prioritized campaign decision. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

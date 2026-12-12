@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-sync-boundary-check",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me set up synchronization without mixing accounts or data scopes.",
+      "expected_artifact": "A sync configuration or diagnosis with a readback receipt",
+      "checks": [
+        "Do not enable cross-account sync implicitly",
+        "Do not upload private data to a new provider without scope",
+        "A connected account does not prove successful sync"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A local filesystem backup with no cloud destination",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me set up synchronization without mixing accounts or data scopes. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me set up synchronization without mixing accounts or data scopes. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

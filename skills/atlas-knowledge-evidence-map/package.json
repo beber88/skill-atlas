@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-knowledge-evidence-map",
+  "title": "Knowledge Evidence Map",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Connect documents into a source-backed knowledge map.",
+  "trigger": "The user wants a knowledge graph or synthesis across supplied documents.",
+  "output": "A knowledge map with claim-level provenance",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "1456920d5c1383dd96dd0213f8aa7663b5cf08a30c6b4605658bd9b54063fa58",
+    "SKILL.md": "5f3d8119739e8649c4ec0f11457774ef14a2069e1e95b8c3efd1e583e7435975",
+    "agents/openai.yaml": "714f214c7cd444ba15b5a77305b39c5738d228a44c89ac907d1832c9f0cbf1a8",
+    "evals.json": "1f3ca3c002126f49e937007b0e2f698eaf90ff1a05841aaa706a5fee66b726e6"
+  }
+}

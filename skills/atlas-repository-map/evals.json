@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-repository-map",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תסביר לי את המבנה של הקוד ותמפה את המודולים",
+      "expected_artifact": "A repository map linked to inspected files",
+      "checks": [
+        "Exclude secret-bearing files and dependencies",
+        "Do not claim exhaustive understanding from filenames",
+        "Distinguish declared dependencies from runtime paths"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A narrow question about one known function",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תסביר לי את המבנה של הקוד ותמפה את המודולים Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תסביר לי את המבנה של הקוד ותמפה את המודולים The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

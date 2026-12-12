@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-ad-concept-lab",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me create ad concepts with distinct reasons to believe.",
+      "expected_artifact": "A concept set with production briefs and claim provenance",
+      "checks": [
+        "Label fictional demonstrations",
+        "Do not fabricate endorsements or test results",
+        "Verify current platform limits before final export"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Changing live ad budgets or campaign targeting",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me create ad concepts with distinct reasons to believe. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me create ad concepts with distinct reasons to believe. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

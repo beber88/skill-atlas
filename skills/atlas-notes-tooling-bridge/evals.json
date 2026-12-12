@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-notes-tooling-bridge",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me translate a note-taking task into the available tool's real commands.",
+      "expected_artifact": "A tool-specific operation plan or verified note change",
+      "checks": [
+        "Do not invent CLI flags",
+        "Report a missing integration before promising execution",
+        "Do not install an integration merely because the skill was selected"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "General note-writing without a named integration",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me translate a note-taking task into the available tool's real commands. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me translate a note-taking task into the available tool's real commands. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

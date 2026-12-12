@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-sales-proof-kit",
+  "title": "Sales Proof Kit",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Give sellers the proof and language needed for a specific buying decision.",
+  "trigger": "The user wants battlecards, sales decks, objection handling, or sales assets.",
+  "output": "A sales-ready asset with evidence notes",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "0eba5df7c6405f933121fae5b5cd668bb3a1b0ad971e6571f45dbec3a56d2c8a",
+    "SKILL.md": "64d1c18e2cacaa61a5adc838541639f365459aa094a620f19c045b3cf12cdb09",
+    "agents/openai.yaml": "4b09e75563e5f95071d72e29751a8c09f8bdd3941a623985add3f6376b695724",
+    "evals.json": "4e7054442841600438655da8e85154dd3bf540cdc480400fc6ea93160ea1ae4b"
+  }
+}

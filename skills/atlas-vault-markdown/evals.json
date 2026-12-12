@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-vault-markdown",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me write Obsidian notes that link and render correctly.",
+      "expected_artifact": "An Obsidian-ready note with clear source boundaries",
+      "checks": [
+        "Do not invent existing note titles",
+        "Keep private paths out of shareable output",
+        "Preserve unrelated content in edits"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A plugin installation or Bases database configuration",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me write Obsidian notes that link and render correctly. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me write Obsidian notes that link and render correctly. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-anthropic-integration",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me build a Claude integration from current official API contracts.",
+      "expected_artifact": "An integration change with versioned documentation references",
+      "checks": [
+        "Do not invent model IDs or parameters",
+        "Do not read or expose credentials",
+        "Do not switch providers or incur paid usage merely because this skill was selected"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Using Codex settings or another provider's API",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me build a Claude integration from current official API contracts. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me build a Claude integration from current official API contracts. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

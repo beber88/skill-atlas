@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-change-impact-map",
+  "title": "Change Impact Map",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Explain what a diff can break beyond the edited lines.",
+  "trigger": "The user wants change-impact analysis or a diff walkthrough.",
+  "output": "A change-impact memo linked to the diff",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "47f14e816f33bcab502f665ee2d190b1d82734605c217caef2c2b73617bd5e1b",
+    "SKILL.md": "f7eca14d28374bbaecfb3c1593ebde53fd8a85e42dec0994f9ebc8c07dd30eac",
+    "agents/openai.yaml": "28723174784a38c1daba71df259d3e6a836963e57245ab85a0adbe82b7b773a4",
+    "evals.json": "b0bac0b05d5179ebb056aa4534dfc83ad272cedbb87628eeb90db002e72b77c6"
+  }
+}

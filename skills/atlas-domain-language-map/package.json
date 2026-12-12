@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-domain-language-map",
+  "title": "Domain Language Map",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Make the business concepts in a codebase explicit.",
+  "trigger": "The user wants a domain model or clearer business vocabulary.",
+  "output": "A domain glossary and relationship map",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "6d58c5421b57e8a42fb9d640624cced38f6c47f7c72d596558254a35d5a14e63",
+    "SKILL.md": "02693f78b4b51d7e6b3217726d3be272e9ac256dec2963d864c86014e14f93ce",
+    "agents/openai.yaml": "1ea87a7a17a599ebacd98efda0397b39738252f25f4521d0f6f82dad09a4e4c6",
+    "evals.json": "f075cc42951fa5a72ab2ed473948922a738801527962b54a905f2b6906f6fb0f"
+  }
+}

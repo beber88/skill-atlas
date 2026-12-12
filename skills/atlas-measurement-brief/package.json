@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-measurement-brief",
+  "title": "Measurement Brief",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Define metrics that connect behavior to a business decision.",
+  "trigger": "The user needs analytics design, a KPI review, or a dashboard specification.",
+  "output": "A metric dictionary and measurement plan",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "713739d02a0ed0d75af693cbab8b79cd820fa7b6f4c07acb4d49da82532a9539",
+    "SKILL.md": "863c458d2ef1dfcea8127dc6c51b7511e21d3b0445c5362b7b38ae0352397e04",
+    "agents/openai.yaml": "984c035d8f7b4567d0ead545bf60fbaa763820081abd87ee421cc9ed21dae4b3",
+    "evals.json": "63f088e273790d55a50bd4375145c8ac5c9d9004d6b7361dd045480833f6e5ac"
+  }
+}

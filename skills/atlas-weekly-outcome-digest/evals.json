@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-weekly-outcome-digest",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me summarize a week by outcomes, decisions, and unresolved work.",
+      "expected_artifact": "A weekly digest ready for review",
+      "checks": [
+        "Do not infer a quiet week from absent sources",
+        "Do not send the digest without instruction",
+        "Keep forecasts separate from commitments"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A real-time monitoring report",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me summarize a week by outcomes, decisions, and unresolved work. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me summarize a week by outcomes, decisions, and unresolved work. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

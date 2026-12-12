@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-project-story-film",
+  "title": "Project Story Film",
+  "version": "0.1.0-alpha.1",
+  "category": "Media",
+  "description": "Turn a real project into a short, evidence-backed showcase.",
+  "trigger": "The user wants a project demo or showcase video.",
+  "output": "A showcase storyboard or rendered video when tooling is available",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "87cf050c4ad24f346fedf4e4a25467f4b0cffd1f465082fd207f3aeee815ecac",
+    "SKILL.md": "3ed81066765d6300937d09cf1bcc33a321bf0e91dc9111f4a8f4a17b8acb5427",
+    "agents/openai.yaml": "39ca8fc361c0a27125c63a5ae68428d51b318270615bb7feda9f0be30ef91804",
+    "evals.json": "8c94caadfa24a709b854437867db94e4db081713a5dbb2905b09ded7414426a7"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Creator Partnership"
+  short_description: "Evaluate creator fit beyond follower counts."
+  default_prompt: "Use $atlas-creator-partnership for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

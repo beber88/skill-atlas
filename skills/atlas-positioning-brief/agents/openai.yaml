@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Positioning Brief"
+  short_description: "Explain who the product is for and why its difference matters."
+  default_prompt: "Use $atlas-positioning-brief for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-measurement-brief",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me define metrics that connect behavior to a business decision.",
+      "expected_artifact": "A metric dictionary and measurement plan",
+      "checks": [
+        "Do not equate missing data with zero",
+        "Keep event counts separate from people",
+        "Show time zones and data freshness"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Ad attribution modeling across multiple channels",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me define metrics that connect behavior to a business decision. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me define metrics that connect behavior to a business decision. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

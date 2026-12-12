@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Decision Reality Check"
+  short_description: "Add a useful reality check when an actionable answer depends on a weak assumption."
+  default_prompt: "Use $atlas-decision-reality-check for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

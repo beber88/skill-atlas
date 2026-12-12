@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-revenue-handoff",
+  "title": "Revenue Handoff",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Find where revenue work loses ownership or information.",
+  "trigger": "The user wants a revenue operations process or funnel audit.",
+  "output": "A revenue process map and prioritized fixes",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "01332b6c1a072b276405ed353e98508c5ba6d8a8ff928687a18379eb3e0190ae",
+    "SKILL.md": "ffddc70c6edf1b662f11a8bec1ac8a8c312d8fc79574737a2226169f5337aab0",
+    "agents/openai.yaml": "01f04c9aa9a7a2c018efdaca64f27fecc7196bee2375e56704b7bb927397ce83",
+    "evals.json": "ab021e9f0aefdb510b4a49afc366d96ef74679b54a4c044b28373df7f6fa028d"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Upgrade Decision"
+  short_description: "Make a paid upgrade understandable at the moment it matters."
+  default_prompt: "Use $atlas-upgrade-decision for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

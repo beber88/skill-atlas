@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-launch-readiness",
+  "title": "Launch Readiness",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Turn a launch date into a sequence of verifiable readiness decisions.",
+  "trigger": "The user needs a product or campaign launch plan.",
+  "output": "A launch plan with readiness gates and fallback actions",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "74dcc50085f05f6d09fb425124994283876b4ad242b5b6bef0fab609b40f95b3",
+    "SKILL.md": "193e47d8bf06af935ee6457802cf17c296d38d0a7d76555ad4bff9df7714ba37",
+    "agents/openai.yaml": "740e5462c40e5d15d41d06076aed2c48d63fe6dd2e4507813e85eec4bbff1dda",
+    "evals.json": "8ca0108d89f91bfa2dc9af9ca4b61599e54c1aa8c8d7bddb64f9df381a71b731"
+  }
+}

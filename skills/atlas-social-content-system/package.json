@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-social-content-system",
+  "title": "Social Content System",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Build social posts around a repeatable audience promise.",
+  "trigger": "The user needs a social strategy, post set, or publishing plan.",
+  "output": "A platform-specific content plan or post set",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "00135cd15e78ecbe9298420770436a4056e6b6004c83180913c880ac5e042e42",
+    "SKILL.md": "9b7a7648ed1b30e7a3b91a8d1762342f31ff5695c649b23e796104beefe0ea22",
+    "agents/openai.yaml": "2043501788e417d8bfc05ee255038b448a1ee9918f1f18b9f9c4414c23726251",
+    "evals.json": "d94717622455ed6d3796b77e5051f6a7cff65c0ed36e0eb5e044acc131bd9874"
+  }
+}

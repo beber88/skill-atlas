@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-content-demand-map",
+  "title": "Content Demand Map",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Turn audience questions into a content portfolio with a purpose.",
+  "trigger": "The user wants a content strategy or editorial backlog.",
+  "output": "A prioritized content map and editorial backlog",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "f37bfd5e4a3c0e4ee0f18c58ae5efb505bcc18b5cea86dfd695f6a644a6682f0",
+    "SKILL.md": "04355bcd69a8b1b4e21a606daa59568d84b1594b63129b0a07e729f4ae7e8ae4",
+    "agents/openai.yaml": "42d8ba12956047b8a5ddc2d0193f1733d8d1756913b86938af6b0dcff9a31eb1",
+    "evals.json": "f1cb551957a9b9217f59d3c59f9f4a7f9605e25c8d91543a49a89566065695e2"
+  }
+}

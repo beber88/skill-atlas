@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-copy-clarity-pass",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me improve a draft without losing its meaning or voice.",
+      "expected_artifact": "A clean revised draft with only material editorial notes",
+      "checks": [
+        "Preserve quoted text unless asked",
+        "Do not upgrade uncertain claims into facts",
+        "Keep legally or commercially meaningful qualifiers"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Writing a campaign from an empty brief",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me improve a draft without losing its meaning or voice. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me improve a draft without losing its meaning or voice. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-offer-architecture",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me build an offer whose value and limits are easy to understand.",
+      "expected_artifact": "An offer brief with a delivery and claims contract",
+      "checks": [
+        "Do not invent guarantees the business cannot honor",
+        "Model fulfillment cost",
+        "Make material conditions visible"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Choosing a full product pricing model",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me build an offer whose value and limits are easy to understand. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me build an offer whose value and limits are easy to understand. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Interface From Purpose"
+  short_description: "Build a distinctive interface from the product's purpose and user action."
+  default_prompt: "Use $atlas-interface-from-purpose for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

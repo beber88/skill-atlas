@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-agent-cost-ledger",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me reconcile agent spending from actual usage and billing evidence.",
+      "expected_artifact": "A cost ledger with source-backed totals and explicit gaps",
+      "checks": [
+        "Do not turn unavailable costs into zero",
+        "Verify current provider rates when estimating",
+        "Do not read credentials or call paid classifiers merely to build the report"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A forecast of business revenue unrelated to AI usage",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me reconcile agent spending from actual usage and billing evidence. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me reconcile agent spending from actual usage and billing evidence. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-conversion-copy",
+  "title": "Conversion Copy",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Write a persuasive page around a clear promise and proof.",
+  "trigger": "The user wants marketing copy for a page, offer, or campaign.",
+  "output": "A ready-to-review copy draft with a claim checklist",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "d622224de4d417ddd69aa2267ec618d24357a448270a284239f73798697aab69",
+    "SKILL.md": "bbb8d088a49ff325f1ae981d9fc08c27b65d288bb0a5b8c3e2b454c7fa47fd80",
+    "agents/openai.yaml": "a7a12729d9679a8d7d0b2c0455c700e31fe7f2ebdafdc02e48f5106d1775127b",
+    "evals.json": "017342bc091d8c1df8843efddd2e675605a3cd019858ed1671e379de1a3ee002"
+  }
+}

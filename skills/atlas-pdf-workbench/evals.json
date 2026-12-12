@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-pdf-workbench",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תחלץ טבלאות מהפי די אף ותשמור הפניות לעמודים",
+      "expected_artifact": "A usable PDF result or sourced extraction",
+      "checks": [
+        "Do not mistake OCR guesses for exact text",
+        "Do not claim a signature or form was preserved without checking",
+        "Keep original files intact"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A request to edit the source Word document instead",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תחלץ טבלאות מהפי די אף ותשמור הפניות לעמודים Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תחלץ טבלאות מהפי די אף ותשמור הפניות לעמודים The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

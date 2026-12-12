@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-domain-language-map",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me make the business concepts in a codebase explicit.",
+      "expected_artifact": "A domain glossary and relationship map",
+      "checks": [
+        "Do not treat database tables as the entire domain",
+        "Mark inferred business rules",
+        "Preserve distinctions that affect money or permissions"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A visual styling or component-library task",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me make the business concepts in a codebase explicit. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me make the business concepts in a codebase explicit. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

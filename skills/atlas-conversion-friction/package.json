@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-conversion-friction",
+  "title": "Conversion Friction",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Find the friction preventing a real user from taking the next step.",
+  "trigger": "The user wants a conversion review of a page or funnel.",
+  "output": "A friction audit with a small implementation backlog",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "73964c1aea6339368f000fda0195a8d6a459f76bd71640911d224e89180940df",
+    "SKILL.md": "5eb6369afcd2f1f75e66a710f00c45b12a419a993c3a8aae250e218db3f65682",
+    "agents/openai.yaml": "e482c57d5639c3578d867cc80992036862a0b052fa4594c0d2d321e95c0499b9",
+    "evals.json": "1c80ddeb1f193ca93cad710a1e408217c928dd6acb3a8f2f8a4a52d1020112f0"
+  }
+}

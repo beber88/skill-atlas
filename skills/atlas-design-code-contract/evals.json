@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-design-code-contract",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me turn an authorized design into an implementable UI contract.",
+      "expected_artifact": "A design-to-code contract with verified references",
+      "checks": [
+        "Do not invent design access or node contents",
+        "Do not expose personal access tokens",
+        "Separate visible design from unspecified interactions"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A generic UI critique with no design reference",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me turn an authorized design into an implementable UI contract. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me turn an authorized design into an implementable UI contract. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

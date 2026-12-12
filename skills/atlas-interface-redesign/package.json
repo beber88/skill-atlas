@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-interface-redesign",
+  "title": "Interface Redesign",
+  "version": "0.1.0-alpha.1",
+  "category": "Design",
+  "description": "Give an existing interface a deliberate visual hierarchy.",
+  "trigger": "The user wants a UI critique or redesign grounded in a real screen.",
+  "output": "A focused interface revision with before-and-after observations",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "13620052f99dbeb47fae6625cc28a2e86901f7046fb0d24da5594f82ca8b76b8",
+    "SKILL.md": "c2f51efc6f5797b8f8af462944a0c873b22a03d5cb61cdfff3afd0f270856e91",
+    "agents/openai.yaml": "7f9b437307c233d66f94160e93cd536f2ba1eabcd063e37d6f1d67ca50b8e419",
+    "evals.json": "e0235114bfddb1f705cb495303c70aed0face7c0dd956ac80f969992d481a34f"
+  }
+}

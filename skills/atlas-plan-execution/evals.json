@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-plan-execution",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me execute an existing plan while keeping status tied to evidence.",
+      "expected_artifact": "An executed plan with completion receipts and remaining work",
+      "checks": [
+        "Do not follow stale steps blindly",
+        "Do not spawn agents unless authorized",
+        "Do not mark a step done because code was merely written"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Designing a plan from an ambiguous goal",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me execute an existing plan while keeping status tied to evidence. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me execute an existing plan while keeping status tied to evidence. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

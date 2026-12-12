@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-vault-data-views",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me build useful Obsidian Bases views from real note properties.",
+      "expected_artifact": "A base definition with a worked property example",
+      "checks": [
+        "Do not turn missing values into zero",
+        "Verify formula functions in the current official reference",
+        "Keep view operations separate from note edits"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A visual relationship map without tabular properties",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me build useful Obsidian Bases views from real note properties. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me build useful Obsidian Bases views from real note properties. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

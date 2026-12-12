@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-plain-language-brief",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me explain a confusing artifact in plain language without losing the important parts.",
+      "expected_artifact": "A plain-language explanation grounded in the artifact",
+      "checks": [
+        "Do not oversimplify material conditions",
+        "Do not invent missing context",
+        "Do not replace the user's question with a broader lecture"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A request to implement a change without explanation",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me explain a confusing artifact in plain language without losing the important parts. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me explain a confusing artifact in plain language without losing the important parts. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-plain-language-brief",
+  "title": "Plain Language Brief",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Explain a confusing artifact in plain language without losing the important parts.",
+  "trigger": "The user asks what a document, change, system, or error actually means.",
+  "output": "A plain-language explanation grounded in the artifact",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "7979cefb7a95d529acfd0ff7d91a7104d661561295b59414ff498bb3173aa878",
+    "SKILL.md": "1805609d3f56dd60be9bbc2809f487e155176b3ce7a5d53c669d60f5c38e8561",
+    "agents/openai.yaml": "e54981f4ec5f2c30f792b91918d63253e6c0bb345dd0e635535a945001b7b28d",
+    "evals.json": "a1b5f87e7e7e98c286980f80d18874b0ea8f54ba2c2e09c769b9ad4c7c0c68bb"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Brand Application"
+  short_description: "Apply the supplied brand consistently across an artifact."
+  default_prompt: "Use $atlas-brand-application for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

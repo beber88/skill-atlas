@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-vault-sync-check",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me diagnose a headless vault workflow without conflating local and synced state.",
+      "expected_artifact": "A sync diagnosis or verified configuration change",
+      "checks": [
+        "Do not expose tokens in output",
+        "Local file presence does not prove remote sync",
+        "Use existing account boundaries"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "An interactive desktop note-editing request",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me diagnose a headless vault workflow without conflating local and synced state. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me diagnose a headless vault workflow without conflating local and synced state. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

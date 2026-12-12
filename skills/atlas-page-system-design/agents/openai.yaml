@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Page System Design"
+  short_description: "Design scalable pages that each answer a real distinct question."
+  default_prompt: "Use $atlas-page-system-design for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

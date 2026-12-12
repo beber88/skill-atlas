@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-creator-partnership",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me evaluate creator fit beyond follower counts.",
+      "expected_artifact": "A creator-fit scorecard and campaign brief",
+      "checks": [
+        "Do not invent audience demographics",
+        "Verify disclosure rules for the target market",
+        "Do not contact or contract creators without instruction"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A noncommercial guest content swap",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me evaluate creator fit beyond follower counts. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me evaluate creator fit beyond follower counts. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-press-evidence-pitch",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me turn a real development into a credible press story.",
+      "expected_artifact": "A press brief and evidence-backed pitch draft",
+      "checks": [
+        "Do not invent quotes, coverage, or endorsements",
+        "Do not contact journalists without instruction",
+        "Distinguish a planned announcement from published news"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A paid advertisement disguised as editorial coverage",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me turn a real development into a credible press story. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me turn a real development into a credible press story. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

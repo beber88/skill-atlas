@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-vault-command-runner",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me make precise Obsidian CLI changes with verified targets.",
+      "expected_artifact": "A verified vault command result with exact targets",
+      "checks": [
+        "Do not guess commands from memory",
+        "Do not open unrelated vaults",
+        "Do not enable bulk overwrites implicitly"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A headless sync service or a pure Markdown draft",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me make precise Obsidian CLI changes with verified targets. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me make precise Obsidian CLI changes with verified targets. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

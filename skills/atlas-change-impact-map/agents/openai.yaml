@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Change Impact Map"
+  short_description: "Explain what a diff can break beyond the edited lines."
+  default_prompt: "Use $atlas-change-impact-map for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-version-boundary",
+  "title": "Version Boundary",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Choose a version change from the project's real compatibility contract.",
+  "trigger": "The user requests a software version bump or versioning review.",
+  "output": "A consistent version change with rationale",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "b4d3f948c980b03197d5e0e24eeb03577e3a5ec4fdd748f5dda5835c934e1414",
+    "SKILL.md": "a0b1c13657b5c7272de1e1653c8431e5feee230486e83d4caea41aa6c49c7b52",
+    "agents/openai.yaml": "819d97ee3afef1bb79d2b371b8483d1d51049770c651de51b9a8acfd02f6021e",
+    "evals.json": "b68a4abf91481cb24a4d7c70ec9b97b70016817f2b5c3156c24006b3dc0a1f24"
+  }
+}

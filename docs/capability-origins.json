@@ -1,0 +1,776 @@
+[
+  {
+    "original_capability": "i-have-adhd",
+    "inspiration_repository": "https://github.com/ayghri/i-have-adhd",
+    "reference_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "prompt-master",
+    "inspiration_repository": "https://github.com/nidhinjs/prompt-master",
+    "reference_commit": "b9f82f6173b93bc6a2663c131262aa49150ca045",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "unslop",
+    "inspiration_repository": "https://github.com/heydamir/unslop",
+    "reference_commit": "896748a3220f50b16070b065941d9abba9e9b4f3",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "defuddle",
+    "inspiration_repository": "https://github.com/obsidianmd/obsidian-skills",
+    "reference_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "json-canvas",
+    "inspiration_repository": "https://github.com/obsidianmd/obsidian-skills",
+    "reference_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "knap",
+    "inspiration_repository": "https://github.com/obsidianmd/obsidian-skills",
+    "reference_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "obsidian-bases",
+    "inspiration_repository": "https://github.com/obsidianmd/obsidian-skills",
+    "reference_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "obsidian-cli",
+    "inspiration_repository": "https://github.com/obsidianmd/obsidian-skills",
+    "reference_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "obsidian-headless",
+    "inspiration_repository": "https://github.com/obsidianmd/obsidian-skills",
+    "reference_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "obsidian-markdown",
+    "inspiration_repository": "https://github.com/obsidianmd/obsidian-skills",
+    "reference_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "ab-testing",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "ad-creative",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "ads",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "ai-seo",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "analytics",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "aso",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "attribution",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "churn-prevention",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "co-marketing",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "cold-email",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "community-marketing",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "competitor-profiling",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "competitors",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "content-strategy",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "conversion-tracking",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "copy-editing",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "copywriting",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "cro",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "customer-research",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "directory-submissions",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "emails",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "events",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "free-tools",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "image",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "influencer-marketing",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "launch",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "lead-magnets",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "link-building",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "marketing-council",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "marketing-ideas",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "marketing-loops",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "marketing-plan",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "marketing-psychology",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "offers",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "onboarding",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "paywalls",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "popups",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "pricing",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "product-marketing",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "programmatic-seo",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "prospecting",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "public-relations",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "referrals",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "reverse-engineer-marketing",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "revops",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "sales-enablement",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "schema",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "seo-audit",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "signup",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "site-architecture",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "sms",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "social",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "video",
+    "inspiration_repository": "https://github.com/coreyhaines31/marketingskills",
+    "reference_commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "brag",
+    "inspiration_repository": "https://github.com/latent-spaces/brag",
+    "reference_commit": "06379432a9243c951dfcc051153be18d2d261044",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "brag-slim",
+    "inspiration_repository": "https://github.com/latent-spaces/brag",
+    "reference_commit": "06379432a9243c951dfcc051153be18d2d261044",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand-chat",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand-dashboard",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand-diff",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand-domain",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand-explain",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand-figma",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand-knowledge",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "understand-onboard",
+    "inspiration_repository": "https://github.com/Egonex-AI/Understand-Anything",
+    "reference_commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "planning-with-files-ar",
+    "inspiration_repository": "https://github.com/OthmanAdi/planning-with-files",
+    "reference_commit": "0873f1d4c7d64894ecf8cccf1e62b37af69a689d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "planning-with-files-de",
+    "inspiration_repository": "https://github.com/OthmanAdi/planning-with-files",
+    "reference_commit": "0873f1d4c7d64894ecf8cccf1e62b37af69a689d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "planning-with-files-es",
+    "inspiration_repository": "https://github.com/OthmanAdi/planning-with-files",
+    "reference_commit": "0873f1d4c7d64894ecf8cccf1e62b37af69a689d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "planning-with-files-zh",
+    "inspiration_repository": "https://github.com/OthmanAdi/planning-with-files",
+    "reference_commit": "0873f1d4c7d64894ecf8cccf1e62b37af69a689d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "planning-with-files-zht",
+    "inspiration_repository": "https://github.com/OthmanAdi/planning-with-files",
+    "reference_commit": "0873f1d4c7d64894ecf8cccf1e62b37af69a689d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "planning-with-files",
+    "inspiration_repository": "https://github.com/OthmanAdi/planning-with-files",
+    "reference_commit": "0873f1d4c7d64894ecf8cccf1e62b37af69a689d",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "agent-cost-report",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "babysit",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "backup-setup",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "build",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "build-and-release",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "ccs-align",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "childhood",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "cloud-sync",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "design-is",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "do",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "handoff",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "how-it-works",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "knowledge-agent",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "learn-codebase",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "make-plan",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "mem-search",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "mode-creator",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "oh-my-issues",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "owner-goals",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "pathfinder",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "release",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "request-progress",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "screenpipe",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "smart-explore",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "standup",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "timeline-report",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "version-bump",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "weekly-digests",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "what-the",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "wowerpoint",
+    "inspiration_repository": "https://github.com/thedotmack/claude-mem",
+    "reference_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "academy-guide",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "algorithmic-art",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "brand-guidelines",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "canvas-design",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "claude-api",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "discernment-nudge",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "doc-coauthoring",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "docx",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "frontend-design",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "internal-comms",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "mcp-builder",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "pdf",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "pptx",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "skill-creator",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "slack-gif-creator",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "theme-factory",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "web-artifacts-builder",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "webapp-testing",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  },
+  {
+    "original_capability": "xlsx",
+    "inspiration_repository": "https://github.com/anthropics/skills",
+    "reference_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "relationship": "capability inspiration; no upstream package files included"
+  }
+]

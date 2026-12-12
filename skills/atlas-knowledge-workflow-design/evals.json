@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-knowledge-workflow-design",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me design a retrieval workflow that can show where answers came from.",
+      "expected_artifact": "A knowledge workflow design or prototype with evaluation cases",
+      "checks": [
+        "Do not upload documents to a new model provider implicitly",
+        "Do not treat retrieval scores as truth",
+        "Keep account and document permissions in the answer path"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A one-off summary of one supplied document",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me design a retrieval workflow that can show where answers came from. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me design a retrieval workflow that can show where answers came from. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

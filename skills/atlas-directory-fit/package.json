@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-directory-fit",
+  "title": "Directory Fit",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Choose directories that can send relevant buyers.",
+  "trigger": "The user wants directory listing research or submission preparation.",
+  "output": "A dated directory shortlist and submission-ready copy",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "ffacbfd36f05c41a10a7be5960d3ddee0c663bf0f265974760a3b89015e639ec",
+    "SKILL.md": "6739b748ede3f218a1b178e4c6e764ffee3ab536b685735d695b28a8fac61393",
+    "agents/openai.yaml": "4a1be573f4b4f3cc99700809ff6822c5a714f88c9a2abed4372cc814c58d7417",
+    "evals.json": "eaac9b176c4fd4968299393d9da96d9ea2425abc1a976ffe7030b03f9972c0b5"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-permissioned-message",
+  "title": "Permissioned Message",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Write a useful SMS sequence with clear timing and consent boundaries.",
+  "trigger": "The user requests business SMS copy or a messaging flow.",
+  "output": "An SMS draft and send-rule specification",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "2ad573a13125908617be867c0961e7272395297b3e429b73ad3de015329a6db0",
+    "SKILL.md": "de7dfe8fec5d7834e5db5b6984686ebf814ecea848ffd6216ff4bba957c9941c",
+    "agents/openai.yaml": "a584a5dcc9f27d2102745a761715520ba876680f112995b38c6318c0372ab588",
+    "evals.json": "7a7fb35c1eef919c6384017a83665bba76884e92bb689e5287805e5016ef708e"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-project-ledger-zht",
+  "title": "Project Ledger Zht",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Keep a resumable project plan in Traditional Chinese.",
+  "trigger": "The user requests Traditional Chinese planning files for a multi-step task.",
+  "output": "A Traditional Chinese ledger with task, findings, and progress files",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "74f60cbd5df0fa2fb2bd43f8429536f486333ee9e9ec4e58f8317db4aa2036b6",
+    "SKILL.md": "c29baf29e950230193cf60cf80f8fbc62ff77152df75143b0946031a3841ee03",
+    "agents/openai.yaml": "120a83f23be50afef51678b72fee666db24bca7a9e879b0256522510f7fb1779",
+    "evals.json": "141adf1d4c26493d63eceb222ec68afd6f6028bdab5247e0778bbb3ed1faf3ce"
+  }
+}

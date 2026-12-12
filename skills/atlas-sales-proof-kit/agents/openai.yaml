@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Sales Proof Kit"
+  short_description: "Give sellers the proof and language needed for a specific buying decision."
+  default_prompt: "Use $atlas-sales-proof-kit for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

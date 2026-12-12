@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-slide-workbench",
+  "title": "Slide Workbench",
+  "version": "0.1.0-alpha.1",
+  "category": "Documents",
+  "description": "Build editable slides whose story and layout survive export.",
+  "trigger": "The user needs a PPTX or POTX deck created, read, or edited.",
+  "output": "An editable presentation and render verification",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "17258d1fba2293de657ab9e733f11b03a1394305232c20392ec66db8985e3f88",
+    "SKILL.md": "3213845137ffcc814c20e96f21a61c0bc5962c851227779570aec9f69a0d80d4",
+    "agents/openai.yaml": "4276040d06e2808f49ab4723e1c46bef20eb962ee777fcbed0f481822045d678",
+    "evals.json": "a44bcbe5d659d8630fcc6f0f5df607a8b58ed7acfa6db7d3398da4807e25545d"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-project-ledger-ar",
+  "title": "Project Ledger Ar",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Keep a resumable project plan in Arabic.",
+  "trigger": "The user requests Arabic planning files or continuity for a multi-step task.",
+  "output": "An Arabic project ledger with task, findings, and progress files",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "6221ef33d1791a6d7252bbf40b16986cf0639452a77ac6bad91f5356228d4d14",
+    "SKILL.md": "503516bf4a006c4d0cd43f06cb084833a6ad1c25944347c81943fe29198b90ff",
+    "agents/openai.yaml": "6495c2628ccf0ff9faa6b286c1f3df2b55cf7d41568fae2652c1b4ca2dbffec5",
+    "evals.json": "739218e7da0522ca88c775320d9a439d09dd8ccd0be06c5f7de9022d00b83806"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-interface-redesign",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תשפר את העיצוב של המסך הזה ותבדוק שהוא עובד בנייד",
+      "expected_artifact": "A focused interface revision with before-and-after observations",
+      "checks": [
+        "Preserve essential actions and approved brand rules",
+        "Check readable contrast and keyboard focus",
+        "Distinguish inspected screens from inferred behavior"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A request for a new brand identity without an interface",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תשפר את העיצוב של המסך הזה ותבדוק שהוא עובד בנייד Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תשפר את העיצוב של המסך הזה ותבדוק שהוא עובד בנייד The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

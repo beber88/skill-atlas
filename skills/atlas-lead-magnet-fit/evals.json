@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-lead-magnet-fit",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me create a useful resource that earns a qualified next conversation.",
+      "expected_artifact": "A resource outline or draft plus a distribution brief",
+      "checks": [
+        "Do not collect more data than needed",
+        "Do not pretend a template is validated research",
+        "Explain what follows after signup"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "An interactive calculator or product-led free tool",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me create a useful resource that earns a qualified next conversation. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me create a useful resource that earns a qualified next conversation. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

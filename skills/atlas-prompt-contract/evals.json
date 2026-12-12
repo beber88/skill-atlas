@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-prompt-contract",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תעזור לי לנסח פרומפט מדויק עם תוצאה שאפשר לבדוק",
+      "expected_artifact": "A ready-to-use prompt with inputs and acceptance criteria",
+      "checks": [
+        "Do not request hidden chain of thought",
+        "Do not claim prompt compatibility without testing",
+        "Leave missing inputs as explicit placeholders"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A request to execute the task itself rather than write a prompt",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תעזור לי לנסח פרומפט מדויק עם תוצאה שאפשר לבדוק Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תעזור לי לנסח פרומפט מדויק עם תוצאה שאפשר לבדוק The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

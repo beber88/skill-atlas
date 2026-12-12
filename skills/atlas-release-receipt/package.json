@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-release-receipt",
+  "title": "Release Receipt",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Ship a release with a clear version, rollback path, and readback.",
+  "trigger": "The user authorizes a software release or publication.",
+  "output": "A release receipt and recovery notes",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "3742106620de0da5cc82acaad93fe0d455877bb9705ed263c594cff89f208c9f",
+    "SKILL.md": "63ea95e98025bc538a2080d195f350f2c5bb1385a255ecc53ee4579669941be8",
+    "agents/openai.yaml": "9496c886af70f5425d68672bb63b437c9c1c55d11e69d43407924b54acdcdd31",
+    "evals.json": "b6c86d450a742058aab0ff5515319eb16aceccc4f1cf67d31ba27c993ff7109d"
+  }
+}

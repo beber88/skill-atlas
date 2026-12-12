@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Mcp Service Design"
+  short_description: "Expose an integration through a small, well-defined MCP tool surface."
+  default_prompt: "Use $atlas-mcp-service-design for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

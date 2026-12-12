@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Partner Campaign"
+  short_description: "Design a partnership where both sides contribute measurable value."
+  default_prompt: "Use $atlas-partner-campaign for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

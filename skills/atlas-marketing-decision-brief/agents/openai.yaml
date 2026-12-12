@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Marketing Decision Brief"
+  short_description: "Pressure-test a marketing decision from distinct commercial perspectives."
+  default_prompt: "Use $atlas-marketing-decision-brief for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-first-value-path",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me shorten the path from signup to meaningful value.",
+      "expected_artifact": "An onboarding flow and activation measurement plan",
+      "checks": [
+        "Do not equate account creation with value",
+        "Keep necessary security and consent steps",
+        "Separate a demo from a real customer journey"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Cancellation recovery for established customers",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me shorten the path from signup to meaningful value. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me shorten the path from signup to meaningful value. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

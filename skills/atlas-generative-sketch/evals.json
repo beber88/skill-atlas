@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-generative-sketch",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me create a reproducible generative artwork with intentional parameters.",
+      "expected_artifact": "A working generative sketch and reproducible seed notes",
+      "checks": [
+        "Create original composition rather than imitating a living artist's signature",
+        "Do not claim a render without inspecting it",
+        "Keep randomness reproducible when requested"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Editing a photograph or generating a marketing image",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me create a reproducible generative artwork with intentional parameters. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me create a reproducible generative artwork with intentional parameters. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

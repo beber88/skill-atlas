@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Buyer Decision Friction"
+  short_description: "Use buyer psychology to clarify a decision without deceptive pressure."
+  default_prompt: "Use $atlas-buyer-decision-friction for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

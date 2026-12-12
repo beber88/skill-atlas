@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-focus-steps",
+  "title": "Focus Steps",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Turn an overwhelming task into a startable sequence.",
+  "trigger": "The user feels stuck, requests lower cognitive load, or wants clear next actions.",
+  "output": "A short action ladder with a visible completion condition",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "d386b643cf68fd8e88e8138944cfebcc6123cdbf66c0bb7d48d43f804ea3e7ba",
+    "SKILL.md": "cfab517bdbeb0d8a44c5bd1f8482466c3df1328f8caefa21b1e19d4a0b1baf39",
+    "agents/openai.yaml": "bb3e946066d3b50485be8a439a3b6a90f238c05d933e536439011b4bc6157b9b",
+    "evals.json": "a382c9b017fea95c97744a85d6b3da82438f4121d7debbbe6782308b391526ec"
+  }
+}

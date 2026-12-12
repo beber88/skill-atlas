@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-lifecycle-email",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me connect lifecycle messages to the next useful customer action.",
+      "expected_artifact": "A lifecycle sequence and trigger map",
+      "checks": [
+        "Do not send to suppressed recipients",
+        "Do not use opens as the sole success measure",
+        "Keep transactional and promotional purposes distinct"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Cold outreach to people with no customer relationship",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me connect lifecycle messages to the next useful customer action. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me connect lifecycle messages to the next useful customer action. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

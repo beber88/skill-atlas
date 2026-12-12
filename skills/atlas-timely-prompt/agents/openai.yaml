@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Timely Prompt"
+  short_description: "Use an interruptive prompt only when its timing earns the interruption."
+  default_prompt: "Use $atlas-timely-prompt for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

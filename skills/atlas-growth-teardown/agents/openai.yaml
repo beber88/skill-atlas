@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Growth Teardown"
+  short_description: "Reconstruct a company's growth choices from dated public evidence."
+  default_prompt: "Use $atlas-growth-teardown for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

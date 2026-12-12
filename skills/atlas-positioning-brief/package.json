@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-positioning-brief",
+  "title": "Positioning Brief",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Explain who the product is for and why its difference matters.",
+  "trigger": "The user wants positioning, messaging, or a product-marketing brief.",
+  "output": "A positioning brief and message hierarchy",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "16222465877ee667186b337c95e10f05a565636d46df953fa460ea519fd58d46",
+    "SKILL.md": "6796b425610ba05356be5f7e4a816b8a736b007b04aac0555ac53ab2ba5d57da",
+    "agents/openai.yaml": "2c8a756687041255e7dcd17786918bed3f5e786f57121074530913b7c75614b7",
+    "evals.json": "7f012ff016371e4efc8eca5f354972a6a6e96ace4021b274c09e869db74ef9ac"
+  }
+}

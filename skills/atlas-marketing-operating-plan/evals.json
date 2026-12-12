@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-marketing-operating-plan",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תבנה תוכנית שיווק לפי התקציב והקהל שלנו",
+      "expected_artifact": "A marketing operating plan with a prioritized first month",
+      "checks": [
+        "Keep unvalidated assumptions visible",
+        "Do not invent conversion rates",
+        "Do not allocate the same budget twice"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A single-channel tactical audit",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תבנה תוכנית שיווק לפי התקציב והקהל שלנו Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תבנה תוכנית שיווק לפי התקציב והקהל שלנו The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

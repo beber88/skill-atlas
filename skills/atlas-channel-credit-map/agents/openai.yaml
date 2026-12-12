@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Channel Credit Map"
+  short_description: "Explain channel contribution without pretending attribution is causality."
+  default_prompt: "Use $atlas-channel-credit-map for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

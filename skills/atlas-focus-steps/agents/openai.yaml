@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Focus Steps"
+  short_description: "Turn an overwhelming task into a startable sequence."
+  default_prompt: "Use $atlas-focus-steps for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

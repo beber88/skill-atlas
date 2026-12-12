@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-change-impact-map",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "מה השינוי הזה בקוד עלול לשבור",
+      "expected_artifact": "A change-impact memo linked to the diff",
+      "checks": [
+        "Do not invent affected paths",
+        "Do not treat style preference as a defect",
+        "Verify line references against the current diff"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A complete review of an unchanged repository",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "מה השינוי הזה בקוד עלול לשבור Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "מה השינוי הזה בקוד עלול לשבור The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

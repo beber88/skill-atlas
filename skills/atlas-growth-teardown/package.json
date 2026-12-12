@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-growth-teardown",
+  "title": "Growth Teardown",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Reconstruct a company's growth choices from dated public evidence.",
+  "trigger": "The user wants a marketing teardown of a named business.",
+  "output": "A sourced teardown with a transferable experiment shortlist",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "050001182022354569803ea87e9452403f3cf7a04a2c810ec536b705380e676b",
+    "SKILL.md": "37521fb54707499aa006996fee7970e951678bbec567129d73e309032d78d361",
+    "agents/openai.yaml": "92fd43d2982967ff85f5bf9a7011a20ce4cbecd138c87dd4410e110d490d0611",
+    "evals.json": "89759c550732157ff1b9d263c4070d40f6f7c87c2e8b44f176ab49535bc976d6"
+  }
+}

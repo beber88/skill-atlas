@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-growth-teardown",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תחקור מה החברה הזאת עושה בשיווק עם מקורות",
+      "expected_artifact": "A sourced teardown with a transferable experiment shortlist",
+      "checks": [
+        "Do not present correlation as causation",
+        "Label traffic and revenue estimates",
+        "Keep absent evidence distinct from inactivity"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A generic competitor feature checklist",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תחקור מה החברה הזאת עושה בשיווק עם מקורות Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תחקור מה החברה הזאת עושה בשיווק עם מקורות The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-visual-composition",
+  "title": "Visual Composition",
+  "version": "0.1.0-alpha.1",
+  "category": "Design",
+  "description": "Create a static visual with a clear focal point and export target.",
+  "trigger": "The user wants a poster, illustration layout, print, or static graphic.",
+  "output": "A finished static visual or production-ready design file",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "83f5f0f14a6aea7bb8940643955d60b717ba668442c917de7bb2bc8124154be2",
+    "SKILL.md": "f24dd0cd236c7785db7efe38cbdca97cb24a36b0b50ead84bd06ebb98645f93f",
+    "agents/openai.yaml": "efec99424541847beb7e0768e09db763c98a3cbfc82652c40dfeed4852ce53ad",
+    "evals.json": "f4cfe648a3ad3ab915f3cfb2a89ee44926fe082d50f2ed70585a43059146636a"
+  }
+}

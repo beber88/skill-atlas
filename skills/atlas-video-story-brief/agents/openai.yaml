@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Video Story Brief"
+  short_description: "Turn one audience insight into a producible video story."
+  default_prompt: "Use $atlas-video-story-brief for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

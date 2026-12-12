@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-page-system-design",
+  "title": "Page System Design",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Design scalable pages that each answer a real distinct question.",
+  "trigger": "The user requests programmatic SEO or a templated page system.",
+  "output": "A page-system specification and reviewed sample",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "bfec2c87676a22bae439285ef2115c05a8b93b9bd02c038fb65cad94984a53c8",
+    "SKILL.md": "24673fb2e48d713c5c48ff0927fa3c25b6ebe1807d3ad7ee1c71c3a52ad06ba7",
+    "agents/openai.yaml": "b85a94f145f42e11dd096e4859eb7788b3aa1dead057034d88d7718a0cff1783",
+    "evals.json": "b56ad3a438cf2c33b2789b7880f0bb268763aa151c9357e9fcd9d40dae1da07f"
+  }
+}

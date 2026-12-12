@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-intent-evidence-map",
+  "title": "Intent Evidence Map",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Recover the owner's actual goals from what they asked for.",
+  "trigger": "The user requests a synthesis of goals across supplied conversations or notes.",
+  "output": "A sourced goal map and next-decision list",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "79480a9e01512cce41425b2591459ea5acb1cab3bee37b639e93d79b582e39fe",
+    "SKILL.md": "e20c168a082367f97a1d06485a12974c6aaa4599263eadd67860175634b4e4fa",
+    "agents/openai.yaml": "e72a1dd9b8f035bae0ce8d2cff4e401c3b84c1bce5ba44cf3cdfb4b6dbac1d87",
+    "evals.json": "3fc6b025b6bd1a7f982e897dfae8bad62aae3b6d56e648408518eb412875baaf"
+  }
+}

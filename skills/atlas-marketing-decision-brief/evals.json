@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-marketing-decision-brief",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me pressure-test a marketing decision from distinct commercial perspectives.",
+      "expected_artifact": "A decision brief with explicit tradeoffs",
+      "checks": [
+        "Distinct perspectives are analytical lenses, not surveyed experts",
+        "Do not invent consensus",
+        "Do not spawn agents unless separately authorized"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Generating a long list of unrelated tactics",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me pressure-test a marketing decision from distinct commercial perspectives. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me pressure-test a marketing decision from distinct commercial perspectives. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

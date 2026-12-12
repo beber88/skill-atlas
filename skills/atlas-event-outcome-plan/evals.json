@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-event-outcome-plan",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me design an event around qualified conversations and follow-through.",
+      "expected_artifact": "An event brief with run-of-show and follow-up plan",
+      "checks": [
+        "Do not equate registrations with attendance",
+        "Do not fabricate speakers or sponsors",
+        "Keep attendee data within its stated purpose"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "An ongoing online community plan",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me design an event around qualified conversations and follow-through. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me design an event around qualified conversations and follow-through. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

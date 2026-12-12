@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-partner-campaign",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me design a partnership where both sides contribute measurable value.",
+      "expected_artifact": "A joint campaign brief and partner-facing proposal",
+      "checks": [
+        "Do not invent partner approval",
+        "Define permission for shared leads",
+        "Avoid counting the same lead twice"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A paid influencer sponsorship negotiation",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me design a partnership where both sides contribute measurable value. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me design a partnership where both sides contribute measurable value. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-workstream-status",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me make parallel work visible without inventing coordination.",
+      "expected_artifact": "A workstream status note with source freshness",
+      "checks": [
+        "Do not send messages to others without instruction",
+        "Do not create agents merely to simulate a standup",
+        "Separate reported status from verified changes"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "An individual task update with no workstreams",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me make parallel work visible without inventing coordination. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me make parallel work visible without inventing coordination. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

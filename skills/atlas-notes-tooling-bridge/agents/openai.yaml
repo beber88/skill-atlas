@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Notes Tooling Bridge"
+  short_description: "Translate a note-taking task into the available tool's real commands."
+  default_prompt: "Use $atlas-notes-tooling-bridge for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

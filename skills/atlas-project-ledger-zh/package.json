@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-project-ledger-zh",
+  "title": "Project Ledger Zh",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Keep a resumable project plan in Simplified Chinese.",
+  "trigger": "The user requests Simplified Chinese planning files for a multi-step task.",
+  "output": "A Simplified Chinese ledger with task, findings, and progress files",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "37d0aca34b3649501f633c96f01d51fff70b0f56870f3c1779b866e3f8fc6205",
+    "SKILL.md": "0d30c72381f52dc2cab373c59ef61fb8dd467e922795e6bc84b58ed6ef06820d",
+    "agents/openai.yaml": "c386c4cc2ddea8816537f2ec7a71267ac2493fd1456e52f2e884b2c6c3de59fe",
+    "evals.json": "9b8bdae0d443f303e9933708e2ced86931b1cd9c18292f72cd5d1adfb197ae59"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Memory Policy Check"
+  short_description: "Check a derived memory view against its declared boundaries."
+  default_prompt: "Use $atlas-memory-policy-check for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

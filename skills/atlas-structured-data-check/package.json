@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-structured-data-check",
+  "title": "Structured Data Check",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Make structured data match what the page actually says.",
+  "trigger": "The user needs schema.org markup or a structured-data audit.",
+  "output": "A JSON-LD block and validation checklist",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "7bda305336d909875105f34321d24876ef6099d02f16f57391b04f2151b1a73d",
+    "SKILL.md": "d72455dc02b23467906d13009f644270e9ca588298175e12fa14b9fed46d66f9",
+    "agents/openai.yaml": "cc78316adbe9c24461ddff84316e88cc5e0743d50fe8acd201de86382f6f038e",
+    "evals.json": "16259b15a03d0d324c84d2bc8e35971bfad7d7510c3c9d945afe05a2240103d7"
+  }
+}

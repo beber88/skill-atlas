@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-event-outcome-plan",
+  "title": "Event Outcome Plan",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Design an event around qualified conversations and follow-through.",
+  "trigger": "The user wants a webinar, conference, booth, or launch-event plan.",
+  "output": "An event brief with run-of-show and follow-up plan",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "f1a9c03822b5eb86ea4dae281d346468907cbc2ed2543ca8a90caf148ae48e40",
+    "SKILL.md": "e8b306f1a8c93ab328996b5f36904175866ddb1598b002b7540f854b427b4362",
+    "agents/openai.yaml": "3f44b0872f18629aa4cd078c4a66bcae0b23a2ad9c35b7cd7241837b668acfa2",
+    "evals.json": "ab9c0458c904804ee467ad0114282d8d8da9b0b98396f8e079a45e9d7a8e4704"
+  }
+}

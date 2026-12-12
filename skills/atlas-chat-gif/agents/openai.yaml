@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Chat Gif"
+  short_description: "Make a small readable animation for chat."
+  default_prompt: "Use $atlas-chat-gif for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

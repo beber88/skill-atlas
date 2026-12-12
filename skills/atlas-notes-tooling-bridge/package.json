@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-notes-tooling-bridge",
+  "title": "Notes Tooling Bridge",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Translate a note-taking task into the available tool's real commands.",
+  "trigger": "The user asks to use Knap or a named note automation integration.",
+  "output": "A tool-specific operation plan or verified note change",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "2eb724bbef7a0985c424690d81e0f925fb31a54444fd80c7b626dfd29c4bae50",
+    "SKILL.md": "17c74b4159e2ffb1cbf604fa94abc48e52465881db3787b957f58066a346580c",
+    "agents/openai.yaml": "399d2afb1a21ca147529154a4aad324725b1ff353869b9ae6c56f63c3509d4b9",
+    "evals.json": "0e41ffcaa4866bdbde82987137e0073f3c8f5998876f7b4752dc6751132be540"
+  }
+}

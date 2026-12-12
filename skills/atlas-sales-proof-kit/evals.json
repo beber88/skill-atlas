@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-sales-proof-kit",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me give sellers the proof and language needed for a specific buying decision.",
+      "expected_artifact": "A sales-ready asset with evidence notes",
+      "checks": [
+        "Do not invent customer results",
+        "Do not misrepresent competitors",
+        "Include where the offer is a poor fit"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A generic motivational sales training speech",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me give sellers the proof and language needed for a specific buying decision. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me give sellers the proof and language needed for a specific buying decision. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

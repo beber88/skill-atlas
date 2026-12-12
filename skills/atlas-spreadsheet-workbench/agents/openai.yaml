@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Spreadsheet Workbench"
+  short_description: "Make spreadsheets whose formulas, data meaning, and layout can be checked."
+  default_prompt: "Use $atlas-spreadsheet-workbench for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

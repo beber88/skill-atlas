@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-post-release-watch",
+  "title": "Post Release Watch",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Verify a new release under real operating conditions.",
+  "trigger": "The user asks to watch a release after deployment.",
+  "output": "A post-release verification receipt",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "b95e1e4d8ee7071314f535583aade0bb9d41caf827323c0b85e6754880a13fce",
+    "SKILL.md": "9b87263f1a24b690c01ce85052150bfcf413bcb9a98bff2a35b3c8e6faa6e582",
+    "agents/openai.yaml": "0d7ddf26e379f970d6709a34739b880b3207e5b228e1500490aa82f87fedc528",
+    "evals.json": "d4c88e2087195d3a3efdc01f583c055ed581b03d51aef572a6fa6be17c4a8aca"
+  }
+}

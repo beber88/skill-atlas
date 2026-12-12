@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Offer Architecture"
+  short_description: "Build an offer whose value and limits are easy to understand."
+  default_prompt: "Use $atlas-offer-architecture for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

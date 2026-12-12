@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-growth-idea-backlog",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me generate growth ideas that fit the business's actual constraints.",
+      "expected_artifact": "A prioritized experiment backlog",
+      "checks": [
+        "Do not invent audience or traffic data",
+        "Do not rank with fake precision",
+        "Avoid tactics that require unavailable capabilities"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A complete annual marketing operating plan",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me generate growth ideas that fit the business's actual constraints. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me generate growth ideas that fit the business's actual constraints. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

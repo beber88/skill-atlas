@@ -1,0 +1,45 @@
+---
+name: atlas-repository-map
+description: "Build a navigable architecture map from the actual code. Use when the user asks to understand an unfamiliar repository or its architecture."
+license: MIT
+metadata:
+  author: beber88
+  version: "0.1.0-alpha.1"
+  category: engineering
+---
+
+# Repository Map
+
+Build a navigable architecture map from the actual code.
+
+## Choose this workflow
+
+The user asks to understand an unfamiliar repository or its architecture. Interpret the user's intended outcome in their own language; an exact skill name is unnecessary. Read relevant conversation context before asking for inputs that may already be available.
+
+A nearby request this skill does **not** own: a narrow question about one known function.
+
+## Establish the job
+
+Identify the target artifact or system, the intended reader or user, and the observable result. Ask for missing information only when it changes the work materially. Use explicit assumptions for low-risk gaps and leave consequential unknowns visible.
+
+## Work through the domain
+
+1. Identify entrypoints, package boundaries, tests, and deployment surfaces.
+2. Trace one representative request or execution path.
+3. Map modules and their real dependencies using file and symbol evidence.
+4. Deliver a small architecture map with uncertainties and next inspection points.
+
+## Delivery contract
+
+Deliver: **A repository map linked to inspected files.** Use the user's requested language and format. Include evidence for material conclusions, distinguish inspected or executed results from proposed work, and identify the next action only when work remains.
+
+## Check before calling it done
+
+- Exclude secret-bearing files and dependencies.
+- Do not claim exhaustive understanding from filenames.
+- Distinguish declared dependencies from runtime paths.
+- Compare the delivered result to the actual request and report material gaps.
+
+## Tool boundary
+
+Use tools advertised by the current host. When a required connector, runtime, renderer, or account is unavailable, explain what can be produced now and what remains unverified. Skill selection adds workflow guidance; it does not grant permission to publish, send, deploy, install software, or read unrelated sources. Respect the user's existing authorization and the host's permission rules.

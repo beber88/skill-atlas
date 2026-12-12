@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-release-receipt",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me ship a release with a clear version, rollback path, and readback.",
+      "expected_artifact": "A release receipt and recovery notes",
+      "checks": [
+        "Do not release uncommitted private files",
+        "Do not equate a tag with successful deployment",
+        "Do not bypass failing required checks"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Implementing a feature before it is release-ready",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me ship a release with a clear version, rollback path, and readback. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me ship a release with a clear version, rollback path, and readback. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

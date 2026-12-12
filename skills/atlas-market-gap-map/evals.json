@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-market-gap-map",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me map the alternatives a buyer actually considers.",
+      "expected_artifact": "A buyer-centered alternatives map and testable positioning hypothesis",
+      "checks": [
+        "Avoid unsupported market-share claims",
+        "Date pricing observations",
+        "Do not confuse an empty quadrant with demand"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A detailed teardown of one company",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me map the alternatives a buyer actually considers. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me map the alternatives a buyer actually considers. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

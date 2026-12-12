@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Event Outcome Plan"
+  short_description: "Design an event around qualified conversations and follow-through."
+  default_prompt: "Use $atlas-event-outcome-plan for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

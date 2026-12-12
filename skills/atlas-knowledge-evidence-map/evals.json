@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-knowledge-evidence-map",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me connect documents into a source-backed knowledge map.",
+      "expected_artifact": "A knowledge map with claim-level provenance",
+      "checks": [
+        "Do not merge similar names without evidence",
+        "Do not present a model inference as a quoted fact",
+        "Do not silently discard conflicting sources"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A code dependency graph without document claims",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me connect documents into a source-backed knowledge map. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me connect documents into a source-backed knowledge map. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

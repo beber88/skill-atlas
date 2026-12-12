@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-anthropic-integration",
+  "title": "Anthropic Integration",
+  "version": "0.1.0-alpha.1",
+  "category": "Engineering",
+  "description": "Build a Claude integration from current official API contracts.",
+  "trigger": "The user is implementing or debugging the Claude API or Anthropic SDK.",
+  "output": "An integration change with versioned documentation references",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "fe6c065a0db0a046dd9545a0f95444341b163d27e36b4060c9a79c9ea6fe9815",
+    "SKILL.md": "a512ae097d21121a9ecb0421c05ef29ea60877f98bea5236b4f40ed3472cfdfa",
+    "agents/openai.yaml": "994df6a5241058e18afe6450ec0600c038105bdb88ec8e2a02a911ec55ed6512",
+    "evals.json": "32a6e514bca05c47750c4aa5723d3ab82bd7bdc62b7571bbeb1cf52a4ec14453"
+  }
+}

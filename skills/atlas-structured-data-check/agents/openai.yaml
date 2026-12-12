@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Structured Data Check"
+  short_description: "Make structured data match what the page actually says."
+  default_prompt: "Use $atlas-structured-data-check for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

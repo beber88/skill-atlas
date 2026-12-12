@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-conversion-copy",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תכתוב עמוד מכירה עם מסר ברור והוכחות אמיתיות",
+      "expected_artifact": "A ready-to-review copy draft with a claim checklist",
+      "checks": [
+        "Do not invent testimonials or scarcity",
+        "Use specific benefits without guaranteed outcomes",
+        "Keep the next action clear"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A line edit of a finished draft",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תכתוב עמוד מכירה עם מסר ברור והוכחות אמיתיות Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תכתוב עמוד מכירה עם מסר ברור והוכחות אמיתיות The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

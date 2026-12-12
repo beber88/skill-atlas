@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-brand-application",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me apply the supplied brand consistently across an artifact.",
+      "expected_artifact": "A branded artifact and concise consistency check",
+      "checks": [
+        "Do not assume a brand from an unrelated project",
+        "Do not invent approval or licensed assets",
+        "Do not substitute another company's identity"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Inventing a new brand identity from scratch",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me apply the supplied brand consistently across an artifact. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me apply the supplied brand consistently across an artifact. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

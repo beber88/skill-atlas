@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Project Story Film"
+  short_description: "Turn a real project into a short, evidence-backed showcase."
+  default_prompt: "Use $atlas-project-story-film for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

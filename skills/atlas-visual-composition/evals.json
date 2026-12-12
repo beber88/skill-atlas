@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-visual-composition",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me create a static visual with a clear focal point and export target.",
+      "expected_artifact": "A finished static visual or production-ready design file",
+      "checks": [
+        "Do not claim print readiness without checking size and color requirements",
+        "Do not invent asset rights",
+        "Use the user's exact required text"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "An interactive website or animated scene",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me create a static visual with a clear focal point and export target. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me create a static visual with a clear focal point and export target. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

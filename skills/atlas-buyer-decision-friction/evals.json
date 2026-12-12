@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-buyer-decision-friction",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me use buyer psychology to clarify a decision without deceptive pressure.",
+      "expected_artifact": "A decision-friction analysis and testable design changes",
+      "checks": [
+        "Do not diagnose customers",
+        "Do not fabricate scarcity or social proof",
+        "Avoid treating a bias label as causal evidence"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A clinical mental-health question",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me use buyer psychology to clarify a decision without deceptive pressure. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me use buyer psychology to clarify a decision without deceptive pressure. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

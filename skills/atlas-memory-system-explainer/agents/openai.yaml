@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Memory System Explainer"
+  short_description: "Explain a memory system from its actual data flow."
+  default_prompt: "Use $atlas-memory-system-explainer for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

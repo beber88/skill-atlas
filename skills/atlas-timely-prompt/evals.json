@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-timely-prompt",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me use an interruptive prompt only when its timing earns the interruption.",
+      "expected_artifact": "A prompt specification with targeting and accessibility checks",
+      "checks": [
+        "Do not block essential tasks unnecessarily",
+        "Preserve keyboard and screen-reader access",
+        "Do not treat impressions as unique people"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A full-page landing experience",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me use an interruptive prompt only when its timing earns the interruption. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me use an interruptive prompt only when its timing earns the interruption. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

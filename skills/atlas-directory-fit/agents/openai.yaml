@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Directory Fit"
+  short_description: "Choose directories that can send relevant buyers."
+  default_prompt: "Use $atlas-directory-fit for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

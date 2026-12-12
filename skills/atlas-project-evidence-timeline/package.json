@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-project-evidence-timeline",
+  "title": "Project Evidence Timeline",
+  "version": "0.1.0-alpha.1",
+  "category": "Knowledge",
+  "description": "Reconstruct a project's story without smoothing over uncertainty.",
+  "trigger": "The user wants a project history or chronological report.",
+  "output": "A sourced narrative timeline",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "dbe6c16d253fcc80f7e12ea4c455878df2381aad0e65563a4769c9c7e51079e4",
+    "SKILL.md": "41083fe1c723a87027f5a4bbd22688d81f0c2c09bc04e11ead1d45402bb712e7",
+    "agents/openai.yaml": "9fa6d7e7a418a87d3df83fbf3110eb4c3c1040e3c02c43d467bf78cc175c0940",
+    "evals.json": "1fecbf7d7f68a619333c9b87d54b4db175aa79542223684135958993c9a30e8e"
+  }
+}

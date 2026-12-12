@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-customer-evidence",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תנתח את ראיונות הלקוחות ותזהה דפוסים מבוססים",
+      "expected_artifact": "An interview guide or sourced research synthesis",
+      "checks": [
+        "Do not fabricate respondents",
+        "Separate stated preference from observed behavior",
+        "Keep identifiable interview details private"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A fictional buyer persona presented as research",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תנתח את ראיונות הלקוחות ותזהה דפוסים מבוססים Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תנתח את ראיונות הלקוחות ותזהה דפוסים מבוססים The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

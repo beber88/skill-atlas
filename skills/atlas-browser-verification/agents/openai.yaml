@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Browser Verification"
+  short_description: "Verify a web app through real user actions and observable results."
+  default_prompt: "Use $atlas-browser-verification for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

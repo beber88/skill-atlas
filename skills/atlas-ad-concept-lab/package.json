@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-ad-concept-lab",
+  "title": "Ad Concept Lab",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Create ad concepts with distinct reasons to believe.",
+  "trigger": "The user needs advertising concepts, hooks, copy, or storyboards.",
+  "output": "A concept set with production briefs and claim provenance",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "ed72f2e98e79f29e18f8a78d3c98b13e4281ddc54103e137e237eb5662ae66aa",
+    "SKILL.md": "c20c329e7eec89e69ccfbc483e80e2053b4ee0476d48e02fb6f42dca087ac08a",
+    "agents/openai.yaml": "4a46b944d8796530c6a008eaf053839b5fe6b9f4b6bc2653935823de7bfef3c8",
+    "evals.json": "840c920c1f430995d0b14b9115ab08cb770a457d99477e38db0f6774be7d891f"
+  }
+}

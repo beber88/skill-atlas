@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Pricing Economics"
+  short_description: "Connect willingness to pay to a sustainable pricing structure."
+  default_prompt: "Use $atlas-pricing-economics for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

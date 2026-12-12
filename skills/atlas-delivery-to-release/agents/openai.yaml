@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Delivery To Release"
+  short_description: "Carry a software change through a verified release boundary."
+  default_prompt: "Use $atlas-delivery-to-release for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

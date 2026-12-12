@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-lifecycle-email",
+  "title": "Lifecycle Email",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Connect lifecycle messages to the next useful customer action.",
+  "trigger": "The user wants onboarding, activation, renewal, or reactivation emails.",
+  "output": "A lifecycle sequence and trigger map",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "ec204f4adf3d8d7252d3636cce7c6291ac8bdf1c4ae14537d8d07355517d3747",
+    "SKILL.md": "f6291ccbb95186652770e2c5fb8968e9d6320ddf70a6d8dc48143d68b176eff7",
+    "agents/openai.yaml": "c5bdc9d835b742ea8a8deb58024567a01e3d55ad85096eed4f11e041cf198056",
+    "evals.json": "45a7c86544a87181fe1aaccc21d7682a1eef7e0ea409fb4fc1a2eede3690382c"
+  }
+}

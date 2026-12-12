@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-customer-evidence",
+  "title": "Customer Evidence",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Turn customer conversations into decision-ready evidence.",
+  "trigger": "The user needs interview design or synthesis of customer research.",
+  "output": "An interview guide or sourced research synthesis",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "162e1e4db5fb69944acacd4ae7e7d42cc266cd8367cc1b8ad227405003630b26",
+    "SKILL.md": "affbe75ee6841daa7e1bcd6f702463a9f8f26a1a1373852527a05e69454f9e68",
+    "agents/openai.yaml": "501e6cd984ae722711bd7d36c67caad6769845b15f0a594b547df07a32be6f13",
+    "evals.json": "2b484b483c63cf8e182f7959abdf3c8901cd64985f50c8824b8b293353c5e78d"
+  }
+}

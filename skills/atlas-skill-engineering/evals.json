@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-skill-engineering",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "תבנה סקיל עם טריגרים ברורים ובדיקות שימוש",
+      "expected_artifact": "A self-contained skill package with evaluation cases",
+      "checks": [
+        "Do not claim quality from a syntactic check alone",
+        "Do not broaden a skill to unrelated requests",
+        "Preserve upstream licenses for reused material"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Executing a task using an already suitable skill",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "תבנה סקיל עם טריגרים ברורים ובדיקות שימוש Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "תבנה סקיל עם טריגרים ברורים ובדיקות שימוש The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

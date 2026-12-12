@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 First Value Path"
+  short_description: "Shorten the path from signup to meaningful value."
+  default_prompt: "Use $atlas-first-value-path for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

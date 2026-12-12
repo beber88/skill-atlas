@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-qualified-prospect-plan",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me build a prospecting process around evidence of fit.",
+      "expected_artifact": "A qualification rubric and sourced prospect queue",
+      "checks": [
+        "A lead is not a verified buyer",
+        "Do not scrape prohibited or inaccessible data",
+        "Do not initiate outreach without instruction"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Writing copy to an already defined recipient",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me build a prospecting process around evidence of fit. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me build a prospecting process around evidence of fit. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

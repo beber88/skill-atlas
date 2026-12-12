@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Agent Cost Ledger"
+  short_description: "Reconcile agent spending from actual usage and billing evidence."
+  default_prompt: "Use $atlas-agent-cost-ledger for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

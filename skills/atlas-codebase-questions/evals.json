@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-codebase-questions",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me answer repository questions with a traceable chain of code evidence.",
+      "expected_artifact": "A concise answer with code evidence and scope limits",
+      "checks": [
+        "Do not answer from naming alone",
+        "Do not search unrelated workspaces",
+        "Separate expected behavior from observed execution"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Designing an entirely new application",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me answer repository questions with a traceable chain of code evidence. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me answer repository questions with a traceable chain of code evidence. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

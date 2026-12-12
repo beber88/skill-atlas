@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Qualified Prospect Plan"
+  short_description: "Build a prospecting process around evidence of fit."
+  default_prompt: "Use $atlas-qualified-prospect-plan for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

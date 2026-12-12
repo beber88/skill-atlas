@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-conversion-proof",
+  "title": "Conversion Proof",
+  "version": "0.1.0-alpha.1",
+  "category": "Growth",
+  "description": "Prove that a conversion event means what the business thinks it means.",
+  "trigger": "The user needs conversion tracking implementation or debugging.",
+  "output": "An event specification and evidence of the tested path",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "125592e852c478ffa20a959be94320664a0c1836d6b2ff06177ae694aa67bb65",
+    "SKILL.md": "5b8bfc8f1ec0944dbed8086f3ae907a19426ea676a44375636fb1becb5ffa1cd",
+    "agents/openai.yaml": "8d5f628fe32aec0d68d1833492f01ae4e406433cdc4b1bcfdfbe3157921b938d",
+    "evals.json": "8bb1fc39b93ea6a820d4bceb434cb241650eda265683655fc0f5fb6989fc55fb"
+  }
+}

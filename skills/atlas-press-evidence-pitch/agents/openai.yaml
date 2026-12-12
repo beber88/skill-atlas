@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Press Evidence Pitch"
+  short_description: "Turn a real development into a credible press story."
+  default_prompt: "Use $atlas-press-evidence-pitch for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

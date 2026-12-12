@@ -1,0 +1,6 @@
+interface:
+  display_name: "Atlas \u00b7 Earned Link Plan"
+  short_description: "Find reasons another site would genuinely reference your work."
+  default_prompt: "Use $atlas-earned-link-plan for this task and show the evidence behind the result."
+policy:
+  allow_implicit_invocation: true

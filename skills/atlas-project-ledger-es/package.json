@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "atlas-project-ledger-es",
+  "title": "Project Ledger Es",
+  "version": "0.1.0-alpha.1",
+  "category": "Productivity",
+  "description": "Keep a resumable project plan in Spanish.",
+  "trigger": "The user requests Spanish planning files or continuity for a multi-step task.",
+  "output": "A Spanish project ledger with task, findings, and progress files",
+  "license": "MIT",
+  "author": "beber88",
+  "quality": "alpha-structural-checks-only",
+  "files": {
+    "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
+    "README.md": "0d7d0a5d41ea07f2ed43a375e8fc2a834fa6add20094704f6f56c5b827342750",
+    "SKILL.md": "34e06eb3c6577097c2b3f01b7554a0daf834f0dfc3dde66bb1a46d53d50506ca",
+    "agents/openai.yaml": "c01bfa23ed3645b07e38add111e0f6febe07cbdf87d000eb15d7312323a09334",
+    "evals.json": "c62a1d37e36bcfd4ccb0160593de622bfb4b10c0bcebda90cf68e72ce6605edc"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-document-collaboration",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me coauthor a document around the reader's decision and evidence needs.",
+      "expected_artifact": "A coherent draft with unresolved inputs clearly marked",
+      "checks": [
+        "Do not invent organizational facts",
+        "Keep sensitive source material within its audience",
+        "Do not over-interview when sufficient context exists"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "A file-format conversion with no writing work",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me coauthor a document around the reader's decision and evidence needs. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me coauthor a document around the reader's decision and evidence needs. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}

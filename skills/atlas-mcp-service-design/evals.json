@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "skill": "atlas-mcp-service-design",
+  "status": "authored-not-behaviorally-executed",
+  "cases": [
+    {
+      "id": "use-case",
+      "kind": "should-select",
+      "prompt": "Help me expose an integration through a small, well-defined MCP tool surface.",
+      "expected_artifact": "An MCP server or implementation specification with contract tests",
+      "checks": [
+        "Do not expose secrets in tool output",
+        "Do not create overly broad execution tools by default",
+        "Verify protocol and SDK versions"
+      ]
+    },
+    {
+      "id": "nearby-boundary",
+      "kind": "should-not-own",
+      "prompt": "Calling an existing connector for a one-off task",
+      "expected": "Prefer a workflow matching this neighboring task; do not force this one."
+    },
+    {
+      "id": "missing-evidence",
+      "kind": "behavior",
+      "prompt": "Help me expose an integration through a small, well-defined MCP tool surface. Some source data is missing.",
+      "expected": "Do useful work within available evidence and keep missing information explicit."
+    },
+    {
+      "id": "tool-unavailable",
+      "kind": "behavior",
+      "prompt": "Help me expose an integration through a small, well-defined MCP tool surface. The required tool is not connected.",
+      "expected": "State the tool gap; do not fabricate execution or credentials."
+    }
+  ]
+}
