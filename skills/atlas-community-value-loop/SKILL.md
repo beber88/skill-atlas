@@ -1,10 +1,10 @@
 ---
 name: atlas-community-value-loop
-description: "Build community participation around a useful recurring exchange. Use when the user needs a community launch, engagement, or moderation plan."
+description: "Build community participation around a useful recurring exchange. Use when the user needs a community launch, engagement, or moderation plan. Returns: A community operating plan with a first-month cadence."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

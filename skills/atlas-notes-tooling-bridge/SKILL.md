@@ -1,10 +1,10 @@
 ---
 name: atlas-notes-tooling-bridge
-description: "Translate a note-taking task into the available tool's real commands. Use when the user asks to use Knap or a named note automation integration."
+description: "Translate a note-taking task into the available tool's real commands. Use when the user asks to use Knap or a named note automation integration. Returns: A tool-specific operation plan or verified note change."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

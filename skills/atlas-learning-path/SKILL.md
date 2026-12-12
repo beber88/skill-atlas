@@ -1,10 +1,10 @@
 ---
 name: atlas-learning-path
-description: "Find a learning path that matches the user's actual task. Use when the user asks how to learn a tool, product, or technical capability."
+description: "Find a learning path that matches the user's actual task. Use when the user asks how to learn a tool, product, or technical capability. Returns: A current learning path with source links and exercises."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

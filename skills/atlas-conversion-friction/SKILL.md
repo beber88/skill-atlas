@@ -1,10 +1,10 @@
 ---
 name: atlas-conversion-friction
-description: "Find the friction preventing a real user from taking the next step. Use when the user wants a conversion review of a page or funnel."
+description: "Find the friction preventing a real user from taking the next step. Use when the user wants a conversion review of a page or funnel. Returns: A friction audit with a small implementation backlog."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

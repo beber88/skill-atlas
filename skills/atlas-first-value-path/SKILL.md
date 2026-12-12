@@ -1,10 +1,10 @@
 ---
 name: atlas-first-value-path
-description: "Shorten the path from signup to meaningful value. Use when the user wants product or service onboarding improvements."
+description: "Shorten the path from signup to meaningful value. Use when the user wants product or service onboarding improvements. Returns: An onboarding flow and activation measurement plan."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-retention-rescue",
   "title": "Retention Rescue",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Find the avoidable losses behind churn.",
+  "description": "Find the losses you have a chance to prevent.",
+  "promise": "Find the avoidable losses behind churn.",
+  "problem": "Churn is an outcome with several possible causes. This workflow separates failed value delivery, billing problems, and poor fit before choosing an intervention.",
   "trigger": "The user wants to diagnose cancellations or improve retention.",
   "output": "A retention diagnosis and intervention plan",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "20a81b247acb0773349b6205b2dc88b6114a7eec484cd78985ba07ae5a37049e",
-    "SKILL.md": "66dd48702868248cb3b71f383ae8357b221dd8847e4ea2bf0bd01faaa23fa50b",
+    "README.md": "a345dfdc211150681bac5f859c444afe6e3ceac6ea970d7cc756aa0a996dc2b4",
+    "SKILL.md": "817fd718fd7baec8d5bf3a8ea3c79eb0c4c1c6d47cf8f6bb0e176498a663cb71",
     "agents/openai.yaml": "475bdcca880f87e4b6ac73c4c0089a6e6a38dbb3853b8e2830cf1a40ce6faa7d",
     "evals.json": "98adf8119a1f2c1bb34308f9ca99065971118cc3ea8af2fb15e809f2c2b84dee"
   }

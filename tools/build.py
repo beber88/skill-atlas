@@ -30,12 +30,18 @@ HE={'focus-steps':'אני מוצף וצריך לפרק את המשימה לצע�
 def build():
     origin_file=ROOT/'docs/capability-origins.json'
     origins={x['original_capability']:x for x in json.loads(origin_file.read_text())} if origin_file.exists() else {}
+    editorial={}
+    for row in (ROOT/'tools/editorial.txt').read_text().splitlines():
+        slug,headline,problem,prompt=row.split('|')
+        if slug in editorial:raise ValueError('Duplicate editorial entry: '+slug)
+        editorial[slug]={'headline':headline,'problem':problem,'prompt':prompt}
     catalog=[]
     for line in (ROOT/'tools/definitions.txt').read_text().splitlines():
         original,slug,category,promise,trigger,workflow,output,checks,exclude=line.split('|')
         name='atlas-'+slug;title=slug.replace('-',' ').title();steps=workflow.split(';');criteria=checks.split(';')
         if not re.fullmatch(r'[a-z0-9-]{1,64}',name):raise ValueError(name)
-        description=f'{promise} Use when {trigger[0].lower()+trigger[1:]}'.replace('..','.')
+        copy=editorial[slug]
+        description=f'{promise} Use when {trigger[0].lower()+trigger[1:]} Returns: {output}.'.replace('..','.')
         path=ROOT/'skills'/name;path.mkdir(parents=True,exist_ok=True);(path/'agents').mkdir(exist_ok=True)
         skill=f'''---
 name: {name}
@@ -43,7 +49,7 @@ description: {json.dumps(description,ensure_ascii=False)}
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: {category.lower()}
 ---
 
@@ -93,63 +99,84 @@ Use tools advertised by the current host. When a required connector, runtime, re
         source=origin.get('inspiration_repository','')
         readme=f'''# {title}
 
-**{promise}**
+## {copy['headline']}
 
-An independently authored workflow package from [Skill Atlas](https://github.com/beber88/skill-atlas). Version `0.1.0-alpha.1` · {category} · MIT.
+{copy['problem']}
 
-## When it helps
+**Designed to deliver:** {output[0].lower()+output[1:]}.
+
+[Download this skill](https://github.com/beber88/skill-atlas/releases/download/v0.1.0-alpha.2/{name}.zip) · [Find your next workflow](https://github.com/beber88/skill-atlas/blob/main/docs/CATALOG.md)
+
+Skill Atlas · `{name}` · `0.1.0-alpha.2` · {category} · MIT · Alpha
+
+## Put it to work
+
+Copy this brief into an agent that has the skill installed, then attach the relevant sources or target:
+
+> {copy['prompt']}
+
+The brief is illustrative. The output is a delivery contract, not a claim that this task has already been run.
+
+## How the workflow approaches the job
+
+'''+ '\n'.join(f'{i}. {step}.' for i,step in enumerate(steps,1))+f'''
+
+## Choose it for this situation
 
 {trigger}
 
-## What you get
+A neighboring request to route elsewhere: {exclude[0].lower()+exclude[1:]}.
 
-{output}.
+## Install one useful workflow
 
-'''+ '\n'.join(f'{i}. {s}.' for i,s in enumerate(steps,1))+f'''
-
-## Try it
-
-> {positive}
-
-This is a usage brief, not a recorded successful run. Synthetic example: work on a small fictional project called Juniper, using only supplied files and clearly labeled sample data.
-
-## Install this package
-
-From a checked-out Skill Atlas repository:
+From a checked-out [Skill Atlas repository](https://github.com/beber88/skill-atlas):
 
 ```sh
 python3 tools/atlas.py install {name} --dest ./local-skills
 ```
 
-Review the package, then choose your agent's skill directory as `--dest` if you want to activate it. Existing destinations are never overwritten. The ZIP release also contains this package as one top-level directory.
+Review the files, then choose the skill directory used by your host as `--dest`. The installer verifies package bytes and refuses existing destinations. The download above contains this package as one top-level directory; see [installation guidance](https://github.com/beber88/skill-atlas/blob/main/docs/INSTALL.md) before activating it.
 
-## Automatic selection
+## Know what is checked
 
-The `SKILL.md` description defines the trigger and `agents/openai.yaml` permits implicit invocation. Hosts that support skill discovery can consider it without an exact-name command. Discovery, available tools, context, and the host determine actual routing; this package does not install global agent policy.
+| Included | Current status |
+|---|---|
+| Trigger, domain steps and delivery contract | Written for this workflow |
+| File integrity, discovery metadata and ZIP structure | Checked by repository validation |
+| Model routing and real-task success | Not yet behaviorally evaluated |
+| Four cases in `evals.json` | Authored evaluation briefs |
+| External runtime or connector | Supplied by your host when available |
 
-## Quality status
+The description helps a supporting agent consider this workflow from the conversation, without an exact-name command. Actual selection depends on the host, its available catalog, and context. [See the evaluation method](https://github.com/beber88/skill-atlas/blob/main/docs/EVALUATION.md).
 
-Alpha. Structure, file integrity, package boundaries, and installer behavior are checked by the repository validation tools. The four cases in `evals.json` are authored evaluation briefs; model routing, task success, and superiority over another skill have **not** been demonstrated. See [evaluation guidance](https://github.com/beber88/skill-atlas/blob/main/docs/EVALUATION.md).
+## Checks that matter for this task
 
-## Limits
+'''+ '\n'.join('- '+criterion+'.' for criterion in criteria)+f'''
 
-'''+ '\n'.join('- '+s+'.' for s in criteria)+f'''
-- Tool-dependent work needs the relevant runtime or connector; this package provisions none.
+## Keep the collection within reach
 
-## Provenance
+If {title} belongs in your work, [star Skill Atlas](https://github.com/beber88/skill-atlas) to bookmark the collection. Tried it? Share a reproducible result with private data removed so the next revision can improve an actual task.
 
-New instruction text and evaluation briefs authored for Skill Atlas, maintained by [beber88](https://github.com/beber88). Capability inspiration: [{original}]({source}). No upstream instruction files, scripts, assets, logos, or private project data are included. This is not an upstream release or an endorsement by the original project.
+## Authorship and license
 
-## License
+The instruction text, descriptions and evaluation briefs were newly authored for Skill Atlas with AI assistance, maintained by [beber88](https://github.com/beber88). Capability inspiration: [{original}]({source}). No upstream instruction files, scripts, assets or logos are included. Original projects retain their authorship and brands; this is an independent collection.
 
-[MIT](LICENSE), covering the original files in this package. Third-party tools and services retain their own terms.
+[MIT](LICENSE) covers the original files in this package. Third-party tools and services retain their own terms.
 '''
         (path/'README.md').write_text(readme)
         files={str(f.relative_to(path)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(path.rglob('*')) if f.is_file() and f.name!='package.json'}
-        package={'schema_version':1,'name':name,'title':title,'version':'0.1.0-alpha.1','category':category,'description':promise,'trigger':trigger,'output':output,'license':'MIT','author':'beber88','quality':'alpha-structural-checks-only','files':files}
+        package={'schema_version':1,'name':name,'title':title,'version':'0.1.0-alpha.2','category':category,'description':copy['headline'],'promise':promise,'problem':copy['problem'],'trigger':trigger,'output':output,'license':'MIT','author':'beber88','quality':'alpha-structural-checks-only','files':files}
         (path/'package.json').write_text(json.dumps(package,indent=2)+'\n')
-        catalog.append({k:v for k,v in package.items() if k!='files'}|{'path':'skills/'+name,'example':positive})
-    (ROOT/'catalog.json').write_text(json.dumps({'schema_version':1,'version':'0.1.0-alpha.1','packages':catalog},indent=2,ensure_ascii=False)+'\n')
+        catalog.append({k:v for k,v in package.items() if k!='files'}|{'path':'skills/'+name,'example':copy['prompt'],'aliases':[HE[slug]] if slug in HE else []})
+    (ROOT/'catalog.json').write_text(json.dumps({'schema_version':1,'version':'0.1.0-alpha.2','packages':catalog},indent=2,ensure_ascii=False)+'\n')
+    groups={}
+    for entry in catalog:groups.setdefault(entry['category'],[]).append(entry)
+    index=['# Find a workflow for the job in front of you','', 'Choose one concrete task, inspect the sample brief, and install the package that fits. Each download is independent. These are alpha workflows; model performance is not yet measured.','', '[Star Skill Atlas to bookmark the collection](https://github.com/beber88/skill-atlas) · [Install guide](INSTALL.md)','']
+    for category,entries in groups.items():
+        index+=['## '+category,'','| Workflow | Why open it |','|---|---|']
+        for entry in entries:index.append(f"| [{entry['title']}](../{entry['path']}) | {entry['description']} |")
+        index+=['']
+    (ROOT/'docs/CATALOG.md').write_text('\n'.join(index))
     (ROOT/'LICENSE').write_text(LICENSE)
     out=ROOT/'dist';out.mkdir(exist_ok=True)
     for e in catalog:

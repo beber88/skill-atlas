@@ -1,10 +1,10 @@
 ---
 name: atlas-knowledge-evidence-map
-description: "Connect documents into a source-backed knowledge map. Use when the user wants a knowledge graph or synthesis across supplied documents."
+description: "Connect documents into a source-backed knowledge map. Use when the user wants a knowledge graph or synthesis across supplied documents. Returns: A knowledge map with claim-level provenance."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

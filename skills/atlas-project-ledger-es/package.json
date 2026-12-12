@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-project-ledger-es",
   "title": "Project Ledger Es",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Keep a resumable project plan in Spanish.",
+  "description": "Retoma el proyecto con el siguiente paso a la vista.",
+  "promise": "Keep a resumable project plan in Spanish.",
+  "problem": "En un trabajo largo, las decisiones y los pendientes pueden perderse entre sesiones. Este paquete conserva el objetivo, la evidencia y la pr\u00f3xima acci\u00f3n en espa\u00f1ol.",
   "trigger": "The user requests Spanish planning files or continuity for a multi-step task.",
   "output": "A Spanish project ledger with task, findings, and progress files",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "0d7d0a5d41ea07f2ed43a375e8fc2a834fa6add20094704f6f56c5b827342750",
-    "SKILL.md": "34e06eb3c6577097c2b3f01b7554a0daf834f0dfc3dde66bb1a46d53d50506ca",
+    "README.md": "af2ba9661d9fac42cfb03c07492753af1b138f234f68d7d6ab031322de95ef13",
+    "SKILL.md": "479470751f2b7fb4b1cdd9e86a306835228724f11719352a6d95bef12d85c071",
     "agents/openai.yaml": "c01bfa23ed3645b07e38add111e0f6febe07cbdf87d000eb15d7312323a09334",
     "evals.json": "c62a1d37e36bcfd4ccb0160593de622bfb4b10c0bcebda90cf68e72ce6605edc"
   }

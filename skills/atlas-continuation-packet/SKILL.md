@@ -1,10 +1,10 @@
 ---
 name: atlas-continuation-packet
-description: "Leave the next person enough context to continue without a restart. Use when the user requests a handoff or durable continuation document."
+description: "Leave the next person enough context to continue without a restart. Use when the user requests a handoff or durable continuation document. Returns: A concise continuation document with reliable pointers."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-repository-reading-plan
-description: "Read an unfamiliar codebase in an order that reduces uncertainty. Use when the user wants a systematic repository learning pass."
+description: "Read an unfamiliar codebase in an order that reduces uncertainty. Use when the user wants a systematic repository learning pass. Returns: A repository learning brief with coverage boundaries."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

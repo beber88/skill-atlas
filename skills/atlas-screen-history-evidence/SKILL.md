@@ -1,10 +1,10 @@
 ---
 name: atlas-screen-history-evidence
-description: "Answer a screen-history question from a bounded authorized time window. Use when the user explicitly asks to search recorded screen or audio history."
+description: "Answer a screen-history question from a bounded authorized time window. Use when the user explicitly asks to search recorded screen or audio history. Returns: A bounded history answer with timestamps."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

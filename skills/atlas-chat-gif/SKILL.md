@@ -1,10 +1,10 @@
 ---
 name: atlas-chat-gif
-description: "Make a small readable animation for chat. Use when the user requests a GIF intended for Slack or another chat surface."
+description: "Make a small readable animation for chat. Use when the user requests a GIF intended for Slack or another chat surface. Returns: A usable animated GIF with export details."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: media
 ---
 

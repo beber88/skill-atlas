@@ -1,10 +1,10 @@
 ---
 name: atlas-directory-fit
-description: "Choose directories that can send relevant buyers. Use when the user wants directory listing research or submission preparation."
+description: "Choose directories that can send relevant buyers. Use when the user wants directory listing research or submission preparation. Returns: A dated directory shortlist and submission-ready copy."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

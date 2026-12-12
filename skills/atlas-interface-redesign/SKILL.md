@@ -1,10 +1,10 @@
 ---
 name: atlas-interface-redesign
-description: "Give an existing interface a deliberate visual hierarchy. Use when the user wants a UI critique or redesign grounded in a real screen."
+description: "Give an existing interface a deliberate visual hierarchy. Use when the user wants a UI critique or redesign grounded in a real screen. Returns: A focused interface revision with before-and-after observations."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: design
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-targeted-code-search
-description: "Find the owning code with a narrow, evidence-driven search. Use when the user needs a precise repository lookup or implementation location."
+description: "Find the owning code with a narrow, evidence-driven search. Use when the user needs a precise repository lookup or implementation location. Returns: A focused code answer with exact file references."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

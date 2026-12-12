@@ -1,10 +1,10 @@
 ---
 name: atlas-anthropic-integration
-description: "Build a Claude integration from current official API contracts. Use when the user is implementing or debugging the Claude API or Anthropic SDK."
+description: "Build a Claude integration from current official API contracts. Use when the user is implementing or debugging the Claude API or Anthropic SDK. Returns: An integration change with versioned documentation references."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-decision-reality-check",
   "title": "Decision Reality Check",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Add a useful reality check when an actionable answer depends on a weak assumption.",
+  "description": "Check the assumption that could change the next action.",
+  "promise": "Add a useful reality check when an actionable answer depends on a weak assumption.",
+  "problem": "A useful recommendation can depend on one unresolved fact. This workflow identifies that fact and gives it a proportionate verification step.",
   "trigger": "The user is about to act on a recommendation with a material unresolved assumption.",
   "output": "A complete answer with a brief proportionate reality check",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "6cfd9b777d2ee19d0a6c816c35783525b06737dd20480fcfa086f8d8a9945085",
-    "SKILL.md": "ed3d0ea1e7d25abb26f4ca2bcb3be0f5d4705354e303d3dd2dee427500a83ca8",
+    "README.md": "43ad84bacaf10196592575a8a58e8f29d937e59934f3bc732ee4617c597459ab",
+    "SKILL.md": "2320316d738ab59857a540b6501125b35b4fd93e2df7a3b6719cc3e5f27e4564",
     "agents/openai.yaml": "a7f00195c994071af3057bf1d9212bc19dc599599e1d9ac3ef01cc1fc6872ae7",
     "evals.json": "9edf90079b74f37fede7a2f6f42c6de1ea0bcb49667c6e53c015955be6e2b9fc"
   }

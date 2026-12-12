@@ -1,10 +1,10 @@
 ---
 name: atlas-permissioned-message
-description: "Write a useful SMS sequence with clear timing and consent boundaries. Use when the user requests business SMS copy or a messaging flow."
+description: "Write a useful SMS sequence with clear timing and consent boundaries. Use when the user requests business SMS copy or a messaging flow. Returns: An SMS draft and send-rule specification."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

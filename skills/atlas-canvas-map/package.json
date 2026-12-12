@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-canvas-map",
   "title": "Canvas Map",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Turn connected ideas into a valid editable canvas.",
+  "description": "Give connected ideas a canvas you can edit.",
+  "promise": "Turn connected ideas into a valid editable canvas.",
+  "problem": "A list loses the relationships between ideas. Canvas Map turns those relationships into nodes, links, and groups with valid editable structure.",
   "trigger": "The user requests a JSON Canvas mind map or edits an existing canvas.",
   "output": "An editable canvas file and a short navigation guide",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "d2217a83104229929106ae24223d96e7ccf58606d741c2e1967af7b062dc84de",
-    "SKILL.md": "4c2d2fa9e310f967d3b69452dc706bd1408ddaa1994e52965d03c8a3fe685c75",
+    "README.md": "735d61363addab59dd0164a5975b869d3c09b7b90383668e2a40bba74361965b",
+    "SKILL.md": "01083b518bec1f0000587f8e0a460785833a677d04f4c1e528c69b709c3137ce",
     "agents/openai.yaml": "bacb7a33303e2a1c768c3c224390cf944109aded9aba13760ceb571bec04bc5c",
     "evals.json": "2430c36e502579c4d4c1b6e10445d33d5e65c5b08e72b049a262a3ea8e060fc8"
   }

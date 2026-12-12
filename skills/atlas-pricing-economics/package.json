@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-pricing-economics",
   "title": "Pricing Economics",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Connect willingness to pay to a sustainable pricing structure.",
+  "description": "See what a pricing choice asks of your business and your buyer.",
+  "promise": "Connect willingness to pay to a sustainable pricing structure.",
+  "problem": "A price changes demand, margin, incentives, and expectations. This workflow models those tradeoffs with explicit assumptions.",
   "trigger": "The user needs pricing, packaging, or price-change analysis.",
   "output": "A pricing decision model and communication brief",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "45f8c4551cffb3f8cdde75076d96e177c280362dd9ef5d26bdffe7f4ec60bfa7",
-    "SKILL.md": "9cc770bb03a24dbe773f887ce95591cba5f71b9c5a3e0d62feffa0cd5799a217",
+    "README.md": "b091df35fe8037777b927da08da72901b9a91c0b7144fcb9f743e87a9dd86030",
+    "SKILL.md": "292b8c51db567cfaf4c1336acedcad0d60c25bead90d78af094a0fbcf6a0171e",
     "agents/openai.yaml": "d2e1c71125898de5ca3922f4d540b934d27bc3038a3647a0bd7e18484fe8f9da",
     "evals.json": "a2006d6b5cc79014e70f7ea3f71dcb3933f489f49f8ad78c5dd1f707564c671d"
   }

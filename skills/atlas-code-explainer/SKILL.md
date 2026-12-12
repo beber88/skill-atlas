@@ -1,10 +1,10 @@
 ---
 name: atlas-code-explainer
-description: "Explain a difficult code path at the reader's level. Use when the user wants a function, algorithm, or execution path explained."
+description: "Explain a difficult code path at the reader's level. Use when the user wants a function, algorithm, or execution path explained. Returns: A grounded explanation with a worked example."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

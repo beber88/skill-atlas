@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-answer-discovery",
   "title": "Answer Discovery",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Make source-backed content easier to cite in AI answers.",
+  "description": "Write answers worth citing.",
+  "promise": "Make source-backed content easier to cite in AI answers.",
+  "problem": "Content needs a clear answer and credible evidence to be useful in AI-assisted research. This workflow reviews both the answer itself and the access path.",
   "trigger": "The user wants discoverability in answer engines or AI search.",
   "output": "An answer-discovery audit and edit backlog",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "6f22b6a4ad2e58a6fc8d9b8a7e2e7c55a2cc5ecad4e23998d4573ee9e06039a0",
-    "SKILL.md": "0add87dcac8568c4b7afe00dc3c2c6630dc6101c6b0ce8541ed93e29ed7228e1",
+    "README.md": "aa61f7cf6475b7bb9fd93a26dc72ae9ca19086b4dba45ecef44efe2faa0334b5",
+    "SKILL.md": "230b9fb63afdc451044a75de5fc0e1bd93f69ae5b516f70cba242795b2584c22",
     "agents/openai.yaml": "1b622b61e354d7b8abef003e4279a4714de4b1098991b0be292de6bb3e4bc49b",
     "evals.json": "87faf2508632cd3fd46601b77c1105d32c69b5f890851b73e5cb441485f1c510"
   }

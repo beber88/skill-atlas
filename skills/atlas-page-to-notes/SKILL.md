@@ -1,10 +1,10 @@
 ---
 name: atlas-page-to-notes
-description: "Extract useful page content into traceable notes. Use when the user supplies a web page and needs clean reading text or notes."
+description: "Extract useful page content into traceable notes. Use when the user supplies a web page and needs clean reading text or notes. Returns: Readable notes carrying title, source, and retrieval context."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

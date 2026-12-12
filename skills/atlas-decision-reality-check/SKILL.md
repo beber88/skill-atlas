@@ -1,10 +1,10 @@
 ---
 name: atlas-decision-reality-check
-description: "Add a useful reality check when an actionable answer depends on a weak assumption. Use when the user is about to act on a recommendation with a material unresolved assumption."
+description: "Add a useful reality check when an actionable answer depends on a weak assumption. Use when the user is about to act on a recommendation with a material unresolved assumption. Returns: A complete answer with a brief proportionate reality check."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

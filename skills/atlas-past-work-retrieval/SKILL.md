@@ -1,10 +1,10 @@
 ---
 name: atlas-past-work-retrieval
-description: "Find the earlier decision without reading every past conversation. Use when the user asks about prior work or a previous decision."
+description: "Find the earlier decision without reading every past conversation. Use when the user asks about prior work or a previous decision. Returns: A sourced answer about past work."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

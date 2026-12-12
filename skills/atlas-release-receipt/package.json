@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-release-receipt",
   "title": "Release Receipt",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Ship a release with a clear version, rollback path, and readback.",
+  "description": "Know exactly what was released and how it was verified.",
+  "promise": "Ship a release with a clear version, rollback path, and readback.",
+  "problem": "A release needs a version, an artifact, and a connection to the deployed result. This workflow records those facts and the recovery path.",
   "trigger": "The user authorizes a software release or publication.",
   "output": "A release receipt and recovery notes",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "3742106620de0da5cc82acaad93fe0d455877bb9705ed263c594cff89f208c9f",
-    "SKILL.md": "63ea95e98025bc538a2080d195f350f2c5bb1385a255ecc53ee4579669941be8",
+    "README.md": "306f886b7b7e709fa01b2de5c26f76bb62ff60d799edcfea5bc03fd0ed62753a",
+    "SKILL.md": "636987b7e7074cc3959994e4f76a59709a9e17ca0fc97d2f77e39d6da19d45b1",
     "agents/openai.yaml": "9496c886af70f5425d68672bb63b437c9c1c55d11e69d43407924b54acdcdd31",
     "evals.json": "b6c86d450a742058aab0ff5515319eb16aceccc4f1cf67d31ba27c993ff7109d"
   }

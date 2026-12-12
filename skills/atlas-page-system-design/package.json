@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-page-system-design",
   "title": "Page System Design",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Design scalable pages that each answer a real distinct question.",
+  "description": "Scale useful pages from a real data advantage.",
+  "promise": "Design scalable pages that each answer a real distinct question.",
+  "problem": "A page system needs a distinct answer behind every URL. This workflow tests the data and template on a representative sample before expansion.",
   "trigger": "The user requests programmatic SEO or a templated page system.",
   "output": "A page-system specification and reviewed sample",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "bfec2c87676a22bae439285ef2115c05a8b93b9bd02c038fb65cad94984a53c8",
-    "SKILL.md": "24673fb2e48d713c5c48ff0927fa3c25b6ebe1807d3ad7ee1c71c3a52ad06ba7",
+    "README.md": "e350e45c904093ae61b1b525230a7fe716384f3b560ff2a4eb16323d1017b758",
+    "SKILL.md": "1abdc9e7bbe34a3003c6ed2deb8d1ab183004879f4d47b404a28a1c03ece4b5f",
     "agents/openai.yaml": "b85a94f145f42e11dd096e4859eb7788b3aa1dead057034d88d7718a0cff1783",
     "evals.json": "b56ad3a438cf2c33b2789b7880f0bb268763aa151c9357e9fcd9d40dae1da07f"
   }

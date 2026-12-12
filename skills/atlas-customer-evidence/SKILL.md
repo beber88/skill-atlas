@@ -1,10 +1,10 @@
 ---
 name: atlas-customer-evidence
-description: "Turn customer conversations into decision-ready evidence. Use when the user needs interview design or synthesis of customer research."
+description: "Turn customer conversations into decision-ready evidence. Use when the user needs interview design or synthesis of customer research. Returns: An interview guide or sourced research synthesis."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

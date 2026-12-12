@@ -1,10 +1,10 @@
 ---
 name: atlas-request-status-ledger
-description: "Show progress against the user's outcomes rather than tool activity. Use when the user asks what is done across a request or project."
+description: "Show progress against the user's outcomes rather than tool activity. Use when the user asks what is done across a request or project. Returns: A concise outcome-status report with receipts."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

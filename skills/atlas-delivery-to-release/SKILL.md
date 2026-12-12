@@ -1,10 +1,10 @@
 ---
 name: atlas-delivery-to-release
-description: "Carry a software change through a verified release boundary. Use when the user authorizes implementation and a release or deployment."
+description: "Carry a software change through a verified release boundary. Use when the user authorizes implementation and a release or deployment. Returns: A change and release receipt tied to a commit."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-repository-map",
   "title": "Repository Map",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Build a navigable architecture map from the actual code.",
+  "description": "Know where to look before you change unfamiliar code.",
+  "promise": "Build a navigable architecture map from the actual code.",
+  "problem": "A repository becomes easier to work in when you can follow a real execution path. This workflow connects entrypoints, modules, and dependencies to file evidence.",
   "trigger": "The user asks to understand an unfamiliar repository or its architecture.",
   "output": "A repository map linked to inspected files",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "8f7da23fdf4f615f0e5063184256e7853631abab33e0eed7721cecd798a43d97",
-    "SKILL.md": "7044f4b53f7202562b6e2f7e352eb678ec477cc6c1efbce09c9d944873659f42",
+    "README.md": "b4f6bfd786b86557634b8b0365cf386883b51d0883fde0f564caf1b9cdec69e5",
+    "SKILL.md": "2cbac9188d197ec56e23d72305873b43d7ecf6cc4c34857aa52f442ad9dcff30",
     "agents/openai.yaml": "d260fb21a239e785cb318b63a822106b7ba08f405bf45f99e32e648cc9e6e83c",
     "evals.json": "9d8620c5e8db6c8baff4d642041ad195338267dcd4384a8175c92498eef0ce18"
   }

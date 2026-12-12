@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-mcp-service-design",
   "title": "Mcp Service Design",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Expose an integration through a small, well-defined MCP tool surface.",
+  "description": "Expose the integration through tools an agent can use precisely.",
+  "promise": "Expose an integration through a small, well-defined MCP tool surface.",
+  "problem": "An MCP tool surface needs clear inputs, narrow authority, and understandable failures. This workflow designs and tests those contracts against the real API.",
   "trigger": "The user wants an MCP server or a tool integration designed or built.",
   "output": "An MCP server or implementation specification with contract tests",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "828144d8e03323be5239a02b48ed96a04414785ebfefb4fd69f58b5dc800cc73",
-    "SKILL.md": "5a6fe26798a3ddba28f7967f580d753b1d6dcd505cc052be0ec437328cd75a7f",
+    "README.md": "f76c1bbc286f9d71e022ac73fa659674c6e490ba513521504f59d929341712fb",
+    "SKILL.md": "c10d8fc5eff9289f48a8bcbdfc449aeb1d7889757ea78eac9105a65150e1cc41",
     "agents/openai.yaml": "6de582b785c18c0aad5b1958b3f3b21530044ec50aeefb8ac9b7b3371994ec50",
     "evals.json": "a8c80dd8a81110b184b34f6c2a291b7ccf2279ded10d17af8d0234adf197740a"
   }

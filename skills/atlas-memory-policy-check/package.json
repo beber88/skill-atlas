@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-memory-policy-check",
   "title": "Memory Policy Check",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Check a derived memory view against its declared boundaries.",
+  "description": "Make the derived memory view explain its contents.",
+  "promise": "Check a derived memory view against its declared boundaries.",
+  "problem": "A memory cache should be reproducible from the records and rules that produced it. This workflow checks that relationship before proposing a correction.",
   "trigger": "The user requests alignment or consistency review of a memory cache.",
   "output": "A memory consistency report and correction plan",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "1b9cac60cbb018f8549ed82314072b90c01e3734f99ed5307f962daa4dc1f356",
-    "SKILL.md": "67e324017f4157003872a9d1ae99b168b39619698e46f00afc2a34c4999c970d",
+    "README.md": "05d38c14834f4955432e382db5c6fb1dc5d02f74110fa5ccce0879544b8a4e83",
+    "SKILL.md": "aba213004975ca2acecac972a717e9753ca59ae7d3298323ce82e1f6b7f99334",
     "agents/openai.yaml": "048b7ee4ad58e67e9eb0623b6cff2083de7aef850f42fe205af85c307a4583f8",
     "evals.json": "67a56e481e3ecd8a511430359fa331a5c6be4ceeb563ca3680e8ce898eec2369"
   }

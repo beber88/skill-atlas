@@ -1,10 +1,10 @@
 ---
 name: atlas-memory-system-explainer
-description: "Explain a memory system from its actual data flow. Use when the user asks how a connected or local agent memory system works."
+description: "Explain a memory system from its actual data flow. Use when the user asks how a connected or local agent memory system works. Returns: A source-backed architecture explanation."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-memory-capture-design
-description: "Define what a memory system should retain and why. Use when the user wants a memory capture mode or retention configuration."
+description: "Define what a memory system should retain and why. Use when the user wants a memory capture mode or retention configuration. Returns: A capture-mode specification with examples and exclusions."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

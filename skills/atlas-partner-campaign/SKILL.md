@@ -1,10 +1,10 @@
 ---
 name: atlas-partner-campaign
-description: "Design a partnership where both sides contribute measurable value. Use when the user wants a co-marketing campaign or partner proposal."
+description: "Design a partnership where both sides contribute measurable value. Use when the user wants a co-marketing campaign or partner proposal. Returns: A joint campaign brief and partner-facing proposal."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

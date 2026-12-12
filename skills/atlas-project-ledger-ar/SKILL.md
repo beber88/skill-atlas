@@ -1,10 +1,10 @@
 ---
 name: atlas-project-ledger-ar
-description: "Keep a resumable project plan in Arabic. Use when the user requests Arabic planning files or continuity for a multi-step task."
+description: "Keep a resumable project plan in Arabic. Use when the user requests Arabic planning files or continuity for a multi-step task. Returns: An Arabic project ledger with task, findings, and progress files."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

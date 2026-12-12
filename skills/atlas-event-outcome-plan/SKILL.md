@@ -1,10 +1,10 @@
 ---
 name: atlas-event-outcome-plan
-description: "Design an event around qualified conversations and follow-through. Use when the user wants a webinar, conference, booth, or launch-event plan."
+description: "Design an event around qualified conversations and follow-through. Use when the user wants a webinar, conference, booth, or launch-event plan. Returns: An event brief with run-of-show and follow-up plan."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

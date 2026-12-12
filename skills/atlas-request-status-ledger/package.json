@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-request-status-ledger",
   "title": "Request Status Ledger",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Show progress against the user's outcomes rather than tool activity.",
+  "description": "Show progress in outcomes the user recognizes.",
+  "promise": "Show progress against the user's outcomes rather than tool activity.",
+  "problem": "Activity logs can look busy while the requested outcome remains unfinished. This workflow links status to artifacts, checks, and accepted scope.",
   "trigger": "The user asks what is done across a request or project.",
   "output": "A concise outcome-status report with receipts",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "5d8ec1dd6f628bf391a7d9760f9915285872bbcee751b0b0159697b5d3faa49d",
-    "SKILL.md": "2e38e106a88b2c63d70862d65507b4d5702f892243aa5c25ba5765756d4e1171",
+    "README.md": "08f8b5eaa7b6d70f81e665375905880140e4c1e9216dd73618dd4de20c30dd04",
+    "SKILL.md": "917a87248745052cd9eef72a76916dba9d21a8a2606fc774d2e88aa2500c3a46",
     "agents/openai.yaml": "ea472794a2cc7e1f214305c5715344ad4540d88e1339d7bf6da552570dda2358",
     "evals.json": "7dd9d1b5107cabe0efee8bf2f42ee6b1cd2e904419320982f3bad309d467653d"
   }

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-design-principles-review",
   "title": "Design Principles Review",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Design",
-  "description": "Review design quality through concrete user and product consequences.",
+  "description": "Make design criticism useful to the next change.",
+  "promise": "Review design quality through concrete user and product consequences.",
+  "problem": "A design review needs more than taste. This workflow ties each observation to the product's purpose and a consequence for its user.",
   "trigger": "The user asks for a principles-based design critique.",
   "output": "A prioritized design review",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "a5118eb0274ed518187800dc569fa8ee6ff5b19e0f7ee1c4eafe8ab8763f001f",
-    "SKILL.md": "5fe9dcd6ebf64f4951776ca207c6024a1497319630f92028b2f0808c729af4d1",
+    "README.md": "3fadf263860e04a9f8d9b61d52e1c26ea1ac6e1a2d18cce99e0c864f98c9213f",
+    "SKILL.md": "ee8ac3f579109e7c09b7eb87b2faba375529a93d4db76a4185677993ac1da877",
     "agents/openai.yaml": "2761116af73adecd93b50989af45f0ae7bf61b485d8b8f08bfecba2b456cccb0",
     "evals.json": "f143e710de4848ac015f0071ed91a82dff6cf7b342891b6deb2ff5811764086a"
   }

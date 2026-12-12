@@ -1,10 +1,10 @@
 ---
 name: atlas-feature-delivery
-description: "Deliver a scoped software change with evidence that it works. Use when the user asks to implement a feature or repair a bounded behavior."
+description: "Deliver a scoped software change with evidence that it works. Use when the user asks to implement a feature or repair a bounded behavior. Returns: A reviewable change with validation evidence."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

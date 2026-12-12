@@ -1,10 +1,10 @@
 ---
 name: atlas-retention-rescue
-description: "Find the avoidable losses behind churn. Use when the user wants to diagnose cancellations or improve retention."
+description: "Find the avoidable losses behind churn. Use when the user wants to diagnose cancellations or improve retention. Returns: A retention diagnosis and intervention plan."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

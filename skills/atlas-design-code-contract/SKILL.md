@@ -1,10 +1,10 @@
 ---
 name: atlas-design-code-contract
-description: "Turn an authorized design into an implementable UI contract. Use when the user wants to connect a Figma design to code or compare implementation."
+description: "Turn an authorized design into an implementable UI contract. Use when the user wants to connect a Figma design to code or compare implementation. Returns: A design-to-code contract with verified references."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

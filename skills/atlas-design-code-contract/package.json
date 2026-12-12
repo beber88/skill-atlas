@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-design-code-contract",
   "title": "Design Code Contract",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Turn an authorized design into an implementable UI contract.",
+  "description": "Turn the design reference into implementation decisions.",
+  "promise": "Turn an authorized design into an implementable UI contract.",
+  "problem": "A visual design leaves some behaviors unstated. This workflow separates what is visible from what the code still needs to decide.",
   "trigger": "The user wants to connect a Figma design to code or compare implementation.",
   "output": "A design-to-code contract with verified references",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "bd546fe9e1ff83d54b469309006aa6071031d2d6f12f067624bda6e7897d389d",
-    "SKILL.md": "d4ab74490c0c66391b5e64600d61ce15ab59a607e3b6b90568a114251725e19e",
+    "README.md": "d0ea2525646f34e30dde7c6f12c90521c6fe4bc6f361ff0ce612d1cab9f0b238",
+    "SKILL.md": "d52e2174bb22fb67858effda45332a4c7b7aac2ed47fad43bd9387e593f8bd8d",
     "agents/openai.yaml": "0c0fbbb16ec4ecf47917a664fb16006daf1a2d406ed230164db0ab59f17e3077",
     "evals.json": "c24add73cfa4733fcf76b0489f87bfd5dcceef17b0445a77d0c0a2e26567dbbd"
   }

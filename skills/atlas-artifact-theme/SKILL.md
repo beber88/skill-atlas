@@ -1,10 +1,10 @@
 ---
 name: atlas-artifact-theme
-description: "Give related artifacts a consistent visual theme. Use when the user wants a shared theme applied to slides, documents, pages, or reports."
+description: "Give related artifacts a consistent visual theme. Use when the user wants a shared theme applied to slides, documents, pages, or reports. Returns: A theme specification and applied artifact sample."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: design
 ---
 

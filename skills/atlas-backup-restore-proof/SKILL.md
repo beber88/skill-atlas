@@ -1,10 +1,10 @@
 ---
 name: atlas-backup-restore-proof
-description: "Make a backup useful by proving what it can restore. Use when the user wants a local backup setup or restore verification."
+description: "Make a backup useful by proving what it can restore. Use when the user wants a local backup setup or restore verification. Returns: A backup plan or tested restore receipt."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

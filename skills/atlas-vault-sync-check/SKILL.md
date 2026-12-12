@@ -1,10 +1,10 @@
 ---
 name: atlas-vault-sync-check
-description: "Diagnose a headless vault workflow without conflating local and synced state. Use when the user needs headless Obsidian sync setup, status, or troubleshooting."
+description: "Diagnose a headless vault workflow without conflating local and synced state. Use when the user needs headless Obsidian sync setup, status, or troubleshooting. Returns: A sync diagnosis or verified configuration change."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

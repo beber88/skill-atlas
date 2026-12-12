@@ -1,10 +1,10 @@
 ---
 name: atlas-interface-from-purpose
-description: "Build a distinctive interface from the product's purpose and user action. Use when the user wants a new UI or a substantial visual direction."
+description: "Build a distinctive interface from the product's purpose and user action. Use when the user wants a new UI or a substantial visual direction. Returns: A working interface with a coherent visual rationale."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: design
 ---
 

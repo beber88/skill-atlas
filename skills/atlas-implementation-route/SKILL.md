@@ -1,10 +1,10 @@
 ---
 name: atlas-implementation-route
-description: "Turn a software goal into ordered, verifiable work. Use when the user requests an implementation plan."
+description: "Turn a software goal into ordered, verifiable work. Use when the user requests an implementation plan. Returns: An implementation plan ready for execution."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

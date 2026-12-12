@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-image-brief",
   "title": "Image Brief",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Turn a marketing message into a production-ready image brief.",
+  "description": "Make the campaign's message visible in one frame.",
+  "promise": "Turn a marketing message into a production-ready image brief.",
+  "problem": "An attractive image can still leave the offer unclear. Image Brief starts with the message, then chooses composition, text, and production constraints.",
   "trigger": "The user needs a campaign image concept or image-generation brief.",
   "output": "An image brief and reviewed output when an image tool is available",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "c1f5a5fc482edd316795b918936e972906f52620c2eaad91ab960b0bffa9eacb",
-    "SKILL.md": "2d1f4ee075170bbf01f8ce9ca810828d5c4b80c571d9555777921b5df334d1c5",
+    "README.md": "70944fc530c2e09417de67f90df26003667418175908189132f948f90fc69f9d",
+    "SKILL.md": "63c21f0b6003e620999d8327443f620bb112e4ab7a108759421d89b6962b8081",
     "agents/openai.yaml": "e7b8cdaf3a29a0ea5bc57615dfde90ba8026174215bd36d9c71d0af2f09bb246",
     "evals.json": "56462ac950c4e94abe550cfdf38af3e0790320dd118726b4a91fe1cf1ea50c9a"
   }

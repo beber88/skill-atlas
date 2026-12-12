@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-browser-verification",
   "title": "Browser Verification",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Verify a web app through real user actions and observable results.",
+  "description": "Show which user journey actually passed.",
+  "promise": "Verify a web app through real user actions and observable results.",
+  "problem": "A browser test needs an action, an observed result, and enough detail to reproduce a failure. This workflow records that evidence.",
   "trigger": "The user requests browser testing, reproduction, or UI verification.",
   "output": "A browser verification receipt with reproduction steps",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "b42512a8f5c2d0423a39d5b494401eb19a7f502f922a8d37b38b421c8bb6e32e",
-    "SKILL.md": "2a45ea92f865dab88cef418e9deebfccbeeeeceea295d34e2c259e32f9d8f4c1",
+    "README.md": "5a9422dd5eecf91932c8a988bc5fa826339eb7786ed9082680bae1b229d5664d",
+    "SKILL.md": "5feca4cfc20d9ad58c1f2db0e7e7f909456613cebbcfe91cee9f07a69e9fe11d",
     "agents/openai.yaml": "e5b76a67baa06862bf277158e67774fe604723406acb77f593a66a0fe7ad5a6a",
     "evals.json": "461740b55cec984c5e52241a6926af24503df883c2b18d39190d9eece66f3511"
   }

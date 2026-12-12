@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-change-impact-map",
   "title": "Change Impact Map",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Explain what a diff can break beyond the edited lines.",
+  "description": "See what the diff reaches beyond the changed lines.",
+  "promise": "Explain what a diff can break beyond the edited lines.",
+  "problem": "A small edit can affect callers, shared data, and configuration. This workflow follows those connections and gives each risk a concrete trigger.",
   "trigger": "The user wants change-impact analysis or a diff walkthrough.",
   "output": "A change-impact memo linked to the diff",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "47f14e816f33bcab502f665ee2d190b1d82734605c217caef2c2b73617bd5e1b",
-    "SKILL.md": "f7eca14d28374bbaecfb3c1593ebde53fd8a85e42dec0994f9ebc8c07dd30eac",
+    "README.md": "39d63d0bb11a6353bad5133a66576d194e1c5021fa37c37ee57cfd0d230bc604",
+    "SKILL.md": "66981a9e3e6ebbcc986b3e35cd77bec5b3b4d0f116251c9a6e9a961bc9560913",
     "agents/openai.yaml": "28723174784a38c1daba71df259d3e6a836963e57245ab85a0adbe82b7b773a4",
     "evals.json": "b0bac0b05d5179ebb056aa4534dfc83ad272cedbb87628eeb90db002e72b77c6"
   }

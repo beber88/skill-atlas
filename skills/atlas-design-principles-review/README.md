@@ -1,57 +1,70 @@
 # Design Principles Review
 
-**Review design quality through concrete user and product consequences.**
+## Make design criticism useful to the next change.
 
-An independently authored workflow package from [Skill Atlas](https://github.com/beber88/skill-atlas). Version `0.1.0-alpha.1` · Design · MIT.
+A design review needs more than taste. This workflow ties each observation to the product's purpose and a consequence for its user.
 
-## When it helps
+**Designed to deliver:** a prioritized design review.
 
-The user asks for a principles-based design critique.
+[Download this skill](https://github.com/beber88/skill-atlas/releases/download/v0.1.0-alpha.2/atlas-design-principles-review.zip) · [Find your next workflow](https://github.com/beber88/skill-atlas/blob/main/docs/CATALOG.md)
 
-## What you get
+Skill Atlas · `atlas-design-principles-review` · `0.1.0-alpha.2` · Design · MIT · Alpha
 
-A prioritized design review.
+## Put it to work
+
+Copy this brief into an agent that has the skill installed, then attach the relevant sources or target:
+
+> Review these screens for usefulness, clarity, consistency, and accessibility. Prioritize concrete changes with observable acceptance criteria.
+
+The brief is illustrative. The output is a delivery contract, not a claim that this task has already been run.
+
+## How the workflow approaches the job
 
 1. Identify the product's purpose and the user tasks being evaluated.
 2. Inspect usefulness, clarity, consistency, accessibility, and unnecessary complexity.
 3. Ground each criticism in an actual screen or interaction.
 4. Recommend a small set of changes with observable acceptance criteria.
 
-## Try it
+## Choose it for this situation
 
-> Help me review design quality through concrete user and product consequences.
+The user asks for a principles-based design critique.
 
-This is a usage brief, not a recorded successful run. Synthetic example: work on a small fictional project called Juniper, using only supplied files and clearly labeled sample data.
+A neighboring request to route elsewhere: a request to implement an already approved layout.
 
-## Install this package
+## Install one useful workflow
 
-From a checked-out Skill Atlas repository:
+From a checked-out [Skill Atlas repository](https://github.com/beber88/skill-atlas):
 
 ```sh
 python3 tools/atlas.py install atlas-design-principles-review --dest ./local-skills
 ```
 
-Review the package, then choose your agent's skill directory as `--dest` if you want to activate it. Existing destinations are never overwritten. The ZIP release also contains this package as one top-level directory.
+Review the files, then choose the skill directory used by your host as `--dest`. The installer verifies package bytes and refuses existing destinations. The download above contains this package as one top-level directory; see [installation guidance](https://github.com/beber88/skill-atlas/blob/main/docs/INSTALL.md) before activating it.
 
-## Automatic selection
+## Know what is checked
 
-The `SKILL.md` description defines the trigger and `agents/openai.yaml` permits implicit invocation. Hosts that support skill discovery can consider it without an exact-name command. Discovery, available tools, context, and the host determine actual routing; this package does not install global agent policy.
+| Included | Current status |
+|---|---|
+| Trigger, domain steps and delivery contract | Written for this workflow |
+| File integrity, discovery metadata and ZIP structure | Checked by repository validation |
+| Model routing and real-task success | Not yet behaviorally evaluated |
+| Four cases in `evals.json` | Authored evaluation briefs |
+| External runtime or connector | Supplied by your host when available |
 
-## Quality status
+The description helps a supporting agent consider this workflow from the conversation, without an exact-name command. Actual selection depends on the host, its available catalog, and context. [See the evaluation method](https://github.com/beber88/skill-atlas/blob/main/docs/EVALUATION.md).
 
-Alpha. Structure, file integrity, package boundaries, and installer behavior are checked by the repository validation tools. The four cases in `evals.json` are authored evaluation briefs; model routing, task success, and superiority over another skill have **not** been demonstrated. See [evaluation guidance](https://github.com/beber88/skill-atlas/blob/main/docs/EVALUATION.md).
-
-## Limits
+## Checks that matter for this task
 
 - Do not mistake personal taste for a usability defect.
 - Preserve brand intent.
 - Do not claim user research was conducted.
-- Tool-dependent work needs the relevant runtime or connector; this package provisions none.
 
-## Provenance
+## Keep the collection within reach
 
-New instruction text and evaluation briefs authored for Skill Atlas, maintained by [beber88](https://github.com/beber88). Capability inspiration: [design-is](https://github.com/thedotmack/claude-mem). No upstream instruction files, scripts, assets, logos, or private project data are included. This is not an upstream release or an endorsement by the original project.
+If Design Principles Review belongs in your work, [star Skill Atlas](https://github.com/beber88/skill-atlas) to bookmark the collection. Tried it? Share a reproducible result with private data removed so the next revision can improve an actual task.
 
-## License
+## Authorship and license
 
-[MIT](LICENSE), covering the original files in this package. Third-party tools and services retain their own terms.
+The instruction text, descriptions and evaluation briefs were newly authored for Skill Atlas with AI assistance, maintained by [beber88](https://github.com/beber88). Capability inspiration: [design-is](https://github.com/thedotmack/claude-mem). No upstream instruction files, scripts, assets or logos are included. Original projects retain their authorship and brands; this is an independent collection.
+
+[MIT](LICENSE) covers the original files in this package. Third-party tools and services retain their own terms.

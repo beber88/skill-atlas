@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-competitor-evidence",
   "title": "Competitor Evidence",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Create a competitor profile that can be traced to evidence.",
+  "description": "Build a competitor profile you can defend in a meeting.",
+  "promise": "Create a competitor profile that can be traced to evidence.",
+  "problem": "A persuasive competitor story can outrun its evidence. This workflow keeps observed facts, estimates, and positioning interpretations visibly separate.",
   "trigger": "The user asks for a deep profile of a named competitor.",
   "output": "A dated competitor dossier with linked sources",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "05f44c8cd6b69af3398c451a0e62d1fbb3396f1263bef0d74fd64a0c7e49eb22",
-    "SKILL.md": "05c2867943b2597099e4fa8d2f7a391fa96c37d8162e9be8419a8e5c3e240cb4",
+    "README.md": "a6518a225e7f22f4b7f1da4608d52892cfdc26a54e9c8f715518e14e4b5d8d98",
+    "SKILL.md": "bb44b28a501c710c39aeaa4054d87d821643feee9ecdb06fc6e5a976c83830e8",
     "agents/openai.yaml": "90d74a03dbd1fd713701ef9a9d7203dea2dbd08ff3b4e0053d2881945013916d",
     "evals.json": "6cc5ed1d8345b8cbe920897ffbd943f2e7a4b2564112f6b5e88f7681f6e07540"
   }

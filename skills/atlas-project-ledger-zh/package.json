@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-project-ledger-zh",
   "title": "Project Ledger Zh",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Keep a resumable project plan in Simplified Chinese.",
+  "description": "\u8ba9\u4e0b\u4e00\u6b21\u7ee7\u7eed\u5de5\u4f5c\u65f6\u6709\u636e\u53ef\u5faa\u3002",
+  "promise": "Keep a resumable project plan in Simplified Chinese.",
+  "problem": "\u957f\u9879\u76ee\u5bb9\u6613\u4e22\u5931\u51b3\u7b56\u3001\u8bc1\u636e\u548c\u5f85\u529e\u4e8b\u9879\u3002\u8fd9\u5957\u6d41\u7a0b\u7528\u7b80\u4f53\u4e2d\u6587\u8bb0\u5f55\u76ee\u6807\u3001\u5f53\u524d\u72b6\u6001\u548c\u4e0b\u4e00\u6b65\u53ef\u6267\u884c\u64cd\u4f5c\u3002",
   "trigger": "The user requests Simplified Chinese planning files for a multi-step task.",
   "output": "A Simplified Chinese ledger with task, findings, and progress files",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "37d0aca34b3649501f633c96f01d51fff70b0f56870f3c1779b866e3f8fc6205",
-    "SKILL.md": "0d30c72381f52dc2cab373c59ef61fb8dd467e922795e6bc84b58ed6ef06820d",
+    "README.md": "3dffca55a9f7004da7021312164623892bd650e31521d565e58e2fcdf042bab8",
+    "SKILL.md": "8b4ab893d6640e3c32306eadbb891cdb698a64006b671b2512cb154dc967a820",
     "agents/openai.yaml": "c386c4cc2ddea8816537f2ec7a71267ac2493fd1456e52f2e884b2c6c3de59fe",
     "evals.json": "9b8bdae0d443f303e9933708e2ced86931b1cd9c18292f72cd5d1adfb197ae59"
   }

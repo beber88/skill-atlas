@@ -1,10 +1,10 @@
 ---
 name: atlas-source-to-deck
-description: "Turn a source document into a clear, reviewable presentation story. Use when the user wants a presentation based on supplied material."
+description: "Turn a source document into a clear, reviewable presentation story. Use when the user wants a presentation based on supplied material. Returns: A presentation outline or verified deck file."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: documents
 ---
 

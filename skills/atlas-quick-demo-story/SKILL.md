@@ -1,10 +1,10 @@
 ---
 name: atlas-quick-demo-story
-description: "Make a short product demo around one action and one result. Use when the user wants a lean demo video with minimal production overhead."
+description: "Make a short product demo around one action and one result. Use when the user wants a lean demo video with minimal production overhead. Returns: A concise demo storyboard or verified export."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: media
 ---
 

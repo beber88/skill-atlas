@@ -1,10 +1,10 @@
 ---
 name: atlas-creator-partnership
-description: "Evaluate creator fit beyond follower counts. Use when the user needs creator selection, a sponsorship brief, or partnership evaluation."
+description: "Evaluate creator fit beyond follower counts. Use when the user needs creator selection, a sponsorship brief, or partnership evaluation. Returns: A creator-fit scorecard and campaign brief."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

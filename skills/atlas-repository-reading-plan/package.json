@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-repository-reading-plan",
   "title": "Repository Reading Plan",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Read an unfamiliar codebase in an order that reduces uncertainty.",
+  "description": "Learn the repository in an order that answers real questions.",
+  "promise": "Read an unfamiliar codebase in an order that reduces uncertainty.",
+  "problem": "Reading every file in arbitrary order creates volume before understanding. This workflow prioritizes entrypoints, contracts, and representative paths.",
   "trigger": "The user wants a systematic repository learning pass.",
   "output": "A repository learning brief with coverage boundaries",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "e07253a89ab6fdb7f0c863a6d8b69d426bab01b45995de5c67e7abf9e47f7b16",
-    "SKILL.md": "c418d7083717824f444168cb14095842279750a90c6ad23c9b8b3b347b393a4d",
+    "README.md": "d013d301b3f4a80b1e06eec9ee079b4ad7ed44479b9903a71f91d7eddcc8c4ed",
+    "SKILL.md": "f35cd4c853eb2042da998bdb0a22c77b066d0b2386d4540d396bfb5427610421",
     "agents/openai.yaml": "0349610a56858d7f7b00d29e5008ae6b0d1c4987a7172bdeedf6ddea0c393b87",
     "evals.json": "18cd8981f7ef631cf1179922f3cbe192d48705c171f045cc1bf6e041cd27e2cd"
   }

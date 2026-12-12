@@ -1,10 +1,10 @@
 ---
 name: atlas-structured-data-check
-description: "Make structured data match what the page actually says. Use when the user needs schema.org markup or a structured-data audit."
+description: "Make structured data match what the page actually says. Use when the user needs schema.org markup or a structured-data audit. Returns: A JSON-LD block and validation checklist."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

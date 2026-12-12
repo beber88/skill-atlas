@@ -1,10 +1,10 @@
 ---
 name: atlas-spreadsheet-workbench
-description: "Make spreadsheets whose formulas, data meaning, and layout can be checked. Use when the user needs spreadsheet creation, analysis, editing, or repair."
+description: "Make spreadsheets whose formulas, data meaning, and layout can be checked. Use when the user needs spreadsheet creation, analysis, editing, or repair. Returns: A usable workbook with calculation checks and assumption notes."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: documents
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-vault-data-views",
   "title": "Vault Data Views",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Build useful Obsidian Bases views from real note properties.",
+  "description": "Turn note properties into a view you can use.",
+  "promise": "Build useful Obsidian Bases views from real note properties.",
+  "problem": "Notes become easier to act on when the right properties become a useful table. This workflow builds Bases views around actual fields and missing values.",
   "trigger": "The user wants a filtered, sorted, or calculated Bases view.",
   "output": "A base definition with a worked property example",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "ccf733ef86094c52c587375877c7a0e9230813543df2587e6ed4f6aab60bf0d7",
-    "SKILL.md": "9bb02a747f118eabdbbbed9293129b42375a76ee8b6b22ecaecbb2ae42132133",
+    "README.md": "4e12aa3f3d87d3be9b18b58808cfac5115de469edc35724f0be2d9578db60cf3",
+    "SKILL.md": "57683921bfaa48880d72c59cbbb9e7587be03df83a805345c7853457d9790baf",
     "agents/openai.yaml": "928b8cc85b9afe801483d21f9509de897202a768612bb675d015b6eba3560839",
     "evals.json": "c1e8f9256dca8dc9ae35d8a6d9339a8c75e244bf1c2fbcc19d835b309321622b"
   }

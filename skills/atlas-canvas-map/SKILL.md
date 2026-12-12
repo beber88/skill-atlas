@@ -1,10 +1,10 @@
 ---
 name: atlas-canvas-map
-description: "Turn connected ideas into a valid editable canvas. Use when the user requests a JSON Canvas mind map or edits an existing canvas."
+description: "Turn connected ideas into a valid editable canvas. Use when the user requests a JSON Canvas mind map or edits an existing canvas. Returns: An editable canvas file and a short navigation guide."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

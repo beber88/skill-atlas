@@ -1,10 +1,10 @@
 ---
 name: atlas-word-workbench
-description: "Create and edit Word documents with a verified rendered result. Use when the user needs a DOCX or DOTX document created, read, or edited."
+description: "Create and edit Word documents with a verified rendered result. Use when the user needs a DOCX or DOTX document created, read, or edited. Returns: A usable Word file and a short verification note."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: documents
 ---
 

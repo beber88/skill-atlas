@@ -1,10 +1,10 @@
 ---
 name: atlas-answer-discovery
-description: "Make source-backed content easier to cite in AI answers. Use when the user wants discoverability in answer engines or AI search."
+description: "Make source-backed content easier to cite in AI answers. Use when the user wants discoverability in answer engines or AI search. Returns: An answer-discovery audit and edit backlog."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

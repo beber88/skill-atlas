@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-prompt-contract",
   "title": "Prompt Contract",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Turn a vague AI request into a testable task brief.",
+  "description": "Give your agent a brief it can deliver against.",
+  "promise": "Turn a vague AI request into a testable task brief.",
+  "problem": "A vague request leaves the agent to guess your target, constraints, and definition of done. Prompt Contract makes those decisions explicit before the work starts.",
   "trigger": "The user wants to write, repair, or evaluate a prompt for a stated tool.",
   "output": "A ready-to-use prompt with inputs and acceptance criteria",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "618b0f65842aac5bca0724bf87bf1fe1910af89bae25957c8d27028b98bf32db",
-    "SKILL.md": "28c7aefa9ee59e42a08fdae16d308a17f5c3fcbd67223fe26ad6c88e352deaed",
+    "README.md": "344441e652fee7e2baa6fe0b6c989ea00e1f9cfc49ad9200da803e2b01245a97",
+    "SKILL.md": "c1664d7cc12bdb72d4f1c8fb7895353e4d82b2e889b5829c39ac61a23a0be2ff",
     "agents/openai.yaml": "64cc609e4fe0c5b8afdd3569e35b17de914cba54a9f9f32073a73fc2da70c273",
     "evals.json": "d441ecb9e153ff8cdc8ae845bb5910155c29f92668dc77aea5edddf392cc567c"
   }

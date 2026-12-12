@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-internal-decision-note",
   "title": "Internal Decision Note",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Documents",
-  "description": "Write internal communication that makes the decision and next action clear.",
+  "description": "Make the internal message clear about what changes next.",
+  "promise": "Write internal communication that makes the decision and next action clear.",
+  "problem": "An update is useful when people can distinguish facts, decisions, and their own next action. This workflow makes that structure explicit.",
   "trigger": "The user needs an update, announcement, decision memo, or internal message.",
   "output": "A ready-to-review internal communication",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "3c9553e62fbcb881db9dd4c35844a81f32f2bbb8b6e04148d698be62d10d7b1c",
-    "SKILL.md": "562bd5ad02e9186a8f2d2ea59b2b8efdd4dde6dfad594846c53502531feb6700",
+    "README.md": "cfe46d2b1a6ceab776741a2fe0f37ee798f7464649851f0ad1572f3375923eca",
+    "SKILL.md": "bd2b7589d35810fbc1b36c8f0a03624864457e333bc66e7a9306e39f8200decc",
     "agents/openai.yaml": "a5d59e812ac251cd880a5b3f155fb42cd1be49a90a5b032207ce136100f95477",
     "evals.json": "cec5f59a4f3974d8ca6d67bdc43c482f73fe2406db5fdcda13ec024cea88e608"
   }

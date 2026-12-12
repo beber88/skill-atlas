@@ -1,10 +1,10 @@
 ---
 name: atlas-video-story-brief
-description: "Turn one audience insight into a producible video story. Use when the user needs a video concept, script, or production brief."
+description: "Turn one audience insight into a producible video story. Use when the user needs a video concept, script, or production brief. Returns: A video script with shot and asset lists."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-knowledge-workflow-design",
   "title": "Knowledge Workflow Design",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Design a retrieval workflow that can show where answers came from.",
+  "description": "Build a knowledge assistant that can show its sources.",
+  "promise": "Design a retrieval workflow that can show where answers came from.",
+  "problem": "Retrieval is most useful when an answer can reveal its evidence and its gaps. This workflow designs that path from authorized documents to the user's question.",
   "trigger": "The user wants a knowledge assistant over authorized documents.",
   "output": "A knowledge workflow design or prototype with evaluation cases",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "b379ebc3a9c68c78deb85622cd84076b16c54dbbcfcaacee80107bf06d2cbab4",
-    "SKILL.md": "33728ad9f4f099f523a5a210542d911a4b7caae498078c3c1ad4b7a629ab92eb",
+    "README.md": "30c8fd2171fb2d973b9e9b7462fe4b13ddda11f25c74496700c01ba86a8f3ba3",
+    "SKILL.md": "db84a5577aad435f9dd33f4686838f0dda626356d76badf939be313f553ebfb2",
     "agents/openai.yaml": "d8dc68847d3ad7d3ead90840c3138e3a30ebce6672aa81270eba406dc5578eb2",
     "evals.json": "0cf99e228e5c361891b7699c1d81a003d4c4b9b644e929d6639543b2d024b7bc"
   }

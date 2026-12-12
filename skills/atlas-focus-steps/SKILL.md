@@ -1,10 +1,10 @@
 ---
 name: atlas-focus-steps
-description: "Turn an overwhelming task into a startable sequence. Use when the user feels stuck, requests lower cognitive load, or wants clear next actions."
+description: "Turn an overwhelming task into a startable sequence. Use when the user feels stuck, requests lower cognitive load, or wants clear next actions. Returns: A short action ladder with a visible completion condition."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

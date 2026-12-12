@@ -1,10 +1,10 @@
 ---
 name: atlas-intent-evidence-map
-description: "Recover the owner's actual goals from what they asked for. Use when the user requests a synthesis of goals across supplied conversations or notes."
+description: "Recover the owner's actual goals from what they asked for. Use when the user requests a synthesis of goals across supplied conversations or notes. Returns: A sourced goal map and next-decision list."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

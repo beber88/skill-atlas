@@ -1,10 +1,10 @@
 ---
 name: atlas-workstream-status
-description: "Make parallel work visible without inventing coordination. Use when the user requests a standup across authorized workstreams or contributors."
+description: "Make parallel work visible without inventing coordination. Use when the user requests a standup across authorized workstreams or contributors. Returns: A workstream status note with source freshness."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

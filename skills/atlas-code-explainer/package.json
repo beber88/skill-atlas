@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-code-explainer",
   "title": "Code Explainer",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Explain a difficult code path at the reader's level.",
+  "description": "Follow the code from input to consequence.",
+  "promise": "Explain a difficult code path at the reader's level.",
+  "problem": "A line-by-line paraphrase can miss the reason the code matters. This workflow explains the transformation, side effects, and failure path through a concrete example.",
   "trigger": "The user wants a function, algorithm, or execution path explained.",
   "output": "A grounded explanation with a worked example",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "ea709371562514ca563a95dfe3ccbfbd1af137e2f9fc0ae8c2bfe498e3948dfa",
-    "SKILL.md": "7e7e5e13e7326635b54e1e25b5efbfca95df3bceed4fbfa91039f42775d4e73d",
+    "README.md": "95933b386468c2c00ac842de5be57b51a33a38ea0ba99b54d7991b50b0128a3c",
+    "SKILL.md": "3c0537a270ed424c9f1735f33d320e89235a1487460a14c05b1ed646fcbc1bc8",
     "agents/openai.yaml": "e9ada54ac48539a321e1791aca5ac66a600f05ae0f8dd2bc806181ac8336ddd9",
     "evals.json": "1dbf5ec604a2150350b4591756df6a575462bbc5f67e126c9ddfdcac4104f6cb"
   }

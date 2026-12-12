@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-offer-architecture",
   "title": "Offer Architecture",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Build an offer whose value and limits are easy to understand.",
+  "description": "Make the value and the commitment easy to understand.",
+  "promise": "Build an offer whose value and limits are easy to understand.",
+  "problem": "Buyers need to know what changes for them and what they are agreeing to. This workflow connects the outcome to scope, proof, price, and delivery.",
   "trigger": "The user wants to create or improve a commercial offer.",
   "output": "An offer brief with a delivery and claims contract",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "401b2872b5933dcab6b058c315dffabef982a6e1344b22ecd23949bdea6a9a75",
-    "SKILL.md": "50383a514852765e88e4e9c4b4b4308896473224007c8ab43918ee21744f6e46",
+    "README.md": "97d8645ea49efabbb36491978fcd4448941d803f8fc065a5f1a7855b33c1a81d",
+    "SKILL.md": "0191dd38020e35019619024daa0391c2892c391afdcebd4cf6c4c40a193c8b0e",
     "agents/openai.yaml": "1a94fa331a74c70e5a5e8d194a18fa08d4dbf41e0b69231961fcde50043144ea",
     "evals.json": "c506b6536d48b0ed9b404893186548a28764ff851d8562b9d52e3f5015f7b481"
   }

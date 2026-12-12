@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-measurement-brief",
   "title": "Measurement Brief",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Define metrics that connect behavior to a business decision.",
+  "description": "Give every KPI a definition someone can check.",
+  "promise": "Define metrics that connect behavior to a business decision.",
+  "problem": "A dashboard becomes hard to trust when the same metric means different things to different teams. Measurement Brief puts the denominator, window, and source in writing.",
   "trigger": "The user needs analytics design, a KPI review, or a dashboard specification.",
   "output": "A metric dictionary and measurement plan",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "713739d02a0ed0d75af693cbab8b79cd820fa7b6f4c07acb4d49da82532a9539",
-    "SKILL.md": "863c458d2ef1dfcea8127dc6c51b7511e21d3b0445c5362b7b38ae0352397e04",
+    "README.md": "19ebfa009e8c30ededec677b07d3cde4c949ea4ee9fad9b5799057c9f054df89",
+    "SKILL.md": "dddea07128558fa19d0cf2967debe1538069a072182ed73f1cb2f729cb80e61d",
     "agents/openai.yaml": "984c035d8f7b4567d0ead545bf60fbaa763820081abd87ee421cc9ed21dae4b3",
     "evals.json": "63f088e273790d55a50bd4375145c8ac5c9d9004d6b7361dd045480833f6e5ac"
   }

@@ -1,10 +1,10 @@
 ---
 name: atlas-design-principles-review
-description: "Review design quality through concrete user and product consequences. Use when the user asks for a principles-based design critique."
+description: "Review design quality through concrete user and product consequences. Use when the user asks for a principles-based design critique. Returns: A prioritized design review."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: design
 ---
 

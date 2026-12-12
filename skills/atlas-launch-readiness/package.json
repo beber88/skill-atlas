@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-launch-readiness",
   "title": "Launch Readiness",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Turn a launch date into a sequence of verifiable readiness decisions.",
+  "description": "Know what must be true before launch day.",
+  "promise": "Turn a launch date into a sequence of verifiable readiness decisions.",
+  "problem": "A launch date creates urgency; readiness criteria make the decision usable. This workflow links dependencies, owners, and fallback actions.",
   "trigger": "The user needs a product or campaign launch plan.",
   "output": "A launch plan with readiness gates and fallback actions",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "74dcc50085f05f6d09fb425124994283876b4ad242b5b6bef0fab609b40f95b3",
-    "SKILL.md": "193e47d8bf06af935ee6457802cf17c296d38d0a7d76555ad4bff9df7714ba37",
+    "README.md": "8733828e5457afc7242561a3b60fabfbdc003a85c744eee68472928481adf66c",
+    "SKILL.md": "5136e74a1515a25cb3c613c6ea0568b3bd9486c0d8360e505975272c27d237eb",
     "agents/openai.yaml": "740e5462c40e5d15d41d06076aed2c48d63fe6dd2e4507813e85eec4bbff1dda",
     "evals.json": "8ca0108d89f91bfa2dc9af9ca4b61599e54c1aa8c8d7bddb64f9df381a71b731"
   }

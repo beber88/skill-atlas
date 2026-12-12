@@ -1,10 +1,10 @@
 ---
 name: atlas-vault-data-views
-description: "Build useful Obsidian Bases views from real note properties. Use when the user wants a filtered, sorted, or calculated Bases view."
+description: "Build useful Obsidian Bases views from real note properties. Use when the user wants a filtered, sorted, or calculated Bases view. Returns: A base definition with a worked property example."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-knowledge-workflow-design
-description: "Design a retrieval workflow that can show where answers came from. Use when the user wants a knowledge assistant over authorized documents."
+description: "Design a retrieval workflow that can show where answers came from. Use when the user wants a knowledge assistant over authorized documents. Returns: A knowledge workflow design or prototype with evaluation cases."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-lifecycle-email
-description: "Connect lifecycle messages to the next useful customer action. Use when the user wants onboarding, activation, renewal, or reactivation emails."
+description: "Connect lifecycle messages to the next useful customer action. Use when the user wants onboarding, activation, renewal, or reactivation emails. Returns: A lifecycle sequence and trigger map."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

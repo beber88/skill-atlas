@@ -1,10 +1,10 @@
 ---
 name: atlas-project-ledger
-description: "Make long work resumable through a small evidence ledger. Use when the user needs a persistent plan for a multi-step project."
+description: "Make long work resumable through a small evidence ledger. Use when the user needs a persistent plan for a multi-step project. Returns: Task, findings, and progress files with clear status."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

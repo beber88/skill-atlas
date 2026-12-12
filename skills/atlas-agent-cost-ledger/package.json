@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-agent-cost-ledger",
   "title": "Agent Cost Ledger",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Reconcile agent spending from actual usage and billing evidence.",
+  "description": "See where agent spending came from and what is still missing.",
+  "promise": "Reconcile agent spending from actual usage and billing evidence.",
+  "problem": "Usage, invoices, credits, and estimates can describe different parts of the same cost. This workflow reconciles them without filling gaps with zeroes.",
   "trigger": "The user wants an AI agent cost report or budget analysis.",
   "output": "A cost ledger with source-backed totals and explicit gaps",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "cdb30aa271fc0c797aa8b6deff3ae6835363b7d908c88d7da6efcf0eaca8806d",
-    "SKILL.md": "df7c09c076368aac92e3e5edc17dc6e7351f8ac2ec3de3d85f67893d5fe7f22c",
+    "README.md": "6992b1a33603bc655aced6b7eec84660b7098c3b24bd13caae416fa67127a9f2",
+    "SKILL.md": "dbaba5540185012ebe8b037e70e959384a9fcc3020a6e6fbe02dbd749c5f3285",
     "agents/openai.yaml": "f94ca03e8a7661275cd6b62fa1b9b2f8a2db6847b05dc9d3f5e7b40707b10a52",
     "evals.json": "e804b2a99079e9a11c0d77e502aadfe322043c424353323bc54809815e30652d"
   }

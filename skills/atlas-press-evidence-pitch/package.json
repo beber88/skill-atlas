@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-press-evidence-pitch",
   "title": "Press Evidence Pitch",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Turn a real development into a credible press story.",
+  "description": "Find the story your real news can support.",
+  "promise": "Turn a real development into a credible press story.",
+  "problem": "A journalist needs a specific development their readers should care about. This workflow turns verifiable news into a focused story and pitch.",
   "trigger": "The user needs a press angle, announcement, or journalist pitch.",
   "output": "A press brief and evidence-backed pitch draft",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "3603310ca86d0c49f6269f283aa9f03930f62b904b995621f2c43486c4169395",
-    "SKILL.md": "74ca40af4818d9e7586e69949842c41ee43b99397fdb624e62ad7ee53f2c8a83",
+    "README.md": "c5c60ca808848ac79d0192b5868b5d22f7b1cfa29484c1f27ee589b8ceb4bc17",
+    "SKILL.md": "eef58d4cf4feab164ccddd24cde1d94097be45860d5618e51a84c0b07c952447",
     "agents/openai.yaml": "710fcab2f0995298d3b49ea0de2d22068ce3b58f662d06992904c6f98de88262",
     "evals.json": "c677ba0932a1bdea5fd8acf8977faf502102cf8eea4aba24827d812626dbc274"
   }

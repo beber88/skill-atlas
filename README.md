@@ -1,98 +1,110 @@
 # Skill Atlas
 
-### Tell your agent the job. Give it a workflow worth following.
+### Give your AI agent a clear definition of done.
 
-**129 independently authored skill packages for coding, growth, research, design, documents, and focused work.**
+**129 focused workflows with copyable task briefs, concrete outputs, and checks before calling the work finished.**
 
-[Browse the catalog](docs/CATALOG.md) · [עברית](README.he.md) · [Download individual packages](https://github.com/beber88/skill-atlas/releases) · [Quality & evaluation](docs/EVALUATION.md)
+Pick the job in front of you: understand unfamiliar code, review a spreadsheet, plan a launch, improve a page, or finish a document. Open the workflow, see what it should deliver, and install the package you need.
 
-A good skill should help an agent recognize the task, make the right domain decisions, and show what actually worked. Skill Atlas gives each workflow a specific trigger, a nearby task it should not own, a concrete output contract, and evidence checks.
+[Find your workflow](docs/CATALOG.md) · [Download a skill](https://github.com/beber88/skill-atlas/releases/tag/v0.1.0-alpha.2) · [Star Skill Atlas](https://github.com/beber88/skill-atlas) · [עברית](README.he.md)
 
-This is an **alpha workflow library**. It is not a new agent runtime. The packages use the tools available in your host. Local structural validation and installer tests are available; model routing quality and task performance remain unmeasured.
+**Open source · MIT · 129 separate ZIPs · Python installer with no third-party dependencies**
 
-## Start with the job you have
+Alpha release. Package integrity and installer behavior are checked. Real-task performance and model routing remain unmeasured. [See exactly what is tested](docs/EVALUATION.md).
 
-| Your task | Start here | The result |
+## Find yourself in the work
+
+| The job you need to finish | Start here | The delivery contract |
 |---|---|---|
-| Understand unfamiliar code | [Repository Map](skills/atlas-repository-map) | Architecture and execution paths grounded in files |
-| Improve a weak prompt | [Prompt Contract](skills/atlas-prompt-contract) | A copyable brief with acceptance criteria |
-| Plan a real marketing effort | [Marketing Operating Plan](skills/atlas-marketing-operating-plan) | Positioning, channel bets, budget assumptions, ownership |
-| Check an Excel model | [Spreadsheet Workbench](skills/atlas-spreadsheet-workbench) | A workbook with formula and assumption checks |
-| Explain a risky diff | [Change Impact Map](skills/atlas-change-impact-map) | Trigger-based impact analysis with precise references |
-| Make an overwhelming task startable | [Focus Steps](skills/atlas-focus-steps) | A short action ladder and a clear completion condition |
-| Test a user journey | [Browser Verification](skills/atlas-browser-verification) | A reproducible browser verification receipt |
-| Create your own skill | [Skill Engineering](skills/atlas-skill-engineering) | A focused package with routing and behavior cases |
+| “I need to change code I don't understand yet.” | [Repository Map](skills/atlas-repository-map) | Entry points, a traced execution path, and file-backed architecture |
+| “My agent keeps guessing what I mean.” | [Prompt Contract](skills/atlas-prompt-contract) | A copyable brief with inputs, constraints, and acceptance checks |
+| “The spreadsheet balances, but can I explain the numbers?” | [Spreadsheet Workbench](skills/atlas-spreadsheet-workbench) | Formula checks, source traceability, and explicit assumptions |
+| “This diff is small. What else could it affect?” | [Change Impact Map](skills/atlas-change-impact-map) | Affected callers, contracts, triggering conditions, and focused checks |
+| “We have a marketing budget. What do we do next?” | [Marketing Operating Plan](skills/atlas-marketing-operating-plan) | Positioning, channel bets, budget scenarios, and owned next steps |
+| “I need to prove the user journey works.” | [Browser Verification](skills/atlas-browser-verification) | Observed browser results and reproducible failures |
+| “The task feels too large to start.” | [Focus Steps](skills/atlas-focus-steps) | A manageable sequence and a first action you can take |
+| “I need a deck someone can edit and present.” | [Slide Workbench](skills/atlas-slide-workbench) | An editable file with a story and rendered-layout checks |
 
-## Install one skill
+[Browse all 129 packages →](docs/CATALOG.md)
 
-Requires Python **3.10+** for the local tooling. No third-party Python dependencies and no network calls from the installer.
+## Try one useful workflow
+
+Clone the collection, find a task, and read the brief. Local tooling requires **Python 3.10+**.
 
 ```sh
 git clone https://github.com/beber88/skill-atlas.git
 cd skill-atlas
-python3 tools/atlas.py search "spreadsheet formulas"
-python3 tools/atlas.py show atlas-spreadsheet-workbench
+python3 tools/atlas.py search "code architecture"
+python3 tools/atlas.py show atlas-repository-map
 ```
 
-Review the package, then choose your agent's skill directory explicitly:
+After reviewing the files, choose your agent's skill directory explicitly:
 
 ```sh
-# Codex: use a project-specific directory from your project,
-# or choose the user-level directory explicitly.
-python3 tools/atlas.py install atlas-spreadsheet-workbench --dest ~/.codex/skills
+python3 tools/atlas.py install atlas-repository-map --dest ~/.codex/skills
 ```
 
-The installer verifies the package, refuses existing destinations, rejects package symlinks and path traversal, stages a copy, and checks its bytes again before completing the installation. It does not execute package scripts or configure services.
+The installer checks package bytes, refuses existing destinations, and rejects unexpected files, symlinks, and path traversal. It makes no network calls and does not configure services. You can also [download one ZIP](https://github.com/beber88/skill-atlas/releases/tag/v0.1.0-alpha.2) and inspect it first. [Installation details](docs/INSTALL.md).
 
-Each package is also a separate ZIP release asset. See [installation and verification](docs/INSTALL.md). Other agents may read the same `SKILL.md` format; discovery and metadata compatibility must be checked in that host.
+## Know what to ask for and what should come back
 
-## What is inside every package?
+**Example brief for Repository Map**
 
-- **A discriminating description:** when the workflow helps and a neighboring task it should not take over.
-- **Four domain steps:** written for that capability, with a specific deliverable.
-- **Evidence checks:** what to inspect before claiming success.
-- **Discovery metadata:** `agents/openai.yaml` allows implicit selection in hosts that support it.
-- **A package README, MIT license, file hashes, and four evaluation briefs.**
+> Map this repository for a new contributor. Trace one request from entrypoint to persistence and link every major claim to code.
 
-English names are not commands you must memorize. An agent with skill discovery can select from descriptions based on the conversation. Actual selection depends on the host, context, and available catalog. Local `search` is a simple keyword helper, including selected Hebrew examples; it is not the agent's routing engine.
+**The requested delivery**
 
-## Browse by work
+A repository map with the actual entrypoints, the modules on that path, file references supporting the explanation, and a clear account of uninspected areas.
 
-| Category | Packages | Examples |
+That is an illustrative task brief and delivery shape, not a recorded benchmark result. Every package has its own brief and task-specific checks, so you can evaluate a workflow on work that matters to you.
+
+## Built to be inspected
+
+| Inside the package | Why it is there |
+|---|---|
+| A specific trigger and a neighboring non-trigger | Help the agent choose the right kind of work |
+| Four domain steps and a delivery contract | Make the expected result concrete |
+| Evidence checks | Keep proposed work separate from verified results |
+| `SKILL.md` and discovery metadata | Let supporting hosts consider a skill from the conversation |
+| README, MIT license, file manifest, and four evaluation briefs | Make the package reviewable and its limits visible |
+
+You do not need to remember exact skill names in a host that supports discovery. Selection depends on that host, its catalog, and the conversation. The local search command is a keyword helper, with selected Hebrew examples; it is not the host's routing engine.
+
+## Choose your area
+
+| Work | Packages | What you can explore |
 |---|---:|---|
-| Growth | 53 | Experiments, positioning, conversion, pricing, retention |
-| Engineering | 28 | Code understanding, implementation, testing, release, MCP |
-| Knowledge | 16 | Notes, evidence maps, source retrieval, learning paths |
-| Productivity | 15 | Focus, planning, handoffs, progress, communication |
+| Growth | 53 | Positioning, copy, experiments, pricing, conversion, retention |
+| Engineering | 28 | Code understanding, implementation, browser tests, release, MCP |
+| Knowledge | 16 | Notes, source evidence, retrieval, learning paths |
+| Productivity | 15 | Focus, project ledgers, handoffs, progress, communication |
 | Design | 7 | Interfaces, brand application, visual composition, themes |
 | Documents | 7 | Word, PDF, spreadsheets, slides, coauthoring |
-| Media | 3 | Demo stories and chat animation |
+| Media | 3 | Project showcases, short demos, chat animation |
 
-The 129 packages cover **124 workflow families**: the project ledger has six language variants. [See every package →](docs/CATALOG.md)
+The 129 packages cover 124 workflow families; the project ledger has six language variants.
 
-## Check the release yourself
+## Check the parts we can prove today
 
 ```sh
 python3 tools/validate.py
 python3 -m unittest discover -s tools -p 'test_*.py' -v
 ```
 
-These commands check file integrity, package boundaries, discovery metadata, ZIP contents, and installer behavior. The **516 authored evaluation cases are not 516 passed model tests**. We publish that distinction because a clean package is only the beginning of a useful skill.
+Validation checks file manifests, discovery metadata, package boundaries, and ZIP contents. Tests cover installer behavior and reproducible builds. The **516 authored evaluation cases still need model runs**; they are not presented as passed behavioral tests.
 
-[Evaluation method](docs/EVALUATION.md) · [Roadmap](docs/ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+Tool-dependent work needs the relevant runtime or connector in your host. The packages do not install those dependencies. [Evaluation](docs/EVALUATION.md) · [Static review](docs/STATIC-REVIEW.md) · [Roadmap](docs/ROADMAP.md).
 
-## Authorship and inspiration
+## Keep the useful workflows close
 
-The workflow instructions, package descriptions, evaluation briefs, catalog tooling, and installer in this repository were newly authored for this project with AI assistance, under the stewardship of [beber88](https://github.com/beber88). No upstream instruction files, scripts, assets, or logos are vendored.
+If you found a workflow you want to try, **[star Skill Atlas](https://github.com/beber88/skill-atlas) to bookmark the collection**. Then try one package on a real task. A reproducible result with private data removed helps us improve the next revision.
 
-The capability inventory was inspired by public projects including `i-have-adhd`, `prompt-master`, `unslop`, `obsidian-skills`, `marketingskills`, `brag`, `Understand-Anything`, `planning-with-files`, `claude-mem`, and `anthropics/skills`. See the [capability-origin map](docs/capability-origins.json). These projects retain their authorship and brands; this collection is independently maintained and is not endorsed by them. Inspiration mapping does not establish feature parity or comparative quality.
+Contributions are welcome when they improve a specific task outcome. [Share a workflow result](https://github.com/beber88/skill-atlas/issues/new?template=workflow-result.md) · [Contribution guide](CONTRIBUTING.md).
 
-## Help make the workflows better
+## Authorship and license
 
-Try one skill on a real task. Share a reproducible result with private data removed, especially a case where it selected the wrong workflow, made an unsupported claim, or failed its delivery contract. Evidence-backed improvements are more useful than another generic instruction.
+The workflow instructions, copy, evaluation briefs, and local tooling were newly authored for Skill Atlas with AI assistance, under the stewardship of [beber88](https://github.com/beber88).
 
-If the collection is useful, a star helps others find it. The project makes no promise about star counts or rankings.
+Public projects including `i-have-adhd`, `prompt-master`, `unslop`, `obsidian-skills`, `marketingskills`, `brag`, `Understand-Anything`, `planning-with-files`, `claude-mem`, and `anthropics/skills` inspired the capability inventory. Their authorship and brands remain theirs. No upstream instruction files, scripts, assets, or logos are vendored. [Capability-origin map](docs/capability-origins.json).
 
-## License
-
-[MIT](LICENSE) for the original materials in this repository. Third-party software, services, and brands retain their own licenses and terms.
+[MIT](LICENSE) covers the original materials here. Third-party tools and services retain their own licenses and terms. This is an independently maintained collection; comparative quality has not been established.

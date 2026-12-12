@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-plan-execution",
   "title": "Plan Execution",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Execute an existing plan while keeping status tied to evidence.",
+  "description": "Keep the plan honest while you execute it.",
+  "promise": "Execute an existing plan while keeping status tied to evidence.",
+  "problem": "An implementation plan can become stale as the code reveals new constraints. This workflow verifies each step against the current system and its acceptance check.",
   "trigger": "The user supplies an implementation plan and asks to carry it out.",
   "output": "An executed plan with completion receipts and remaining work",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "b44e2758d790742d2016149a905a0b6427a4409cc23d2bde1e73c4e8b7215553",
-    "SKILL.md": "8334e33f181205f9731fbd776c9c8f035ae5668d6001d1e47b0f4d1bc846b273",
+    "README.md": "c1f33ac459f0058b35c9cedb96be048897e4101adb7b4ea92b5fe45db356d6d3",
+    "SKILL.md": "09ec1b32fe9495398fbacc2aa714026da5135fa2aba0d9ad151e136da597ac9a",
     "agents/openai.yaml": "5c2fcde6e5d298bc989f2e60ffeb0ca466c0c6996ab80ed11fdcf36cc979a6fe",
     "evals.json": "3a83127210ccae657932fdb0639b62be51593add8fb7afb5a6c355d8e89c1c37"
   }

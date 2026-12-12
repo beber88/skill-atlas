@@ -1,10 +1,10 @@
 ---
 name: atlas-utility-led-growth
-description: "Design a free tool people would use before they buy. Use when the user wants a calculator, generator, checker, or useful acquisition tool."
+description: "Design a free tool people would use before they buy. Use when the user wants a calculator, generator, checker, or useful acquisition tool. Returns: A tool specification or usable prototype."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

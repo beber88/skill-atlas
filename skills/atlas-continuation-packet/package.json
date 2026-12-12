@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-continuation-packet",
   "title": "Continuation Packet",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Leave the next person enough context to continue without a restart.",
+  "description": "Hand off the work without making someone rediscover it.",
+  "promise": "Leave the next person enough context to continue without a restart.",
+  "problem": "A useful handoff gives the next person the decisions, pointers, and receipts that matter. This workflow leaves the next action ready to take.",
   "trigger": "The user requests a handoff or durable continuation document.",
   "output": "A concise continuation document with reliable pointers",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "659c92ae346209bd3d12c26ab503ddd9490782992db10cba822bb7da04210290",
-    "SKILL.md": "6a6cc6f067bc1d0e206de49afe4a3dd455c9921a97e9cdd1c3f7b7c6f0ce00b3",
+    "README.md": "77be3d051d830d18869a1dc5776f89c8c684cf05907e57a5d178357d896c8fb0",
+    "SKILL.md": "8c942e1a5369c3402f35de7de300a1024a8c9c65bc971a264542208dffd5d42f",
     "agents/openai.yaml": "ac136634debd1b4285a217089bf7b101b6dcf69c7be429c5707bcdb6a9648006",
     "evals.json": "e96755a103adbc32f176b88c5ba0abc3bb9af099f6e5e09b7b28605b58de4af1"
   }

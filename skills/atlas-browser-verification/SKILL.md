@@ -1,10 +1,10 @@
 ---
 name: atlas-browser-verification
-description: "Verify a web app through real user actions and observable results. Use when the user requests browser testing, reproduction, or UI verification."
+description: "Verify a web app through real user actions and observable results. Use when the user requests browser testing, reproduction, or UI verification. Returns: A browser verification receipt with reproduction steps."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

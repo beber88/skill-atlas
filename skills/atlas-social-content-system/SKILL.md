@@ -1,10 +1,10 @@
 ---
 name: atlas-social-content-system
-description: "Build social posts around a repeatable audience promise. Use when the user needs a social strategy, post set, or publishing plan."
+description: "Build social posts around a repeatable audience promise. Use when the user needs a social strategy, post set, or publishing plan. Returns: A platform-specific content plan or post set."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

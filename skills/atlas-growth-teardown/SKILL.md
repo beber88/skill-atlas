@@ -1,10 +1,10 @@
 ---
 name: atlas-growth-teardown
-description: "Reconstruct a company's growth choices from dated public evidence. Use when the user wants a marketing teardown of a named business."
+description: "Reconstruct a company's growth choices from dated public evidence. Use when the user wants a marketing teardown of a named business. Returns: A sourced teardown with a transferable experiment shortlist."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

@@ -59,7 +59,7 @@ def search(query,root=ROOT,limit=10):
     if not words:return []
     found=[]
     for p in catalog(root):
-        title=p['name']+' '+p['title'];body=' '.join(p[k] for k in ['description','trigger','example','category'])
+        title=p['name']+' '+p['title'];body=' '.join(p[k] for k in ['description','trigger','example','category'])+' '+' '.join(p.get('aliases',[]))
         ts=terms(title);bs=terms(body)
         score=3*len(words&ts)+len(words&bs)
         if query.casefold() in title.casefold():score+=6

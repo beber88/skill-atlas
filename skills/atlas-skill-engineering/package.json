@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-skill-engineering",
   "title": "Skill Engineering",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Build a skill around a specific trigger and a testable outcome.",
+  "description": "Give your skill a task it can own and a result you can check.",
+  "promise": "Build a skill around a specific trigger and a testable outcome.",
+  "problem": "A skill becomes useful through its trigger, decisions, and delivery contract. This workflow makes those explicit and separates packaging checks from behavioral evidence.",
   "trigger": "The user wants to create, revise, package, or evaluate an agent skill.",
   "output": "A self-contained skill package with evaluation cases",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "23dc911c647e9a0e096de3371bd1105aa77a1a71d54b4f37b2c233486b173753",
-    "SKILL.md": "b4e05ab7ce16f739a16e998bdf8f8905c9d06aab634a9e7b3396deb7106f2dbf",
+    "README.md": "5a6966925c734efc80dfb3e2708ecaebfebf900bad282dbe28def9e1227f6db6",
+    "SKILL.md": "2a8fe0eb837dddcc7d2e28b4ed8367a0082826f9dd4d05a048a73f31ba308deb",
     "agents/openai.yaml": "8b1808297fa01fb58b17688dd7c432926737be5e032a1ab791d3b7283d4c5988",
     "evals.json": "2b234cdb37ce7c03f3097ac0fb803921de155c5527c50b31546b1e9a5f37c74e"
   }

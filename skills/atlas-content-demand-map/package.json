@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-content-demand-map",
   "title": "Content Demand Map",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Turn audience questions into a content portfolio with a purpose.",
+  "description": "Give every content idea a job to do.",
+  "promise": "Turn audience questions into a content portfolio with a purpose.",
+  "problem": "An editorial backlog can grow faster than its contribution to the business. This workflow connects audience questions, original evidence, and distribution.",
   "trigger": "The user wants a content strategy or editorial backlog.",
   "output": "A prioritized content map and editorial backlog",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "f37bfd5e4a3c0e4ee0f18c58ae5efb505bcc18b5cea86dfd695f6a644a6682f0",
-    "SKILL.md": "04355bcd69a8b1b4e21a606daa59568d84b1594b63129b0a07e729f4ae7e8ae4",
+    "README.md": "4bc38797b725e8f92828d32a48e00108ba3f43e7a8e1b0d2486a3b6517300a2f",
+    "SKILL.md": "adcb40f62692bd4c6c7f28e9f9ca9b0f1acf3aa5e0a18d35c8d63d81d930aa8d",
     "agents/openai.yaml": "42d8ba12956047b8a5ddc2d0193f1733d8d1756913b86938af6b0dcff9a31eb1",
     "evals.json": "f1cb551957a9b9217f59d3c59f9f4a7f9605e25c8d91543a49a89566065695e2"
   }

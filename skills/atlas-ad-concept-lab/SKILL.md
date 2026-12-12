@@ -1,10 +1,10 @@
 ---
 name: atlas-ad-concept-lab
-description: "Create ad concepts with distinct reasons to believe. Use when the user needs advertising concepts, hooks, copy, or storyboards."
+description: "Create ad concepts with distinct reasons to believe. Use when the user needs advertising concepts, hooks, copy, or storyboards. Returns: A concept set with production briefs and claim provenance."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

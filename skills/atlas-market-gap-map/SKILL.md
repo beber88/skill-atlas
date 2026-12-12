@@ -1,10 +1,10 @@
 ---
 name: atlas-market-gap-map
-description: "Map the alternatives a buyer actually considers. Use when the user wants a competitor landscape or market gap analysis."
+description: "Map the alternatives a buyer actually considers. Use when the user wants a competitor landscape or market gap analysis. Returns: A buyer-centered alternatives map and testable positioning hypothesis."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

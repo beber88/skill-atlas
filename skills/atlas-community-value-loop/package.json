@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-community-value-loop",
   "title": "Community Value Loop",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Build community participation around a useful recurring exchange.",
+  "description": "Give people a reason to come back and contribute.",
+  "promise": "Build community participation around a useful recurring exchange.",
+  "problem": "A community needs an exchange members value enough to repeat. This workflow designs the useful interaction, facilitation, and feedback around that exchange.",
   "trigger": "The user needs a community launch, engagement, or moderation plan.",
   "output": "A community operating plan with a first-month cadence",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "cae4db9f084dcdfb51663224b8f3076049e5f622eac4b1aa9c0ef77578b09dff",
-    "SKILL.md": "9d138c55c066d0f845384a1c07994c981acd40b2fc4c7971d2b05bbca50598ce",
+    "README.md": "ebc2fa77c4c86a59f0f62389dc16ee7ee36bc97d7018fccc9461ff51e3a15321",
+    "SKILL.md": "ebd65b518f5e7af52abafd0e3d881702ed92e3e4083731b408eb7792892fb9e2",
     "agents/openai.yaml": "1589581672d4ef97379623f642c5acfe6879ffc5353368c0b54b6673076e0003",
     "evals.json": "209ab007b43e33798dbb78fe20a72c1062a0c349b293d413e518112f390f2b80"
   }

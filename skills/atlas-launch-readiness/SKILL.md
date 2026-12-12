@@ -1,10 +1,10 @@
 ---
 name: atlas-launch-readiness
-description: "Turn a launch date into a sequence of verifiable readiness decisions. Use when the user needs a product or campaign launch plan."
+description: "Turn a launch date into a sequence of verifiable readiness decisions. Use when the user needs a product or campaign launch plan. Returns: A launch plan with readiness gates and fallback actions."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

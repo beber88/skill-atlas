@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-word-workbench",
   "title": "Word Workbench",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Documents",
-  "description": "Create and edit Word documents with a verified rendered result.",
+  "description": "Deliver a Word document that survives the formatting check.",
+  "promise": "Create and edit Word documents with a verified rendered result.",
+  "problem": "A document can look correct in extracted text and fail on the page. This workflow checks the content and the rendered structure together.",
   "trigger": "The user needs a DOCX or DOTX document created, read, or edited.",
   "output": "A usable Word file and a short verification note",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "3559033d4eb078cb4f4299a68e169a99ec84860063a93c2963acfb20b60e6522",
-    "SKILL.md": "220d454ba3a5d825283efa3088886806d82bff686e3de8a34ccd1596aa3b4b6f",
+    "README.md": "fe7355f07427045323ba69a13626318fc180b0565016d767f225e993daaaaf9b",
+    "SKILL.md": "5ed97bbf38fe57157bda71540ba102e5767c2abe7a5f188b9fc8cad6a533ca2b",
     "agents/openai.yaml": "dddb2e30e9c96820778b5bc5e1fd1548adc6d100b33598e6dcc0a3e047760c0f",
     "evals.json": "1f5d53877ce572cc951a933aa27eed44ac4653a3ef81da08ad23bae6496a18a9"
   }

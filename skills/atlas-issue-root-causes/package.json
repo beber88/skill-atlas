@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-issue-root-causes",
   "title": "Issue Root Causes",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Turn an issue backlog into a small set of fixable causes.",
+  "description": "Find the few causes hiding inside the issue backlog.",
+  "promise": "Turn an issue backlog into a small set of fixable causes.",
+  "problem": "Different reports can share one trigger, while similar titles can hide distinct failures. This workflow groups issues using reproduction and code ownership.",
   "trigger": "The user wants issue triage or backlog clustering.",
   "output": "A root-cause backlog map and prioritized repair queue",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "3366bdcd3acbfdad4c5d550415b880eec5cd58f21bf1b42157292177622d7889",
-    "SKILL.md": "8377d8de61c8a238e1931f28bbec296339dde9204e1af677d15524a28213f823",
+    "README.md": "63a2d14b4172c94805335faf6dd185651718df1433d2c282ca59cb4f899ce51b",
+    "SKILL.md": "cd32a1b7ed0bfbebdbaec0a9a1538282486cb80fcde35a1b2b595e8195931571",
     "agents/openai.yaml": "93fbde38e0cd8653748b6019ab5dfe8fd5aa1d5d1f8456039a2031275f95827e",
     "evals.json": "affbca7633705ecd33d7ac56ccf2e5c25a11f857f50450ff1a7bbf01d70c6567"
   }

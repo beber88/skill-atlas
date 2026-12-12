@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-project-ledger-de",
   "title": "Project Ledger De",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Keep a resumable project plan in German.",
+  "description": "Behalte den n\u00e4chsten Arbeitsschritt im Blick.",
+  "promise": "Keep a resumable project plan in German.",
+  "problem": "Bei l\u00e4ngeren Projekten gehen Entscheidungen und offene Punkte leicht verloren. Dieses Paket h\u00e4lt Ziel, Belege und den n\u00e4chsten ausf\u00fchrbaren Schritt auf Deutsch fest.",
   "trigger": "The user requests German planning files or continuity for a multi-step task.",
   "output": "A German project ledger with task, findings, and progress files",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "7a35a4e13c3e97bc90bf4fef804cbe72dc436dfe8866b206cf9e17e921059ac1",
-    "SKILL.md": "e615bb23ac8ecd9fd2a356b23883d3f357b7e735a8741155a501451a464aee6e",
+    "README.md": "ba54d0899b5bdcec8faf416d18f6116de85c1f13ea24d048c077a524cd7d7d5e",
+    "SKILL.md": "c94839ef86fc74d435e8a3c6738821ba6f8889a63f56a35a046f3c07896e758e",
     "agents/openai.yaml": "11d2c4a3ead791b3c7192551baf2bfdd3df92e85e3500c92f69933bd137d73f1",
     "evals.json": "e6ff5003e9d0f7a809c6ecc98ab2c28cb0728a8e87d1157cdbe00be35f5d8d49"
   }

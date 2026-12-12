@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-app-store-positioning",
   "title": "App Store Positioning",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Build an app-store page around a clear discovery promise.",
+  "description": "Show the right buyer why this app belongs on their phone.",
+  "promise": "Build an app-store page around a clear discovery promise.",
+  "problem": "An app listing has limited room to explain the job it does. This workflow connects the listing promise, screenshots, and current store requirements.",
   "trigger": "The user wants app-store listing, keyword, screenshot, or conversion work.",
   "output": "A localized listing package and measurement brief",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "560a1e459987823bbf4ac333897eaf310008404f39165d021ac12aa148cc290b",
-    "SKILL.md": "0e25eae58a1a03c983f5b26bbfd42f43c0c695784da2fa8969c84c0110d62045",
+    "README.md": "39e5b5f24248925f5dc864492f741cc4155a657deb5c653db6bc93018ce8d9d6",
+    "SKILL.md": "244de72384e644242bb91a9e5c69e8f3836a50924282fd1431040b91e8470b4b",
     "agents/openai.yaml": "871388a6d3fc2c236398863a42a8147f6cac354b52dc8105c3e17c11fb640beb",
     "evals.json": "5a608fee254db865246b59407d28a89bcdfacfee16c841662ba73c9990979b1c"
   }

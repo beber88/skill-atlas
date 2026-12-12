@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-positioning-brief",
   "title": "Positioning Brief",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Explain who the product is for and why its difference matters.",
+  "description": "Make the product's difference matter to a specific buyer.",
+  "promise": "Explain who the product is for and why its difference matters.",
+  "problem": "A feature difference becomes positioning when it changes a buyer's decision. This workflow connects the job, alternative, outcome, and proof.",
   "trigger": "The user wants positioning, messaging, or a product-marketing brief.",
   "output": "A positioning brief and message hierarchy",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "16222465877ee667186b337c95e10f05a565636d46df953fa460ea519fd58d46",
-    "SKILL.md": "6796b425610ba05356be5f7e4a816b8a736b007b04aac0555ac53ab2ba5d57da",
+    "README.md": "c2bd91c1f8f8ab38839561bb2a5c79e6d1ef441d64ef02078e9f202a0476f73c",
+    "SKILL.md": "05ca704a752da5cf0747e628319b19899296b48a203b81df9031e5ebd1c21ae8",
     "agents/openai.yaml": "2c8a756687041255e7dcd17786918bed3f5e786f57121074530913b7c75614b7",
     "evals.json": "7f012ff016371e4efc8eca5f354972a6a6e96ace4021b274c09e869db74ef9ac"
   }

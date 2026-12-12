@@ -1,10 +1,10 @@
 ---
 name: atlas-codebase-questions
-description: "Answer repository questions with a traceable chain of code evidence. Use when the user asks how an existing codebase behaves."
+description: "Answer repository questions with a traceable chain of code evidence. Use when the user asks how an existing codebase behaves. Returns: A concise answer with code evidence and scope limits."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-page-to-notes",
   "title": "Page To Notes",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Extract useful page content into traceable notes.",
+  "description": "Keep the useful page. Leave the browsing clutter behind.",
+  "promise": "Extract useful page content into traceable notes.",
+  "problem": "Useful web research needs the article, its context, and a way back to the source. Page to Notes separates that evidence from navigation and promotion.",
   "trigger": "The user supplies a web page and needs clean reading text or notes.",
   "output": "Readable notes carrying title, source, and retrieval context",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "f0cdfec1bcecb0a64b2a67b5c9a7959a9f0c13ade7ca0802e2ece990597c1c03",
-    "SKILL.md": "cf71525c479a0a1425801e7ef54c014560a89c7970c259ee76a04404cf0122af",
+    "README.md": "b4962a7c10800a14453fcd185ff51aa83c6b2782b621b5fc626ed76453cab791",
+    "SKILL.md": "c5e7bbbf0e230b32d56590659e0efc2f16d7348528eb389f770258ed594670d8",
     "agents/openai.yaml": "2418665a4f8187e0ffa8e47580730b5eb0fa30ece8eb317a78a3d1acffcc7808",
     "evals.json": "2fd940605c5d1404ccd1a774d10c7e819fb8ca4af81fff7030966113c59415f1"
   }

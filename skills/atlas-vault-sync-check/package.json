@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-vault-sync-check",
   "title": "Vault Sync Check",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Diagnose a headless vault workflow without conflating local and synced state.",
+  "description": "Find where your vault stopped syncing.",
+  "promise": "Diagnose a headless vault workflow without conflating local and synced state.",
+  "problem": "A file on your laptop says little about what reached the other end. Vault Sync Check separates local state, service health, and remote propagation.",
   "trigger": "The user needs headless Obsidian sync setup, status, or troubleshooting.",
   "output": "A sync diagnosis or verified configuration change",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "06d086c3746780322d514b86e5f7797224e7ee21b8152dd5761f15d3bf37cf14",
-    "SKILL.md": "b5bf1851affd70e30dc79d16731ab9f89b0c173130a1ad302198f73a88315e26",
+    "README.md": "24d3eb255abcee92fb08860a6d6ca3487695178ee42b9d259d96edadb32f8666",
+    "SKILL.md": "f0ac90c7b604c301a4e06479566d710ed5bb7d38770780357105fc0ef15d5f91",
     "agents/openai.yaml": "4995a7d1b9bc5290d93dd9d2ef5e836a36e3e6ad6f0af53e1baf50c2fc8ef86f",
     "evals.json": "99e6ee222ebca273ec85bcaf74d0abde7e95c26445719d953dbed54a946c2039"
   }

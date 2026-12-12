@@ -1,10 +1,10 @@
 ---
 name: atlas-pricing-economics
-description: "Connect willingness to pay to a sustainable pricing structure. Use when the user needs pricing, packaging, or price-change analysis."
+description: "Connect willingness to pay to a sustainable pricing structure. Use when the user needs pricing, packaging, or price-change analysis. Returns: A pricing decision model and communication brief."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

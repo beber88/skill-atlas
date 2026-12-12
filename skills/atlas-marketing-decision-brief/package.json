@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-marketing-decision-brief",
   "title": "Marketing Decision Brief",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Pressure-test a marketing decision from distinct commercial perspectives.",
+  "description": "Put the tradeoffs of a marketing decision on one page.",
+  "promise": "Pressure-test a marketing decision from distinct commercial perspectives.",
+  "problem": "A recommendation becomes stronger when its commercial disagreements are visible. This workflow examines buyer value, distribution, economics, and execution.",
   "trigger": "The user needs a structured review of a consequential marketing choice.",
   "output": "A decision brief with explicit tradeoffs",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "d55e3c9f65c6a6935f65c9be8f2a899b59c052ffb751ea292f4c753f8623f5e5",
-    "SKILL.md": "2adf5ad55efc4aa0b4dc0a9897d45d4ca0525ccb1e43f9b7268b1ab637bc986d",
+    "README.md": "ce404e4b5e95721beb883736d82af2ce6b1f8eaba54f81c5d03e81177f7e793e",
+    "SKILL.md": "e5f602c7212bdf0452a83481bfe5d91394573c91870e0d1dd1235c9dc075fae0",
     "agents/openai.yaml": "4f7f5cd1cc3bcfa2349bb6ae7efcf8b6276ee70385aa04f022fce0908aecc12c",
     "evals.json": "d50e50c9d8c69bf9d53cb5fe3a6d194dd2d298c02fd0be5faef37356e3bfb11d"
   }

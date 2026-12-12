@@ -1,10 +1,10 @@
 ---
 name: atlas-release-receipt
-description: "Ship a release with a clear version, rollback path, and readback. Use when the user authorizes a software release or publication."
+description: "Ship a release with a clear version, rollback path, and readback. Use when the user authorizes a software release or publication. Returns: A release receipt and recovery notes."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-project-ledger-zht",
   "title": "Project Ledger Zht",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Keep a resumable project plan in Traditional Chinese.",
+  "description": "\u8b93\u4e0b\u4e00\u6b21\u7e7c\u7e8c\u5de5\u4f5c\u6642\u6709\u64da\u53ef\u5faa\u3002",
+  "promise": "Keep a resumable project plan in Traditional Chinese.",
+  "problem": "\u9577\u5c08\u6848\u5bb9\u6613\u907a\u5931\u6c7a\u7b56\u3001\u8b49\u64da\u548c\u5f85\u8fa6\u4e8b\u9805\u3002\u9019\u5957\u6d41\u7a0b\u7528\u7e41\u9ad4\u4e2d\u6587\u8a18\u9304\u76ee\u6a19\u3001\u76ee\u524d\u72c0\u614b\u548c\u4e0b\u4e00\u6b65\u53ef\u57f7\u884c\u64cd\u4f5c\u3002",
   "trigger": "The user requests Traditional Chinese planning files for a multi-step task.",
   "output": "A Traditional Chinese ledger with task, findings, and progress files",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "74f60cbd5df0fa2fb2bd43f8429536f486333ee9e9ec4e58f8317db4aa2036b6",
-    "SKILL.md": "c29baf29e950230193cf60cf80f8fbc62ff77152df75143b0946031a3841ee03",
+    "README.md": "b63ef8c8021c2649663714c521b547a7cbfe03638aee8c5f96b3645f1289e860",
+    "SKILL.md": "d04d24f4493c6387da1683c273810b592475cdaa7d5a0cdd66fc913238473679",
     "agents/openai.yaml": "120a83f23be50afef51678b72fee666db24bca7a9e879b0256522510f7fb1779",
     "evals.json": "141adf1d4c26493d63eceb222ec68afd6f6028bdab5247e0778bbb3ed1faf3ce"
   }

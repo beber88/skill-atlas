@@ -1,10 +1,10 @@
 ---
 name: atlas-project-ledger-zht
-description: "Keep a resumable project plan in Traditional Chinese. Use when the user requests Traditional Chinese planning files for a multi-step task."
+description: "Keep a resumable project plan in Traditional Chinese. Use when the user requests Traditional Chinese planning files for a multi-step task. Returns: A Traditional Chinese ledger with task, findings, and progress files."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

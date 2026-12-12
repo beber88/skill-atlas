@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-growth-feedback-loop",
   "title": "Growth Feedback Loop",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Design a repeatable marketing loop with a useful stop condition.",
+  "description": "Make each cycle produce a better next decision.",
+  "promise": "Design a repeatable marketing loop with a useful stop condition.",
+  "problem": "A recurring process works when the signal can change the next action. This workflow defines that loop, its state, and its stopping rules.",
   "trigger": "The user wants a recurring growth process or feedback loop.",
   "output": "A loop specification with state and review rules",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "c7c382ce680718eb96347d56373697db424119f8a8d7762daf88409fc563db7c",
-    "SKILL.md": "18d0b98c14155d78427ed369a3395e966bdfa998f2511c08e8e26940ca576203",
+    "README.md": "21f92d961f1ddafeddfd0b3cdf9bfe1bed6f94907d61e3b5338b19ecb61abc87",
+    "SKILL.md": "30a566090bb7ad26af0d0cabff413078518931f507572edda5c211cc660db4de",
     "agents/openai.yaml": "275cc58c753eb0cd5058ef03a3800b5c2d826043640d0fd4ea119eae2c68b619",
     "evals.json": "cf9e5da85e7c09382dccd684764f3ce43695c33e00b41a2edb908a00c4f6d617"
   }

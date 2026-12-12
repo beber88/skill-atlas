@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-document-collaboration",
   "title": "Document Collaboration",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Documents",
-  "description": "Coauthor a document around the reader's decision and evidence needs.",
+  "description": "Write the document around the decision it needs to support.",
+  "promise": "Coauthor a document around the reader's decision and evidence needs.",
+  "problem": "A coherent draft gives the reader the context and evidence needed to decide. This workflow develops that argument while keeping missing facts visible.",
   "trigger": "The user wants to develop a proposal, specification, memo, or documentation.",
   "output": "A coherent draft with unresolved inputs clearly marked",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "7a2eb33f1c19b700d5d1625fc414d9e78cc74e472630375b3cdec58649e0c31a",
-    "SKILL.md": "8ab589b724359dad6dce7e8e4268cfa592bb0c520dfeae83d30cead3b4ac36c2",
+    "README.md": "cfcd46265aa22e469465e10af186df289e3b386a8819b8ad7e10d57532ff1a29",
+    "SKILL.md": "a506fda4eb6a1fc16f93449a400380f37a92b1ec8eafa016ce40e90d34818c73",
     "agents/openai.yaml": "4fa111058a1415bddddcbc696c7bab33d9a72106f6a28accf1f3ff0f1b77f6f0",
     "evals.json": "cc942c930cf75fb2675c690384c142ed21635b99c4ab74a9db6c40d21fc02609"
   }

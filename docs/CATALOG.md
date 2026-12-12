@@ -1,167 +1,169 @@
-# Package catalog
+# Find a workflow for the job in front of you
 
-129 packages, including six language variants of the project ledger. Every package is an alpha workflow with authored evaluation briefs; no comparative model-performance result is claimed.
+Choose one concrete task, inspect the sample brief, and install the package that fits. Each download is independent. These are alpha workflows; model performance is not yet measured.
+
+[Star Skill Atlas to bookmark the collection](https://github.com/beber88/skill-atlas) · [Install guide](INSTALL.md)
 
 ## Productivity
 
-| Package | What it helps you finish |
+| Workflow | Why open it |
 |---|---|
-| [Focus Steps](../skills/atlas-focus-steps) | Turn an overwhelming task into a startable sequence. |
-| [Prompt Contract](../skills/atlas-prompt-contract) | Turn a vague AI request into a testable task brief. |
-| [Project Ledger Ar](../skills/atlas-project-ledger-ar) | Keep a resumable project plan in Arabic. |
-| [Project Ledger De](../skills/atlas-project-ledger-de) | Keep a resumable project plan in German. |
-| [Project Ledger Es](../skills/atlas-project-ledger-es) | Keep a resumable project plan in Spanish. |
-| [Project Ledger Zh](../skills/atlas-project-ledger-zh) | Keep a resumable project plan in Simplified Chinese. |
-| [Project Ledger Zht](../skills/atlas-project-ledger-zht) | Keep a resumable project plan in Traditional Chinese. |
-| [Project Ledger](../skills/atlas-project-ledger) | Make long work resumable through a small evidence ledger. |
-| [Continuation Packet](../skills/atlas-continuation-packet) | Leave the next person enough context to continue without a restart. |
-| [Intent Evidence Map](../skills/atlas-intent-evidence-map) | Recover the owner's actual goals from what they asked for. |
-| [Request Status Ledger](../skills/atlas-request-status-ledger) | Show progress against the user's outcomes rather than tool activity. |
-| [Workstream Status](../skills/atlas-workstream-status) | Make parallel work visible without inventing coordination. |
-| [Weekly Outcome Digest](../skills/atlas-weekly-outcome-digest) | Summarize a week by outcomes, decisions, and unresolved work. |
-| [Plain Language Brief](../skills/atlas-plain-language-brief) | Explain a confusing artifact in plain language without losing the important parts. |
-| [Decision Reality Check](../skills/atlas-decision-reality-check) | Add a useful reality check when an actionable answer depends on a weak assumption. |
+| [Focus Steps](../skills/atlas-focus-steps) | Find the first step you can actually take. |
+| [Prompt Contract](../skills/atlas-prompt-contract) | Give your agent a brief it can deliver against. |
+| [Project Ledger Ar](../skills/atlas-project-ledger-ar) | احتفظ بخطة واضحة يمكنك متابعة العمل منها. |
+| [Project Ledger De](../skills/atlas-project-ledger-de) | Behalte den nächsten Arbeitsschritt im Blick. |
+| [Project Ledger Es](../skills/atlas-project-ledger-es) | Retoma el proyecto con el siguiente paso a la vista. |
+| [Project Ledger Zh](../skills/atlas-project-ledger-zh) | 让下一次继续工作时有据可循。 |
+| [Project Ledger Zht](../skills/atlas-project-ledger-zht) | 讓下一次繼續工作時有據可循。 |
+| [Project Ledger](../skills/atlas-project-ledger) | Leave the project ready for the next work session. |
+| [Continuation Packet](../skills/atlas-continuation-packet) | Hand off the work without making someone rediscover it. |
+| [Intent Evidence Map](../skills/atlas-intent-evidence-map) | Keep the owner's goals connected to what they actually asked for. |
+| [Request Status Ledger](../skills/atlas-request-status-ledger) | Show progress in outcomes the user recognizes. |
+| [Workstream Status](../skills/atlas-workstream-status) | Make handoffs and blockers visible across the work. |
+| [Weekly Outcome Digest](../skills/atlas-weekly-outcome-digest) | Give the week a clear account of what changed. |
+| [Plain Language Brief](../skills/atlas-plain-language-brief) | Understand the artifact well enough to act on it. |
+| [Decision Reality Check](../skills/atlas-decision-reality-check) | Check the assumption that could change the next action. |
 
 ## Design
 
-| Package | What it helps you finish |
+| Workflow | Why open it |
 |---|---|
-| [Interface Redesign](../skills/atlas-interface-redesign) | Give an existing interface a deliberate visual hierarchy. |
-| [Design Principles Review](../skills/atlas-design-principles-review) | Review design quality through concrete user and product consequences. |
-| [Generative Sketch](../skills/atlas-generative-sketch) | Create a reproducible generative artwork with intentional parameters. |
-| [Brand Application](../skills/atlas-brand-application) | Apply the supplied brand consistently across an artifact. |
-| [Visual Composition](../skills/atlas-visual-composition) | Create a static visual with a clear focal point and export target. |
-| [Interface From Purpose](../skills/atlas-interface-from-purpose) | Build a distinctive interface from the product's purpose and user action. |
-| [Artifact Theme](../skills/atlas-artifact-theme) | Give related artifacts a consistent visual theme. |
+| [Interface Redesign](../skills/atlas-interface-redesign) | Make the important action obvious on your screen. |
+| [Design Principles Review](../skills/atlas-design-principles-review) | Make design criticism useful to the next change. |
+| [Generative Sketch](../skills/atlas-generative-sketch) | Make a visual idea you can reproduce and explore. |
+| [Brand Application](../skills/atlas-brand-application) | Make the artifact feel like the approved brand. |
+| [Visual Composition](../skills/atlas-visual-composition) | Give the message a focal point people can read. |
+| [Interface From Purpose](../skills/atlas-interface-from-purpose) | Give the product a visual direction with a job to do. |
+| [Artifact Theme](../skills/atlas-artifact-theme) | Make related artifacts look like they belong together. |
 
 ## Knowledge
 
-| Package | What it helps you finish |
+| Workflow | Why open it |
 |---|---|
-| [Page To Notes](../skills/atlas-page-to-notes) | Extract useful page content into traceable notes. |
-| [Canvas Map](../skills/atlas-canvas-map) | Turn connected ideas into a valid editable canvas. |
-| [Notes Tooling Bridge](../skills/atlas-notes-tooling-bridge) | Translate a note-taking task into the available tool's real commands. |
-| [Vault Data Views](../skills/atlas-vault-data-views) | Build useful Obsidian Bases views from real note properties. |
-| [Vault Command Runner](../skills/atlas-vault-command-runner) | Make precise Obsidian CLI changes with verified targets. |
-| [Vault Sync Check](../skills/atlas-vault-sync-check) | Diagnose a headless vault workflow without conflating local and synced state. |
-| [Vault Markdown](../skills/atlas-vault-markdown) | Write Obsidian notes that link and render correctly. |
-| [Knowledge Evidence Map](../skills/atlas-knowledge-evidence-map) | Connect documents into a source-backed knowledge map. |
-| [Memory Policy Check](../skills/atlas-memory-policy-check) | Check a derived memory view against its declared boundaries. |
-| [Memory System Explainer](../skills/atlas-memory-system-explainer) | Explain a memory system from its actual data flow. |
-| [Knowledge Workflow Design](../skills/atlas-knowledge-workflow-design) | Design a retrieval workflow that can show where answers came from. |
-| [Past Work Retrieval](../skills/atlas-past-work-retrieval) | Find the earlier decision without reading every past conversation. |
-| [Memory Capture Design](../skills/atlas-memory-capture-design) | Define what a memory system should retain and why. |
-| [Screen History Evidence](../skills/atlas-screen-history-evidence) | Answer a screen-history question from a bounded authorized time window. |
-| [Project Evidence Timeline](../skills/atlas-project-evidence-timeline) | Reconstruct a project's story without smoothing over uncertainty. |
-| [Learning Path](../skills/atlas-learning-path) | Find a learning path that matches the user's actual task. |
+| [Page To Notes](../skills/atlas-page-to-notes) | Keep the useful page. Leave the browsing clutter behind. |
+| [Canvas Map](../skills/atlas-canvas-map) | Give connected ideas a canvas you can edit. |
+| [Notes Tooling Bridge](../skills/atlas-notes-tooling-bridge) | Use the note integration you actually have. |
+| [Vault Data Views](../skills/atlas-vault-data-views) | Turn note properties into a view you can use. |
+| [Vault Command Runner](../skills/atlas-vault-command-runner) | Make the exact vault change you intended. |
+| [Vault Sync Check](../skills/atlas-vault-sync-check) | Find where your vault stopped syncing. |
+| [Vault Markdown](../skills/atlas-vault-markdown) | Write notes that belong in your vault. |
+| [Knowledge Evidence Map](../skills/atlas-knowledge-evidence-map) | Keep the relationships and the evidence together. |
+| [Memory Policy Check](../skills/atlas-memory-policy-check) | Make the derived memory view explain its contents. |
+| [Memory System Explainer](../skills/atlas-memory-system-explainer) | Understand what the memory system really captures and returns. |
+| [Knowledge Workflow Design](../skills/atlas-knowledge-workflow-design) | Build a knowledge assistant that can show its sources. |
+| [Past Work Retrieval](../skills/atlas-past-work-retrieval) | Find the earlier decision with enough context to trust it. |
+| [Memory Capture Design](../skills/atlas-memory-capture-design) | Decide what future work is worth remembering. |
+| [Screen History Evidence](../skills/atlas-screen-history-evidence) | Find the moment in the history without opening everything. |
+| [Project Evidence Timeline](../skills/atlas-project-evidence-timeline) | Tell the project's story with its reversals still visible. |
+| [Learning Path](../skills/atlas-learning-path) | Learn the part that helps you do the job next. |
 
 ## Growth
 
-| Package | What it helps you finish |
+| Workflow | Why open it |
 |---|---|
-| [Experiment Decision](../skills/atlas-experiment-decision) | Design an experiment that can change a decision. |
-| [Ad Concept Lab](../skills/atlas-ad-concept-lab) | Create ad concepts with distinct reasons to believe. |
-| [Paid Media Review](../skills/atlas-paid-media-review) | Turn paid-media data into a prioritized campaign decision. |
-| [Answer Discovery](../skills/atlas-answer-discovery) | Make source-backed content easier to cite in AI answers. |
-| [Measurement Brief](../skills/atlas-measurement-brief) | Define metrics that connect behavior to a business decision. |
-| [App Store Positioning](../skills/atlas-app-store-positioning) | Build an app-store page around a clear discovery promise. |
-| [Channel Credit Map](../skills/atlas-channel-credit-map) | Explain channel contribution without pretending attribution is causality. |
-| [Retention Rescue](../skills/atlas-retention-rescue) | Find the avoidable losses behind churn. |
-| [Partner Campaign](../skills/atlas-partner-campaign) | Design a partnership where both sides contribute measurable value. |
-| [Outbound Message](../skills/atlas-outbound-message) | Write a relevant cold email with one credible reason to reply. |
-| [Community Value Loop](../skills/atlas-community-value-loop) | Build community participation around a useful recurring exchange. |
-| [Competitor Evidence](../skills/atlas-competitor-evidence) | Create a competitor profile that can be traced to evidence. |
-| [Market Gap Map](../skills/atlas-market-gap-map) | Map the alternatives a buyer actually considers. |
-| [Content Demand Map](../skills/atlas-content-demand-map) | Turn audience questions into a content portfolio with a purpose. |
-| [Conversion Proof](../skills/atlas-conversion-proof) | Prove that a conversion event means what the business thinks it means. |
-| [Copy Clarity Pass](../skills/atlas-copy-clarity-pass) | Improve a draft without losing its meaning or voice. |
-| [Conversion Copy](../skills/atlas-conversion-copy) | Write a persuasive page around a clear promise and proof. |
-| [Conversion Friction](../skills/atlas-conversion-friction) | Find the friction preventing a real user from taking the next step. |
-| [Customer Evidence](../skills/atlas-customer-evidence) | Turn customer conversations into decision-ready evidence. |
-| [Directory Fit](../skills/atlas-directory-fit) | Choose directories that can send relevant buyers. |
-| [Lifecycle Email](../skills/atlas-lifecycle-email) | Connect lifecycle messages to the next useful customer action. |
-| [Event Outcome Plan](../skills/atlas-event-outcome-plan) | Design an event around qualified conversations and follow-through. |
-| [Utility Led Growth](../skills/atlas-utility-led-growth) | Design a free tool people would use before they buy. |
-| [Image Brief](../skills/atlas-image-brief) | Turn a marketing message into a production-ready image brief. |
-| [Creator Partnership](../skills/atlas-creator-partnership) | Evaluate creator fit beyond follower counts. |
-| [Launch Readiness](../skills/atlas-launch-readiness) | Turn a launch date into a sequence of verifiable readiness decisions. |
-| [Lead Magnet Fit](../skills/atlas-lead-magnet-fit) | Create a useful resource that earns a qualified next conversation. |
-| [Earned Link Plan](../skills/atlas-earned-link-plan) | Find reasons another site would genuinely reference your work. |
-| [Marketing Decision Brief](../skills/atlas-marketing-decision-brief) | Pressure-test a marketing decision from distinct commercial perspectives. |
-| [Growth Idea Backlog](../skills/atlas-growth-idea-backlog) | Generate growth ideas that fit the business's actual constraints. |
-| [Growth Feedback Loop](../skills/atlas-growth-feedback-loop) | Design a repeatable marketing loop with a useful stop condition. |
-| [Marketing Operating Plan](../skills/atlas-marketing-operating-plan) | Connect positioning, channels, budget, and accountability in one plan. |
-| [Buyer Decision Friction](../skills/atlas-buyer-decision-friction) | Use buyer psychology to clarify a decision without deceptive pressure. |
-| [Offer Architecture](../skills/atlas-offer-architecture) | Build an offer whose value and limits are easy to understand. |
-| [First Value Path](../skills/atlas-first-value-path) | Shorten the path from signup to meaningful value. |
-| [Upgrade Decision](../skills/atlas-upgrade-decision) | Make a paid upgrade understandable at the moment it matters. |
-| [Timely Prompt](../skills/atlas-timely-prompt) | Use an interruptive prompt only when its timing earns the interruption. |
-| [Pricing Economics](../skills/atlas-pricing-economics) | Connect willingness to pay to a sustainable pricing structure. |
-| [Positioning Brief](../skills/atlas-positioning-brief) | Explain who the product is for and why its difference matters. |
-| [Page System Design](../skills/atlas-page-system-design) | Design scalable pages that each answer a real distinct question. |
-| [Qualified Prospect Plan](../skills/atlas-qualified-prospect-plan) | Build a prospecting process around evidence of fit. |
-| [Press Evidence Pitch](../skills/atlas-press-evidence-pitch) | Turn a real development into a credible press story. |
-| [Referral Mechanics](../skills/atlas-referral-mechanics) | Design a referral program that rewards real customer value. |
-| [Growth Teardown](../skills/atlas-growth-teardown) | Reconstruct a company's growth choices from dated public evidence. |
-| [Revenue Handoff](../skills/atlas-revenue-handoff) | Find where revenue work loses ownership or information. |
-| [Sales Proof Kit](../skills/atlas-sales-proof-kit) | Give sellers the proof and language needed for a specific buying decision. |
-| [Structured Data Check](../skills/atlas-structured-data-check) | Make structured data match what the page actually says. |
-| [Search Foundations](../skills/atlas-search-foundations) | Prioritize search problems using crawl, content, and business evidence. |
-| [Signup Friction](../skills/atlas-signup-friction) | Make signup easy to understand and recover from. |
-| [Site Navigation Map](../skills/atlas-site-navigation-map) | Organize pages around user journeys and maintainable ownership. |
-| [Permissioned Message](../skills/atlas-permissioned-message) | Write a useful SMS sequence with clear timing and consent boundaries. |
-| [Social Content System](../skills/atlas-social-content-system) | Build social posts around a repeatable audience promise. |
-| [Video Story Brief](../skills/atlas-video-story-brief) | Turn one audience insight into a producible video story. |
+| [Experiment Decision](../skills/atlas-experiment-decision) | Design a test that answers a real business question. |
+| [Ad Concept Lab](../skills/atlas-ad-concept-lab) | Give each ad a different reason to believe. |
+| [Paid Media Review](../skills/atlas-paid-media-review) | Know which campaign decision the data supports. |
+| [Answer Discovery](../skills/atlas-answer-discovery) | Write answers worth citing. |
+| [Measurement Brief](../skills/atlas-measurement-brief) | Give every KPI a definition someone can check. |
+| [App Store Positioning](../skills/atlas-app-store-positioning) | Show the right buyer why this app belongs on their phone. |
+| [Channel Credit Map](../skills/atlas-channel-credit-map) | See what your attribution model can and cannot tell you. |
+| [Retention Rescue](../skills/atlas-retention-rescue) | Find the losses you have a chance to prevent. |
+| [Partner Campaign](../skills/atlas-partner-campaign) | Build a partnership both sides can execute. |
+| [Outbound Message](../skills/atlas-outbound-message) | Give a busy recipient one credible reason to reply. |
+| [Community Value Loop](../skills/atlas-community-value-loop) | Give people a reason to come back and contribute. |
+| [Competitor Evidence](../skills/atlas-competitor-evidence) | Build a competitor profile you can defend in a meeting. |
+| [Market Gap Map](../skills/atlas-market-gap-map) | Map the choices your buyer really has. |
+| [Content Demand Map](../skills/atlas-content-demand-map) | Give every content idea a job to do. |
+| [Conversion Proof](../skills/atlas-conversion-proof) | Prove the conversion reached the place that counts. |
+| [Copy Clarity Pass](../skills/atlas-copy-clarity-pass) | Make the draft clearer while keeping its voice. |
+| [Conversion Copy](../skills/atlas-conversion-copy) | Build the page around a promise you can prove. |
+| [Conversion Friction](../skills/atlas-conversion-friction) | Find the step that makes the buyer hesitate. |
+| [Customer Evidence](../skills/atlas-customer-evidence) | Turn customer conversations into a decision you can explain. |
+| [Directory Fit](../skills/atlas-directory-fit) | Choose listings that belong in your buyer's path. |
+| [Lifecycle Email](../skills/atlas-lifecycle-email) | Send the next message that helps the customer move forward. |
+| [Event Outcome Plan](../skills/atlas-event-outcome-plan) | Make the event's follow-through part of the plan. |
+| [Utility Led Growth](../skills/atlas-utility-led-growth) | Build a free tool your buyer would use on its own. |
+| [Image Brief](../skills/atlas-image-brief) | Make the campaign's message visible in one frame. |
+| [Creator Partnership](../skills/atlas-creator-partnership) | Choose a creator for audience fit and a useful outcome. |
+| [Launch Readiness](../skills/atlas-launch-readiness) | Know what must be true before launch day. |
+| [Lead Magnet Fit](../skills/atlas-lead-magnet-fit) | Create a resource that earns a qualified next conversation. |
+| [Earned Link Plan](../skills/atlas-earned-link-plan) | Give another publisher a real reason to reference your work. |
+| [Marketing Decision Brief](../skills/atlas-marketing-decision-brief) | Put the tradeoffs of a marketing decision on one page. |
+| [Growth Idea Backlog](../skills/atlas-growth-idea-backlog) | Choose the next experiment your business can actually run. |
+| [Growth Feedback Loop](../skills/atlas-growth-feedback-loop) | Make each cycle produce a better next decision. |
+| [Marketing Operating Plan](../skills/atlas-marketing-operating-plan) | Connect the marketing strategy to next month's work. |
+| [Buyer Decision Friction](../skills/atlas-buyer-decision-friction) | Understand what makes the buying decision feel difficult. |
+| [Offer Architecture](../skills/atlas-offer-architecture) | Make the value and the commitment easy to understand. |
+| [First Value Path](../skills/atlas-first-value-path) | Help the new user reach the moment the product matters. |
+| [Upgrade Decision](../skills/atlas-upgrade-decision) | Explain the upgrade where the user feels its value. |
+| [Timely Prompt](../skills/atlas-timely-prompt) | Make the interruption worth the user's attention. |
+| [Pricing Economics](../skills/atlas-pricing-economics) | See what a pricing choice asks of your business and your buyer. |
+| [Positioning Brief](../skills/atlas-positioning-brief) | Make the product's difference matter to a specific buyer. |
+| [Page System Design](../skills/atlas-page-system-design) | Scale useful pages from a real data advantage. |
+| [Qualified Prospect Plan](../skills/atlas-qualified-prospect-plan) | Put evidence of fit before the contact list. |
+| [Press Evidence Pitch](../skills/atlas-press-evidence-pitch) | Find the story your real news can support. |
+| [Referral Mechanics](../skills/atlas-referral-mechanics) | Design referrals around a moment worth sharing. |
+| [Growth Teardown](../skills/atlas-growth-teardown) | Learn from a company's growth moves with the dates attached. |
+| [Revenue Handoff](../skills/atlas-revenue-handoff) | Find where the next revenue action loses its owner. |
+| [Sales Proof Kit](../skills/atlas-sales-proof-kit) | Give sellers the evidence a buying decision needs. |
+| [Structured Data Check](../skills/atlas-structured-data-check) | Make the markup tell the same story as the page. |
+| [Search Foundations](../skills/atlas-search-foundations) | Find the search problems worth fixing first. |
+| [Signup Friction](../skills/atlas-signup-friction) | Help the user finish signup and recover when it fails. |
+| [Site Navigation Map](../skills/atlas-site-navigation-map) | Organize the site around what visitors came to do. |
+| [Permissioned Message](../skills/atlas-permissioned-message) | Give the short message a clear purpose and a clear exit. |
+| [Social Content System](../skills/atlas-social-content-system) | Build posts around a promise your audience recognizes. |
+| [Video Story Brief](../skills/atlas-video-story-brief) | Give the video one message people can follow. |
 
 ## Media
 
-| Package | What it helps you finish |
+| Workflow | Why open it |
 |---|---|
-| [Project Story Film](../skills/atlas-project-story-film) | Turn a real project into a short, evidence-backed showcase. |
-| [Quick Demo Story](../skills/atlas-quick-demo-story) | Make a short product demo around one action and one result. |
-| [Chat Gif](../skills/atlas-chat-gif) | Make a small readable animation for chat. |
+| [Project Story Film](../skills/atlas-project-story-film) | Show what the project actually changed for its user. |
+| [Quick Demo Story](../skills/atlas-quick-demo-story) | Make one product action the story. |
+| [Chat Gif](../skills/atlas-chat-gif) | Make the little animation readable where people will see it. |
 
 ## Engineering
 
-| Package | What it helps you finish |
+| Workflow | Why open it |
 |---|---|
-| [Repository Map](../skills/atlas-repository-map) | Build a navigable architecture map from the actual code. |
-| [Codebase Questions](../skills/atlas-codebase-questions) | Answer repository questions with a traceable chain of code evidence. |
-| [Architecture Explorer](../skills/atlas-architecture-explorer) | Turn an architecture map into a useful exploration interface. |
-| [Change Impact Map](../skills/atlas-change-impact-map) | Explain what a diff can break beyond the edited lines. |
-| [Domain Language Map](../skills/atlas-domain-language-map) | Make the business concepts in a codebase explicit. |
-| [Code Explainer](../skills/atlas-code-explainer) | Explain a difficult code path at the reader's level. |
-| [Design Code Contract](../skills/atlas-design-code-contract) | Turn an authorized design into an implementable UI contract. |
-| [Repository Onramp](../skills/atlas-repository-onramp) | Give a new contributor a safe first path through a repository. |
-| [Agent Cost Ledger](../skills/atlas-agent-cost-ledger) | Reconcile agent spending from actual usage and billing evidence. |
-| [Review Followthrough](../skills/atlas-review-followthrough) | Follow an authorized review cycle until its real stopping condition. |
-| [Backup Restore Proof](../skills/atlas-backup-restore-proof) | Make a backup useful by proving what it can restore. |
-| [Feature Delivery](../skills/atlas-feature-delivery) | Deliver a scoped software change with evidence that it works. |
-| [Delivery To Release](../skills/atlas-delivery-to-release) | Carry a software change through a verified release boundary. |
-| [Post Release Watch](../skills/atlas-post-release-watch) | Verify a new release under real operating conditions. |
-| [Sync Boundary Check](../skills/atlas-sync-boundary-check) | Set up synchronization without mixing accounts or data scopes. |
-| [Plan Execution](../skills/atlas-plan-execution) | Execute an existing plan while keeping status tied to evidence. |
-| [Repository Reading Plan](../skills/atlas-repository-reading-plan) | Read an unfamiliar codebase in an order that reduces uncertainty. |
-| [Implementation Route](../skills/atlas-implementation-route) | Turn a software goal into ordered, verifiable work. |
-| [Issue Root Causes](../skills/atlas-issue-root-causes) | Turn an issue backlog into a small set of fixable causes. |
-| [Module Flow Map](../skills/atlas-module-flow-map) | Make a repository's feature flows and boundaries visible. |
-| [Release Receipt](../skills/atlas-release-receipt) | Ship a release with a clear version, rollback path, and readback. |
-| [Targeted Code Search](../skills/atlas-targeted-code-search) | Find the owning code with a narrow, evidence-driven search. |
-| [Version Boundary](../skills/atlas-version-boundary) | Choose a version change from the project's real compatibility contract. |
-| [Anthropic Integration](../skills/atlas-anthropic-integration) | Build a Claude integration from current official API contracts. |
-| [Mcp Service Design](../skills/atlas-mcp-service-design) | Expose an integration through a small, well-defined MCP tool surface. |
-| [Skill Engineering](../skills/atlas-skill-engineering) | Build a skill around a specific trigger and a testable outcome. |
-| [Interactive Workbench](../skills/atlas-interactive-workbench) | Build an interactive artifact that works beyond its first screen. |
-| [Browser Verification](../skills/atlas-browser-verification) | Verify a web app through real user actions and observable results. |
+| [Repository Map](../skills/atlas-repository-map) | Know where to look before you change unfamiliar code. |
+| [Codebase Questions](../skills/atlas-codebase-questions) | Get the code answer with the path that proves it. |
+| [Architecture Explorer](../skills/atlas-architecture-explorer) | Explore the architecture through the questions you need to answer. |
+| [Change Impact Map](../skills/atlas-change-impact-map) | See what the diff reaches beyond the changed lines. |
+| [Domain Language Map](../skills/atlas-domain-language-map) | Give the business concepts in your code a shared meaning. |
+| [Code Explainer](../skills/atlas-code-explainer) | Follow the code from input to consequence. |
+| [Design Code Contract](../skills/atlas-design-code-contract) | Turn the design reference into implementation decisions. |
+| [Repository Onramp](../skills/atlas-repository-onramp) | Give the new contributor a first path through the project. |
+| [Agent Cost Ledger](../skills/atlas-agent-cost-ledger) | See where agent spending came from and what is still missing. |
+| [Review Followthrough](../skills/atlas-review-followthrough) | Keep the review moving until its real stopping point. |
+| [Backup Restore Proof](../skills/atlas-backup-restore-proof) | Make the backup answer a recovery question. |
+| [Feature Delivery](../skills/atlas-feature-delivery) | Turn the feature request into a change you can review. |
+| [Delivery To Release](../skills/atlas-delivery-to-release) | Carry the change through the release boundary. |
+| [Post Release Watch](../skills/atlas-post-release-watch) | Check what happened after the release went live. |
+| [Sync Boundary Check](../skills/atlas-sync-boundary-check) | Know which account and data crossed the sync boundary. |
+| [Plan Execution](../skills/atlas-plan-execution) | Keep the plan honest while you execute it. |
+| [Repository Reading Plan](../skills/atlas-repository-reading-plan) | Learn the repository in an order that answers real questions. |
+| [Implementation Route](../skills/atlas-implementation-route) | Give the implementation a route someone can execute. |
+| [Issue Root Causes](../skills/atlas-issue-root-causes) | Find the few causes hiding inside the issue backlog. |
+| [Module Flow Map](../skills/atlas-module-flow-map) | See how a feature travels through the system. |
+| [Release Receipt](../skills/atlas-release-receipt) | Know exactly what was released and how it was verified. |
+| [Targeted Code Search](../skills/atlas-targeted-code-search) | Find the owning code before expanding the search. |
+| [Version Boundary](../skills/atlas-version-boundary) | Make the version match the compatibility change. |
+| [Anthropic Integration](../skills/atlas-anthropic-integration) | Build against the Claude API that exists in your project. |
+| [Mcp Service Design](../skills/atlas-mcp-service-design) | Expose the integration through tools an agent can use precisely. |
+| [Skill Engineering](../skills/atlas-skill-engineering) | Give your skill a task it can own and a result you can check. |
+| [Interactive Workbench](../skills/atlas-interactive-workbench) | Build the useful path through the interactive artifact. |
+| [Browser Verification](../skills/atlas-browser-verification) | Show which user journey actually passed. |
 
 ## Documents
 
-| Package | What it helps you finish |
+| Workflow | Why open it |
 |---|---|
-| [Source To Deck](../skills/atlas-source-to-deck) | Turn a source document into a clear, reviewable presentation story. |
-| [Document Collaboration](../skills/atlas-document-collaboration) | Coauthor a document around the reader's decision and evidence needs. |
-| [Word Workbench](../skills/atlas-word-workbench) | Create and edit Word documents with a verified rendered result. |
-| [Internal Decision Note](../skills/atlas-internal-decision-note) | Write internal communication that makes the decision and next action clear. |
-| [Pdf Workbench](../skills/atlas-pdf-workbench) | Handle PDFs with attention to both extracted text and the rendered page. |
-| [Slide Workbench](../skills/atlas-slide-workbench) | Build editable slides whose story and layout survive export. |
-| [Spreadsheet Workbench](../skills/atlas-spreadsheet-workbench) | Make spreadsheets whose formulas, data meaning, and layout can be checked. |
+| [Source To Deck](../skills/atlas-source-to-deck) | Turn the source into a presentation with a point. |
+| [Document Collaboration](../skills/atlas-document-collaboration) | Write the document around the decision it needs to support. |
+| [Word Workbench](../skills/atlas-word-workbench) | Deliver a Word document that survives the formatting check. |
+| [Internal Decision Note](../skills/atlas-internal-decision-note) | Make the internal message clear about what changes next. |
+| [Pdf Workbench](../skills/atlas-pdf-workbench) | Get the PDF's content and the page right. |
+| [Slide Workbench](../skills/atlas-slide-workbench) | Build slides people can read and your team can edit. |
+| [Spreadsheet Workbench](../skills/atlas-spreadsheet-workbench) | Open the model with the formulas and assumptions in view. |

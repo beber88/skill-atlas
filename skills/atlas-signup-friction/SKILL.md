@@ -1,10 +1,10 @@
 ---
 name: atlas-signup-friction
-description: "Make signup easy to understand and recover from. Use when the user wants signup, registration, or account-creation improvements."
+description: "Make signup easy to understand and recover from. Use when the user wants signup, registration, or account-creation improvements. Returns: A signup-flow revision and test cases."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

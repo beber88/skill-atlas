@@ -1,10 +1,10 @@
 ---
 name: atlas-agent-cost-ledger
-description: "Reconcile agent spending from actual usage and billing evidence. Use when the user wants an AI agent cost report or budget analysis."
+description: "Reconcile agent spending from actual usage and billing evidence. Use when the user wants an AI agent cost report or budget analysis. Returns: A cost ledger with source-backed totals and explicit gaps."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-conversion-copy
-description: "Write a persuasive page around a clear promise and proof. Use when the user wants marketing copy for a page, offer, or campaign."
+description: "Write a persuasive page around a clear promise and proof. Use when the user wants marketing copy for a page, offer, or campaign. Returns: A ready-to-review copy draft with a claim checklist."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

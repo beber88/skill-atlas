@@ -1,10 +1,10 @@
 ---
 name: atlas-domain-language-map
-description: "Make the business concepts in a codebase explicit. Use when the user wants a domain model or clearer business vocabulary."
+description: "Make the business concepts in a codebase explicit. Use when the user wants a domain model or clearer business vocabulary. Returns: A domain glossary and relationship map."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-timely-prompt
-description: "Use an interruptive prompt only when its timing earns the interruption. Use when the user asks for a popup, banner, modal, or capture prompt."
+description: "Use an interruptive prompt only when its timing earns the interruption. Use when the user asks for a popup, banner, modal, or capture prompt. Returns: A prompt specification with targeting and accessibility checks."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

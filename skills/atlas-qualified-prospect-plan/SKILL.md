@@ -1,10 +1,10 @@
 ---
 name: atlas-qualified-prospect-plan
-description: "Build a prospecting process around evidence of fit. Use when the user wants an ideal-customer list or lead qualification workflow."
+description: "Build a prospecting process around evidence of fit. Use when the user wants an ideal-customer list or lead qualification workflow. Returns: A qualification rubric and sourced prospect queue."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

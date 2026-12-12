@@ -1,10 +1,10 @@
 ---
 name: atlas-copy-clarity-pass
-description: "Improve a draft without losing its meaning or voice. Use when the user supplies copy and asks to tighten, polish, or clarify it."
+description: "Improve a draft without losing its meaning or voice. Use when the user supplies copy and asks to tighten, polish, or clarify it. Returns: A clean revised draft with only material editorial notes."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-document-collaboration
-description: "Coauthor a document around the reader's decision and evidence needs. Use when the user wants to develop a proposal, specification, memo, or documentation."
+description: "Coauthor a document around the reader's decision and evidence needs. Use when the user wants to develop a proposal, specification, memo, or documentation. Returns: A coherent draft with unresolved inputs clearly marked."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: documents
 ---
 

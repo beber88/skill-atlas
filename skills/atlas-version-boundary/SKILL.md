@@ -1,10 +1,10 @@
 ---
 name: atlas-version-boundary
-description: "Choose a version change from the project's real compatibility contract. Use when the user requests a software version bump or versioning review."
+description: "Choose a version change from the project's real compatibility contract. Use when the user requests a software version bump or versioning review. Returns: A consistent version change with rationale."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

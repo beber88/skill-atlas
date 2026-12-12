@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-buyer-decision-friction",
   "title": "Buyer Decision Friction",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Use buyer psychology to clarify a decision without deceptive pressure.",
+  "description": "Understand what makes the buying decision feel difficult.",
+  "promise": "Use buyer psychology to clarify a decision without deceptive pressure.",
+  "problem": "Uncertainty and effort can matter as much as the offer itself. This workflow uses buyer psychology to improve understanding and fit.",
   "trigger": "The user asks how to improve choice architecture, motivation, or trust.",
   "output": "A decision-friction analysis and testable design changes",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "0472292092d676c5a62c1776f77235eec44492d83055eb28dc46e29b495f1468",
-    "SKILL.md": "f64ff51e17794d348968f467a15f2007e0ab067c913a642595fa7b5132d98328",
+    "README.md": "2e59eb3307c0f59c710cb3e3078d54bc22b84a08a08af8e22456a6ae92b10839",
+    "SKILL.md": "262a570cd492839e252548eb4010212d6469ef95b62c2ff72ec6d8224135941f",
     "agents/openai.yaml": "cbb520b24a700489bb6b1097477e4a3156e2a64207a656fc05eb275ad11983c7",
     "evals.json": "536b31cd28ac3ee5bf18d6d98bd213b88a8224fcc44d36385c8b114d05658f5c"
   }

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-sync-boundary-check",
   "title": "Sync Boundary Check",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Set up synchronization without mixing accounts or data scopes.",
+  "description": "Know which account and data crossed the sync boundary.",
+  "promise": "Set up synchronization without mixing accounts or data scopes.",
+  "problem": "A working connection does not establish that the right records reached the right account. This workflow verifies identity, direction, and propagation.",
   "trigger": "The user wants cloud sync setup, diagnosis, or verification.",
   "output": "A sync configuration or diagnosis with a readback receipt",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "5afb0eb7cb44e14bc52c061b9cb44d8c4250d0f8f6bb0c7c1013a03a9e2b0cb2",
-    "SKILL.md": "70bc77204d64855dc78fb3bf4404b5f5d84f307bc0fd0cf4acb35bbb2dd91384",
+    "README.md": "0cc5c22304296d6d6ef9087edafe30d21e1f95ddb5f3efdfb11febf96b732645",
+    "SKILL.md": "96049bedd7d63968345c3bcda60d412e6533bddd494e479e59c8cc0d64945e59",
     "agents/openai.yaml": "f943b686d0e7b7ff1a5c17f2a0eb204de882b3d1a898681fc13a7696d94794a6",
     "evals.json": "aff06ad9e24083224869a4aa5c672967110c60217441f3d8211e9efdd9d1c77e"
   }

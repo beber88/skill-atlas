@@ -1,10 +1,10 @@
 ---
 name: atlas-marketing-decision-brief
-description: "Pressure-test a marketing decision from distinct commercial perspectives. Use when the user needs a structured review of a consequential marketing choice."
+description: "Pressure-test a marketing decision from distinct commercial perspectives. Use when the user needs a structured review of a consequential marketing choice. Returns: A decision brief with explicit tradeoffs."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

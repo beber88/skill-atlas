@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-copy-clarity-pass",
   "title": "Copy Clarity Pass",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Improve a draft without losing its meaning or voice.",
+  "description": "Make the draft clearer while keeping its voice.",
+  "promise": "Improve a draft without losing its meaning or voice.",
+  "problem": "A useful edit helps the reader understand the same argument. This workflow removes friction while protecting the facts and voice already in the draft.",
   "trigger": "The user supplies copy and asks to tighten, polish, or clarify it.",
   "output": "A clean revised draft with only material editorial notes",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "a36823ddd56ad5ca0f2c2f4ad1c37de0650220979a8e08c7d9f6bc6fd560cc03",
-    "SKILL.md": "815d2e8fa961f19e6b0685d1191177301bc89cac3bdea479527370698c1884c8",
+    "README.md": "6e0a4e8d201a94bd39b0b397183b34328bee085ec7f1a02080252170875d08a1",
+    "SKILL.md": "7e1b0af783308a11a4a5688250c530b43645434127a0cdfc0a7b0024febe1fad",
     "agents/openai.yaml": "cbf3dc0c67ced819a05bfeff5c579252076203a9bb359d55ac0be66d048f3def",
     "evals.json": "4eee4d26b250c4692d37dc76eaa859f6ee0857e5af31e2c052170180dc2c5172"
   }

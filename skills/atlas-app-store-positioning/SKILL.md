@@ -1,10 +1,10 @@
 ---
 name: atlas-app-store-positioning
-description: "Build an app-store page around a clear discovery promise. Use when the user wants app-store listing, keyword, screenshot, or conversion work."
+description: "Build an app-store page around a clear discovery promise. Use when the user wants app-store listing, keyword, screenshot, or conversion work. Returns: A localized listing package and measurement brief."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

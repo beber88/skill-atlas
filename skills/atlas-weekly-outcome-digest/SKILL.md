@@ -1,10 +1,10 @@
 ---
 name: atlas-weekly-outcome-digest
-description: "Summarize a week by outcomes, decisions, and unresolved work. Use when the user wants a weekly digest from supplied project evidence."
+description: "Summarize a week by outcomes, decisions, and unresolved work. Use when the user wants a weekly digest from supplied project evidence. Returns: A weekly digest ready for review."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

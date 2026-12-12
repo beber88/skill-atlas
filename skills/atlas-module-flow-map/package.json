@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-module-flow-map",
   "title": "Module Flow Map",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Make a repository's feature flows and boundaries visible.",
+  "description": "See how a feature travels through the system.",
+  "promise": "Make a repository's feature flows and boundaries visible.",
+  "problem": "A dependency list leaves out why modules interact. This workflow maps real feature flows and the boundaries they cross.",
   "trigger": "The user wants a code flowchart or feature-oriented architecture review.",
   "output": "A feature-flow map and architecture observations",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "40fd061b8d926e1b6286750026476340bf222b23c308f092b4e2ba620659f5b4",
-    "SKILL.md": "dd88c235bc9fefb8fc01ad4a112af79662687ad35a28bc97d51e866f27186bab",
+    "README.md": "acd20939806fa223b7d7337ca74d1b2dba3e9a05fdc28b0284b1d7802ed328ad",
+    "SKILL.md": "f9e3202e941e271596d6919c712a550f3324cb278101b90488aef455551221f8",
     "agents/openai.yaml": "20bbe6b164c2cab4a5ef19faea690d56efcce77ec64f64d4dc64a5505c58dfc6",
     "evals.json": "067b606d9b9658e6a1389fa3a9c6afb7cf118a5994c71b17df80be9b1911d587"
   }

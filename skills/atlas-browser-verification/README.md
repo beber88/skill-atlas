@@ -1,57 +1,70 @@
 # Browser Verification
 
-**Verify a web app through real user actions and observable results.**
+## Show which user journey actually passed.
 
-An independently authored workflow package from [Skill Atlas](https://github.com/beber88/skill-atlas). Version `0.1.0-alpha.1` · Engineering · MIT.
+A browser test needs an action, an observed result, and enough detail to reproduce a failure. This workflow records that evidence.
 
-## When it helps
+**Designed to deliver:** a browser verification receipt with reproduction steps.
 
-The user requests browser testing, reproduction, or UI verification.
+[Download this skill](https://github.com/beber88/skill-atlas/releases/download/v0.1.0-alpha.2/atlas-browser-verification.zip) · [Find your next workflow](https://github.com/beber88/skill-atlas/blob/main/docs/CATALOG.md)
 
-## What you get
+Skill Atlas · `atlas-browser-verification` · `0.1.0-alpha.2` · Engineering · MIT · Alpha
 
-A browser verification receipt with reproduction steps.
+## Put it to work
+
+Copy this brief into an agent that has the skill installed, then attach the relevant sources or target:
+
+> Verify signup on this target URL using the authorized test account. Test validation and recovery, and report the exact environment and scope that passed.
+
+The brief is illustrative. The output is a delivery contract, not a claim that this task has already been run.
+
+## How the workflow approaches the job
 
 1. Fix the target URL, environment, account boundary, and acceptance scenario.
 2. Inspect the page and perform the relevant user actions.
 3. Check visible results, network or console evidence when needed, and recovery states.
 4. Report reproducible failures and the exact scope that passed.
 
-## Try it
+## Choose it for this situation
 
-> תבדוק בדפדפן שתהליך ההרשמה עובד
+The user requests browser testing, reproduction, or UI verification.
 
-This is a usage brief, not a recorded successful run. Synthetic example: work on a small fictional project called Juniper, using only supplied files and clearly labeled sample data.
+A neighboring request to route elsewhere: a code-only review with no browser behavior to verify.
 
-## Install this package
+## Install one useful workflow
 
-From a checked-out Skill Atlas repository:
+From a checked-out [Skill Atlas repository](https://github.com/beber88/skill-atlas):
 
 ```sh
 python3 tools/atlas.py install atlas-browser-verification --dest ./local-skills
 ```
 
-Review the package, then choose your agent's skill directory as `--dest` if you want to activate it. Existing destinations are never overwritten. The ZIP release also contains this package as one top-level directory.
+Review the files, then choose the skill directory used by your host as `--dest`. The installer verifies package bytes and refuses existing destinations. The download above contains this package as one top-level directory; see [installation guidance](https://github.com/beber88/skill-atlas/blob/main/docs/INSTALL.md) before activating it.
 
-## Automatic selection
+## Know what is checked
 
-The `SKILL.md` description defines the trigger and `agents/openai.yaml` permits implicit invocation. Hosts that support skill discovery can consider it without an exact-name command. Discovery, available tools, context, and the host determine actual routing; this package does not install global agent policy.
+| Included | Current status |
+|---|---|
+| Trigger, domain steps and delivery contract | Written for this workflow |
+| File integrity, discovery metadata and ZIP structure | Checked by repository validation |
+| Model routing and real-task success | Not yet behaviorally evaluated |
+| Four cases in `evals.json` | Authored evaluation briefs |
+| External runtime or connector | Supplied by your host when available |
 
-## Quality status
+The description helps a supporting agent consider this workflow from the conversation, without an exact-name command. Actual selection depends on the host, its available catalog, and context. [See the evaluation method](https://github.com/beber88/skill-atlas/blob/main/docs/EVALUATION.md).
 
-Alpha. Structure, file integrity, package boundaries, and installer behavior are checked by the repository validation tools. The four cases in `evals.json` are authored evaluation briefs; model routing, task success, and superiority over another skill have **not** been demonstrated. See [evaluation guidance](https://github.com/beber88/skill-atlas/blob/main/docs/EVALUATION.md).
-
-## Limits
+## Checks that matter for this task
 
 - Do not submit external forms or purchases without authorization.
 - Do not claim unseen viewports passed.
 - Do not confuse a local build with production.
-- Tool-dependent work needs the relevant runtime or connector; this package provisions none.
 
-## Provenance
+## Keep the collection within reach
 
-New instruction text and evaluation briefs authored for Skill Atlas, maintained by [beber88](https://github.com/beber88). Capability inspiration: [webapp-testing](https://github.com/anthropics/skills). No upstream instruction files, scripts, assets, logos, or private project data are included. This is not an upstream release or an endorsement by the original project.
+If Browser Verification belongs in your work, [star Skill Atlas](https://github.com/beber88/skill-atlas) to bookmark the collection. Tried it? Share a reproducible result with private data removed so the next revision can improve an actual task.
 
-## License
+## Authorship and license
 
-[MIT](LICENSE), covering the original files in this package. Third-party tools and services retain their own terms.
+The instruction text, descriptions and evaluation briefs were newly authored for Skill Atlas with AI assistance, maintained by [beber88](https://github.com/beber88). Capability inspiration: [webapp-testing](https://github.com/anthropics/skills). No upstream instruction files, scripts, assets or logos are included. Original projects retain their authorship and brands; this is an independent collection.
+
+[MIT](LICENSE) covers the original files in this package. Third-party tools and services retain their own terms.

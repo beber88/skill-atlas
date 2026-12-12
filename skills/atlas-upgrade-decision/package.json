@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-upgrade-decision",
   "title": "Upgrade Decision",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Make a paid upgrade understandable at the moment it matters.",
+  "description": "Explain the upgrade where the user feels its value.",
+  "promise": "Make a paid upgrade understandable at the moment it matters.",
+  "problem": "A paid boundary needs a clear reason, an understandable price, and a fair exit. This workflow designs that decision in context.",
   "trigger": "The user needs paywall or upgrade-flow design.",
   "output": "An upgrade-flow specification and copy",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "bbad6d8a792cf1ee13f702a19bc8939dd229bee01ba1bba901c949078d6661e8",
-    "SKILL.md": "061a144e83c4603a68779f68c873f20894ca4f7a3f190c4e49c5b2ac20f48c84",
+    "README.md": "887f6323c8259a2191876b3f608af39d357b78d8d4d2c5fd39954ed27e0614ba",
+    "SKILL.md": "8921f47c0b8216d032680186d3d05f6585b4e65ad803f976d9027536a49d45b2",
     "agents/openai.yaml": "eda10af96a56e999cd00e3559598dc3f988fe0abd6cca2b1e52f03bff5bef862",
     "evals.json": "6a6f51e941b080a8fc3cf019ab268a862874d7ac23f5647db09c7cad6d1154b7"
   }

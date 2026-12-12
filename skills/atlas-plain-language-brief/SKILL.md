@@ -1,10 +1,10 @@
 ---
 name: atlas-plain-language-brief
-description: "Explain a confusing artifact in plain language without losing the important parts. Use when the user asks what a document, change, system, or error actually means."
+description: "Explain a confusing artifact in plain language without losing the important parts. Use when the user asks what a document, change, system, or error actually means. Returns: A plain-language explanation grounded in the artifact."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

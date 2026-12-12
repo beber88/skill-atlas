@@ -1,10 +1,10 @@
 ---
 name: atlas-growth-idea-backlog
-description: "Generate growth ideas that fit the business's actual constraints. Use when the user asks for marketing ideas or experiments."
+description: "Generate growth ideas that fit the business's actual constraints. Use when the user asks for marketing ideas or experiments. Returns: A prioritized experiment backlog."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

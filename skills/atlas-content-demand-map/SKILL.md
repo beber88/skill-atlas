@@ -1,10 +1,10 @@
 ---
 name: atlas-content-demand-map
-description: "Turn audience questions into a content portfolio with a purpose. Use when the user wants a content strategy or editorial backlog."
+description: "Turn audience questions into a content portfolio with a purpose. Use when the user wants a content strategy or editorial backlog. Returns: A prioritized content map and editorial backlog."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

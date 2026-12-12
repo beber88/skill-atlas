@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-project-ledger",
   "title": "Project Ledger",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Make long work resumable through a small evidence ledger.",
+  "description": "Leave the project ready for the next work session.",
+  "promise": "Make long work resumable through a small evidence ledger.",
+  "problem": "Long tasks accumulate decisions that are easy to lose. Project Ledger keeps the current state, evidence, and next action in a small set of files.",
   "trigger": "The user needs a persistent plan for a multi-step project.",
   "output": "Task, findings, and progress files with clear status",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "25f855456c39814c154fa13c291583cccf9d9e1e8f5ffae7c91aa4ccfc1f431a",
-    "SKILL.md": "f889e1c32b4aaebe2e7bcec244ea045b59592b3b049dad31320353c4fc3c5a27",
+    "README.md": "35f763c2323897f405587455dd4acdb7289c795ef360d5037d1cd87bc789ae98",
+    "SKILL.md": "3c1b2d4d7fdbb006e8ddfa870b84397639a197c3bc8cfea53f504f88e34e674d",
     "agents/openai.yaml": "d3e2075277c198986d1bd6e311d4c145ae1abfaa2b9bd2a664b15720e61dd4a9",
     "evals.json": "3736dbdf0701572a4f1cf874b12ab039369d29403edbe07f412dd4a862f173dd"
   }

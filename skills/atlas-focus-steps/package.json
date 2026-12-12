@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-focus-steps",
   "title": "Focus Steps",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Turn an overwhelming task into a startable sequence.",
+  "description": "Find the first step you can actually take.",
+  "promise": "Turn an overwhelming task into a startable sequence.",
+  "problem": "When a task feels too large to start, a longer plan can add to the load. Focus Steps narrows the work to a visible next action and a manageable sequence.",
   "trigger": "The user feels stuck, requests lower cognitive load, or wants clear next actions.",
   "output": "A short action ladder with a visible completion condition",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "d386b643cf68fd8e88e8138944cfebcc6123cdbf66c0bb7d48d43f804ea3e7ba",
-    "SKILL.md": "cfab517bdbeb0d8a44c5bd1f8482466c3df1328f8caefa21b1e19d4a0b1baf39",
+    "README.md": "21146cd6400591fa6acc24a4e456429e7c4b0d3c5e3bbf6b49fd5514c1b219a0",
+    "SKILL.md": "6860e9c6ec50c9dfd3fa75c8aafb6afedd038f568974782fd90aadffc7b26b6c",
     "agents/openai.yaml": "bb3e946066d3b50485be8a439a3b6a90f238c05d933e536439011b4bc6157b9b",
     "evals.json": "a382c9b017fea95c97744a85d6b3da82438f4121d7debbbe6782308b391526ec"
   }

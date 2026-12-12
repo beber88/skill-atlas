@@ -1,10 +1,10 @@
 ---
 name: atlas-measurement-brief
-description: "Define metrics that connect behavior to a business decision. Use when the user needs analytics design, a KPI review, or a dashboard specification."
+description: "Define metrics that connect behavior to a business decision. Use when the user needs analytics design, a KPI review, or a dashboard specification. Returns: A metric dictionary and measurement plan."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

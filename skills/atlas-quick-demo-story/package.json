@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-quick-demo-story",
   "title": "Quick Demo Story",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Media",
-  "description": "Make a short product demo around one action and one result.",
+  "description": "Make one product action the story.",
+  "promise": "Make a short product demo around one action and one result.",
+  "problem": "A short demo has room for a small, meaningful transformation. This workflow keeps the scene list focused on the action and its visible result.",
   "trigger": "The user wants a lean demo video with minimal production overhead.",
   "output": "A concise demo storyboard or verified export",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "cb8bbfb079ec3589670b6950a50683b3706a2064ec918b5ce250e22ab820f805",
-    "SKILL.md": "6cbaebee3fe3539bb881db35c30729329305108c2be88f01e0a44de7dd8467e0",
+    "README.md": "17d6eaf44674204c38a3afa4faf2dc33019a5746347c1643cf52298cf8a1cd5e",
+    "SKILL.md": "f897ef5098a2a12bb91f279ce4f8a7d75634a4aec0e15b866f98aee1e87cd371",
     "agents/openai.yaml": "d345e12cd709ef6838602d461514aef631068f3d3412a7d863321ee5b184524e",
     "evals.json": "dade76dc7d4e70e76afb89839f984c2061f80ec8716ce818fa5465e88d091a80"
   }

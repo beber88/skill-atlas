@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-partner-campaign",
   "title": "Partner Campaign",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Design a partnership where both sides contribute measurable value.",
+  "description": "Build a partnership both sides can execute.",
+  "promise": "Design a partnership where both sides contribute measurable value.",
+  "problem": "A shared logo does little when distribution, lead ownership, and follow-up stay vague. Partner Campaign turns a joint idea into explicit contributions.",
   "trigger": "The user wants a co-marketing campaign or partner proposal.",
   "output": "A joint campaign brief and partner-facing proposal",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "86ecc9d6635da9e85c11fdfb9de1067fb80acfef9d8a2501e1e8a989656c34f0",
-    "SKILL.md": "9d490576807a5119da08aacd2079e7fe5789943eeacf1b1beae373d550425bcf",
+    "README.md": "796b94125c6f1aa79f9b485a79b0ebecbc8aa3dace5d8a0f69dc84afd219451a",
+    "SKILL.md": "4177757ccf8f31910feb61b7ef900f9df0b1abb1ed3e54a90dcd9b492cd01b16",
     "agents/openai.yaml": "4d9de386841f70636c37080278a3972acf2d83c2cb5b9c4e3fc936da09768dde",
     "evals.json": "be9937cee18a41c9a6c35513302e0c83632f0337ee6c03d6b8a8cc8879b19735"
   }

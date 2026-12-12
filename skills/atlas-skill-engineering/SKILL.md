@@ -1,10 +1,10 @@
 ---
 name: atlas-skill-engineering
-description: "Build a skill around a specific trigger and a testable outcome. Use when the user wants to create, revise, package, or evaluate an agent skill."
+description: "Build a skill around a specific trigger and a testable outcome. Use when the user wants to create, revise, package, or evaluate an agent skill. Returns: A self-contained skill package with evaluation cases."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

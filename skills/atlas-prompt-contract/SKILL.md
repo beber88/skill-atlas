@@ -1,10 +1,10 @@
 ---
 name: atlas-prompt-contract
-description: "Turn a vague AI request into a testable task brief. Use when the user wants to write, repair, or evaluate a prompt for a stated tool."
+description: "Turn a vague AI request into a testable task brief. Use when the user wants to write, repair, or evaluate a prompt for a stated tool. Returns: A ready-to-use prompt with inputs and acceptance criteria."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 

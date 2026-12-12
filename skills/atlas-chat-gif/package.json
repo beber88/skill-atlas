@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-chat-gif",
   "title": "Chat Gif",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Media",
-  "description": "Make a small readable animation for chat.",
+  "description": "Make the little animation readable where people will see it.",
+  "promise": "Make a small readable animation for chat.",
+  "problem": "A chat GIF needs a short idea, a clear loop, and a manageable export. This workflow designs for that small viewing surface.",
   "trigger": "The user requests a GIF intended for Slack or another chat surface.",
   "output": "A usable animated GIF with export details",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "74dda98f44071edcdb7e8fc266262e06daf37742b308d25ecba7a0c9c5675929",
-    "SKILL.md": "16dbe5f066d1e8a1c8c0791c543dcb37aa365dc679d955cb63b36d196a71dd9b",
+    "README.md": "2b2db51f6c7b78947ca10da6b2ec42278d497e99aad156ff97b2e9d8112165ef",
+    "SKILL.md": "d6ea51068bbd33953daac5af7ba2aab7fb0109c1a53f4402444d43509443d74d",
     "agents/openai.yaml": "2d36e284e96c2ff04063aa70b51455f8796fca95fc855f115cc1ee9cda3e1c93",
     "evals.json": "012f50d69cc22b72bf7c247b4fe1508a9d12b09b2e1a6ab34613c858ea2e3d2e"
   }

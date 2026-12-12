@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-referral-mechanics",
   "title": "Referral Mechanics",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Design a referral program that rewards real customer value.",
+  "description": "Design referrals around a moment worth sharing.",
+  "promise": "Design a referral program that rewards real customer value.",
+  "problem": "A sustainable referral program fits the customer's experience and the business's economics. This workflow specifies both before the reward goes live.",
   "trigger": "The user wants a referral or advocacy program.",
   "output": "A referral-program specification",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "716acb8bcce39c9e9589e08290e7d61092f3921ed39843961e5eb7c4508aa8ee",
-    "SKILL.md": "5129511288240c1956890920722a81f902e7c059196fb955d7b06d419c6b646c",
+    "README.md": "a4f15afa0b23adfca7d5b160a8e303e9ad348a0ae1766cf1e3ee264432ec9127",
+    "SKILL.md": "eda17dc7f7be7ce57560edea086c48a65254b06c5982ff71838659ac70a85acd",
     "agents/openai.yaml": "3e8d814e95f8d0f58f6b9fe2dea4a5d2e73e6a3c6c8af6db1d675fbf59b58632",
     "evals.json": "cf6a855c96644887aabddd3ff36b3373602b5131df6c4a3b386a21251c8f5113"
   }

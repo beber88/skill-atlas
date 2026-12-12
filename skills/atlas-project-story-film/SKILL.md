@@ -1,10 +1,10 @@
 ---
 name: atlas-project-story-film
-description: "Turn a real project into a short, evidence-backed showcase. Use when the user wants a project demo or showcase video."
+description: "Turn a real project into a short, evidence-backed showcase. Use when the user wants a project demo or showcase video. Returns: A showcase storyboard or rendered video when tooling is available."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: media
 ---
 

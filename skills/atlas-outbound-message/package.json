@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-outbound-message",
   "title": "Outbound Message",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Write a relevant cold email with one credible reason to reply.",
+  "description": "Give a busy recipient one credible reason to reply.",
+  "promise": "Write a relevant cold email with one credible reason to reply.",
+  "problem": "A cold email earns attention through relevance that can be checked. This workflow builds the message from the recipient's job and a supported signal.",
   "trigger": "The user requests a cold outreach draft or sequence.",
   "output": "A draft sequence with source notes and a stop condition",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "e23cf42f68282f1a99bbaf162134c6699c840464628e42218192f19cf897fdb5",
-    "SKILL.md": "c828c4e0c911df2c04dc0b33faea46d7243bd8491d36d304b2603c8e261a838b",
+    "README.md": "59ed6e900ea453010e138eb46d56204ef67974f4e4393bd9d267634c3b0fc6d9",
+    "SKILL.md": "b8a46c0909ca092a282eead4157774ddef1ed1a4ff64b6805a4699e952bfd8a0",
     "agents/openai.yaml": "65a97ac4a04ea24eb87457c0230c2034d421c477bce2e2618b8cb86ef09546a6",
     "evals.json": "44fdf12f01215f815a2954233d3b2b9165014069bd492eb0f4a7f58e494dcd20"
   }

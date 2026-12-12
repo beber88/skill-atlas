@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-project-ledger-ar",
   "title": "Project Ledger Ar",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Keep a resumable project plan in Arabic.",
+  "description": "\u0627\u062d\u062a\u0641\u0638 \u0628\u062e\u0637\u0629 \u0648\u0627\u0636\u062d\u0629 \u064a\u0645\u0643\u0646\u0643 \u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0639\u0645\u0644 \u0645\u0646\u0647\u0627.",
+  "promise": "Keep a resumable project plan in Arabic.",
+  "problem": "\u0642\u062f \u064a\u0636\u064a\u0639 \u0633\u064a\u0627\u0642 \u0627\u0644\u0645\u0634\u0631\u0648\u0639 \u0628\u064a\u0646 \u062c\u0644\u0633\u0627\u062a \u0627\u0644\u0639\u0645\u0644. \u062a\u062c\u0645\u0639 \u0647\u0630\u0647 \u0627\u0644\u062d\u0632\u0645\u0629 \u0627\u0644\u0647\u062f\u0641 \u0648\u0627\u0644\u0642\u0631\u0627\u0631\u0627\u062a \u0648\u0627\u0644\u0623\u062f\u0644\u0629 \u0648\u0627\u0644\u062e\u0637\u0648\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629 \u0641\u064a \u0633\u062c\u0644 \u0639\u0631\u0628\u064a \u0642\u0627\u0628\u0644 \u0644\u0644\u0627\u0633\u062a\u0626\u0646\u0627\u0641.",
   "trigger": "The user requests Arabic planning files or continuity for a multi-step task.",
   "output": "An Arabic project ledger with task, findings, and progress files",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "6221ef33d1791a6d7252bbf40b16986cf0639452a77ac6bad91f5356228d4d14",
-    "SKILL.md": "503516bf4a006c4d0cd43f06cb084833a6ad1c25944347c81943fe29198b90ff",
+    "README.md": "d558b5dcc4e1f404a17dba3bfebe0dd106d0f41ccb30b83c0532d3c04868fbb7",
+    "SKILL.md": "f1476bd98b53f0a69b10fda011ff48c9934302e173862c28831be3311b3f7122",
     "agents/openai.yaml": "6495c2628ccf0ff9faa6b286c1f3df2b55cf7d41568fae2652c1b4ca2dbffec5",
     "evals.json": "739218e7da0522ca88c775320d9a439d09dd8ccd0be06c5f7de9022d00b83806"
   }

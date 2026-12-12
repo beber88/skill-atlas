@@ -1,10 +1,10 @@
 ---
 name: atlas-marketing-operating-plan
-description: "Connect positioning, channels, budget, and accountability in one plan. Use when the user wants a coherent marketing plan."
+description: "Connect positioning, channels, budget, and accountability in one plan. Use when the user wants a coherent marketing plan. Returns: A marketing operating plan with a prioritized first month."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

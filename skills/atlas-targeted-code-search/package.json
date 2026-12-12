@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-targeted-code-search",
   "title": "Targeted Code Search",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Find the owning code with a narrow, evidence-driven search.",
+  "description": "Find the owning code before expanding the search.",
+  "promise": "Find the owning code with a narrow, evidence-driven search.",
+  "problem": "A narrow repository question often needs a short path through symbols, callers, and tests. This workflow follows that path and reports the evidence.",
   "trigger": "The user needs a precise repository lookup or implementation location.",
   "output": "A focused code answer with exact file references",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "bd8e88502cb27dc6aeac41acf0f9cdcf2032cd2c1a044128c690fabdbc50de0f",
-    "SKILL.md": "7588ceb38a2fcfd3fc424b97de965246b490514bd78c4bf2a088463d3fb4ded8",
+    "README.md": "2fcd89a403a6a53fa2d279a23941458c17d44592981c779beca95f1b326075d5",
+    "SKILL.md": "c5c8e6d522eb7c3b7a1134b2fbb1b51258870542415908db50f51cd48a8c201e",
     "agents/openai.yaml": "5a3b62883ab54dda8a69833ec4808557dbf231831e4cac3fb19457f1277e9714",
     "evals.json": "baccc8836b04a5da3f94738e7812ed5600b71d122e6d0141914cd777c6c337c5"
   }

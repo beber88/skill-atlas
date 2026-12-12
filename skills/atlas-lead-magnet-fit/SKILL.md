@@ -1,10 +1,10 @@
 ---
 name: atlas-lead-magnet-fit
-description: "Create a useful resource that earns a qualified next conversation. Use when the user wants a lead magnet or gated resource."
+description: "Create a useful resource that earns a qualified next conversation. Use when the user wants a lead magnet or gated resource. Returns: A resource outline or draft plus a distribution brief."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

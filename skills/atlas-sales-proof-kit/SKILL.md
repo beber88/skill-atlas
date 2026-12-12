@@ -1,10 +1,10 @@
 ---
 name: atlas-sales-proof-kit
-description: "Give sellers the proof and language needed for a specific buying decision. Use when the user wants battlecards, sales decks, objection handling, or sales assets."
+description: "Give sellers the proof and language needed for a specific buying decision. Use when the user wants battlecards, sales decks, objection handling, or sales assets. Returns: A sales-ready asset with evidence notes."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

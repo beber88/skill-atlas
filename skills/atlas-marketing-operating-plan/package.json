@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-marketing-operating-plan",
   "title": "Marketing Operating Plan",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Connect positioning, channels, budget, and accountability in one plan.",
+  "description": "Connect the marketing strategy to next month's work.",
+  "promise": "Connect positioning, channels, budget, and accountability in one plan.",
+  "problem": "A plan earns its place when positioning, channel choices, budget, and ownership fit together. This workflow turns those choices into executable work.",
   "trigger": "The user wants a coherent marketing plan.",
   "output": "A marketing operating plan with a prioritized first month",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "a2b4a7d04b9d4d8a096cf86abbedbc0aa798ca1ee1d5c1c21b39eb3a3a6d34b5",
-    "SKILL.md": "11eda74ec34bc638e602ef905408d2e607f1d6080ee0a7b16d87fb8543480abc",
+    "README.md": "3ee910173bdf3b86c25433ac5920648fd128f050de3bb7062a93a454375f0452",
+    "SKILL.md": "4c9f7722bd43502d46de2495c05940a46a7c277269344d136f259d6b9cd48687",
     "agents/openai.yaml": "631f0c1ea9767a9d4f2e2749895c4d71eb5baef0ee8a79289570d519cacb04e3",
     "evals.json": "295200e64f06fe4011cc1e19ec615747c1c25dcad702a870737f664c89530f15"
   }

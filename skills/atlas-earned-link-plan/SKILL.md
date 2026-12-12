@@ -1,10 +1,10 @@
 ---
 name: atlas-earned-link-plan
-description: "Find reasons another site would genuinely reference your work. Use when the user needs a link-building strategy or outreach asset."
+description: "Find reasons another site would genuinely reference your work. Use when the user needs a link-building strategy or outreach asset. Returns: An asset-led link plan and sourced outreach shortlist."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

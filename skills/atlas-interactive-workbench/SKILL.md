@@ -1,10 +1,10 @@
 ---
 name: atlas-interactive-workbench
-description: "Build an interactive artifact that works beyond its first screen. Use when the user wants a browser-based tool, dashboard, or multi-state artifact."
+description: "Build an interactive artifact that works beyond its first screen. Use when the user wants a browser-based tool, dashboard, or multi-state artifact. Returns: A working browser artifact with verification notes."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

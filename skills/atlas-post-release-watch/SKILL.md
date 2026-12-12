@@ -1,10 +1,10 @@
 ---
 name: atlas-post-release-watch
-description: "Verify a new release under real operating conditions. Use when the user asks to watch a release after deployment."
+description: "Verify a new release under real operating conditions. Use when the user asks to watch a release after deployment. Returns: A post-release verification receipt."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-memory-policy-check
-description: "Check a derived memory view against its declared boundaries. Use when the user requests alignment or consistency review of a memory cache."
+description: "Check a derived memory view against its declared boundaries. Use when the user requests alignment or consistency review of a memory cache. Returns: A memory consistency report and correction plan."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

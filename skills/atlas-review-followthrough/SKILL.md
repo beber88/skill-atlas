@@ -1,10 +1,10 @@
 ---
 name: atlas-review-followthrough
-description: "Follow an authorized review cycle until its real stopping condition. Use when the user asks to watch a PR or review cycle to readiness."
+description: "Follow an authorized review cycle until its real stopping condition. Use when the user asks to watch a PR or review cycle to readiness. Returns: A current review status with verified readiness evidence."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

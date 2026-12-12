@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-search-foundations",
   "title": "Search Foundations",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Prioritize search problems using crawl, content, and business evidence.",
+  "description": "Find the search problems worth fixing first.",
+  "promise": "Prioritize search problems using crawl, content, and business evidence.",
+  "problem": "An SEO audit needs a connection between technical findings, content usefulness, and business value. This workflow prioritizes that connection.",
   "trigger": "The user requests an SEO audit of a site or page set.",
   "output": "An evidence-linked SEO audit and action backlog",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "d3e1ace712a82568ccff6b3fa5061606ae6f34bd7ae1fbdbec3f0ca3178df145",
-    "SKILL.md": "2acb3f6909b34d79061fc6e0f8ddb2f3fec9d1e8ff869c65b67a0be70fc7b476",
+    "README.md": "7c614802771deb0e145091ddb833c883c47889dcf5077b6270e9d97c13251bf5",
+    "SKILL.md": "46f1cbcd89216e6a2d67e96ae2011574e2436157c8d1d069becf0f40895362e1",
     "agents/openai.yaml": "968effb71950f412e2c738db1501f29b0366c7b6d53ea11329870d139cadbc31",
     "evals.json": "b92b9a7cb6defcb8f4f039e55276346e035da6174d8fdea3f1d9aeba8995a429"
   }

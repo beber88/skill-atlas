@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-lead-magnet-fit",
   "title": "Lead Magnet Fit",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Create a useful resource that earns a qualified next conversation.",
+  "description": "Create a resource that earns a qualified next conversation.",
+  "promise": "Create a useful resource that earns a qualified next conversation.",
+  "problem": "A download is useful when it helps the right person do something they care about. This workflow builds the resource and its follow-through together.",
   "trigger": "The user wants a lead magnet or gated resource.",
   "output": "A resource outline or draft plus a distribution brief",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "d807e0e806f3939f250abf8c102918f251b1b5972d785a9f059d57a6eee2c566",
-    "SKILL.md": "5a582740676b0efced107e9d2990e0cfd633b1ee46b421170a87239ee1f68bf1",
+    "README.md": "d4a10b57661ab061d160528567246abb503680ed401b6678d28cadb2fc645e16",
+    "SKILL.md": "3b350a7a5dd20a182ea6b13168f3d6e54319280497f446136de66c973043737b",
     "agents/openai.yaml": "9f97d01dca6000776ff112799e4789cdc543aaa5d079567961294f9da83ef70f",
     "evals.json": "e0b5dd93d2b1cca0b5069dadfa7095fbf0908089115d36d82c3d91a35c08490c"
   }

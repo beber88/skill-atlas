@@ -1,10 +1,10 @@
 ---
 name: atlas-internal-decision-note
-description: "Write internal communication that makes the decision and next action clear. Use when the user needs an update, announcement, decision memo, or internal message."
+description: "Write internal communication that makes the decision and next action clear. Use when the user needs an update, announcement, decision memo, or internal message. Returns: A ready-to-review internal communication."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: documents
 ---
 

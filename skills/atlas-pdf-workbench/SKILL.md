@@ -1,10 +1,10 @@
 ---
 name: atlas-pdf-workbench
-description: "Handle PDFs with attention to both extracted text and the rendered page. Use when the user needs PDF reading, creation, extraction, or page operations."
+description: "Handle PDFs with attention to both extracted text and the rendered page. Use when the user needs PDF reading, creation, extraction, or page operations. Returns: A usable PDF result or sourced extraction."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: documents
 ---
 

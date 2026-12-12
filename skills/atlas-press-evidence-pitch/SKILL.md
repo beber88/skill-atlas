@@ -1,10 +1,10 @@
 ---
 name: atlas-press-evidence-pitch
-description: "Turn a real development into a credible press story. Use when the user needs a press angle, announcement, or journalist pitch."
+description: "Turn a real development into a credible press story. Use when the user needs a press angle, announcement, or journalist pitch. Returns: A press brief and evidence-backed pitch draft."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

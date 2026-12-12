@@ -1,10 +1,10 @@
 ---
 name: atlas-module-flow-map
-description: "Make a repository's feature flows and boundaries visible. Use when the user wants a code flowchart or feature-oriented architecture review."
+description: "Make a repository's feature flows and boundaries visible. Use when the user wants a code flowchart or feature-oriented architecture review. Returns: A feature-flow map and architecture observations."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

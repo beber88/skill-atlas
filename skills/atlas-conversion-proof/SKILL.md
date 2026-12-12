@@ -1,10 +1,10 @@
 ---
 name: atlas-conversion-proof
-description: "Prove that a conversion event means what the business thinks it means. Use when the user needs conversion tracking implementation or debugging."
+description: "Prove that a conversion event means what the business thinks it means. Use when the user needs conversion tracking implementation or debugging. Returns: An event specification and evidence of the tested path."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

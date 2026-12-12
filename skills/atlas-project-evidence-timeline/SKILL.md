@@ -1,10 +1,10 @@
 ---
 name: atlas-project-evidence-timeline
-description: "Reconstruct a project's story without smoothing over uncertainty. Use when the user wants a project history or chronological report."
+description: "Reconstruct a project's story without smoothing over uncertainty. Use when the user wants a project history or chronological report. Returns: A sourced narrative timeline."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

@@ -1,10 +1,10 @@
 ---
 name: atlas-visual-composition
-description: "Create a static visual with a clear focal point and export target. Use when the user wants a poster, illustration layout, print, or static graphic."
+description: "Create a static visual with a clear focal point and export target. Use when the user wants a poster, illustration layout, print, or static graphic. Returns: A finished static visual or production-ready design file."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: design
 ---
 

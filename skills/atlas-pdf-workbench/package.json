@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-pdf-workbench",
   "title": "Pdf Workbench",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Documents",
-  "description": "Handle PDFs with attention to both extracted text and the rendered page.",
+  "description": "Get the PDF's content and the page right.",
+  "promise": "Handle PDFs with attention to both extracted text and the rendered page.",
+  "problem": "A PDF may mix selectable text, scanned pages, forms, and images. This workflow chooses the right operation and verifies the visible result.",
   "trigger": "The user needs PDF reading, creation, extraction, or page operations.",
   "output": "A usable PDF result or sourced extraction",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "c18a528d4f6e431b7913eb44221402b7c2f3604a6d515ba89a1ac50c484b2ee1",
-    "SKILL.md": "60f75f234c5a587f187fd1e3e9b5b4ad5ab996110155220d22bf64d7f0e3c39a",
+    "README.md": "8f8d608a2e9f75ae21b27a02160e28e082cba20b5099be8925f1ef15b815eb28",
+    "SKILL.md": "af2c2aa9089b803f703fffda1f7892f0fc8f9bf66838cedf23479f7616b8b985",
     "agents/openai.yaml": "c1f72c4940bee468be0859ee4925cdffa0f727d7550f03c39ee532aca152582d",
     "evals.json": "f88e82a6c5d655dcf64daf71d86056a22365b5ec4526807a846c298f7d5e70a8"
   }

@@ -1,10 +1,10 @@
 ---
 name: atlas-vault-command-runner
-description: "Make precise Obsidian CLI changes with verified targets. Use when the user requests a vault operation through the Obsidian CLI."
+description: "Make precise Obsidian CLI changes with verified targets. Use when the user requests a vault operation through the Obsidian CLI. Returns: A verified vault command result with exact targets."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

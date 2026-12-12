@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-backup-restore-proof",
   "title": "Backup Restore Proof",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Make a backup useful by proving what it can restore.",
+  "description": "Make the backup answer a recovery question.",
+  "promise": "Make a backup useful by proving what it can restore.",
+  "problem": "A backup becomes useful when you know what it contains and how it restores. This workflow records that evidence in an isolated verification path.",
   "trigger": "The user wants a local backup setup or restore verification.",
   "output": "A backup plan or tested restore receipt",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "ad1c06159b0d1b56cabfd9984b3449e91cc91080adde7bf42af475b928bd716e",
-    "SKILL.md": "48c849f4d4dba0cb106a1befb2481c43530f4dd9157860f28e7d977962c51967",
+    "README.md": "1f29fc01293921004f457051ac81157ee879cc8deabb7fb5050aa48e51af1e2f",
+    "SKILL.md": "7692787aaff3d211f24c6da7f962cf3cd2e20e04f68ffc8794c434baf9530370",
     "agents/openai.yaml": "7e701e199887c1d44e2a410972da22c29bfcdd413b5773ad68db6eb9d8d429b8",
     "evals.json": "e26e6855f7f6071589b5a843bd76fc1fe2864db15ee618d28f0eae7cad89a29e"
   }

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-vault-markdown",
   "title": "Vault Markdown",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Write Obsidian notes that link and render correctly.",
+  "description": "Write notes that belong in your vault.",
+  "promise": "Write Obsidian notes that link and render correctly.",
+  "problem": "A useful note should fit the way you already name, link, and find things. Vault Markdown uses those conventions to make the result ready to keep.",
   "trigger": "The user requests Obsidian Markdown, properties, callouts, or wikilinks.",
   "output": "An Obsidian-ready note with clear source boundaries",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "4df634b4e3d2ffc9c6c0f878cb08de20ebfe6348de1f03c73f6278f933066a43",
-    "SKILL.md": "dd3e94dcd8205dd53760a18bbfc393218cf022e1657ba415b0e34c663acb2656",
+    "README.md": "5ce530b16983cbbb7f6eba7cadbfb625a983172352eae9bba00cc923b3c173bb",
+    "SKILL.md": "78be48ea26e05c7320416db56d44af92e58f8a80c6470c1fd8d1605ae1bef53f",
     "agents/openai.yaml": "9d4d4fed09e1dd347c0af978889854c42ff95386aeec10382f0ea23296591660",
     "evals.json": "bdc8f84c38098a98cd8d986d8e19e86fd7f43b792b19f8d6e6061e3d989138d3"
   }

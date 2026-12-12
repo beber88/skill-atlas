@@ -1,10 +1,10 @@
 ---
 name: atlas-vault-markdown
-description: "Write Obsidian notes that link and render correctly. Use when the user requests Obsidian Markdown, properties, callouts, or wikilinks."
+description: "Write Obsidian notes that link and render correctly. Use when the user requests Obsidian Markdown, properties, callouts, or wikilinks. Returns: An Obsidian-ready note with clear source boundaries."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: knowledge
 ---
 

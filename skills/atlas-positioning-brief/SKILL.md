@@ -1,10 +1,10 @@
 ---
 name: atlas-positioning-brief
-description: "Explain who the product is for and why its difference matters. Use when the user wants positioning, messaging, or a product-marketing brief."
+description: "Explain who the product is for and why its difference matters. Use when the user wants positioning, messaging, or a product-marketing brief. Returns: A positioning brief and message hierarchy."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

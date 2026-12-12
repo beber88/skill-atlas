@@ -1,10 +1,10 @@
 ---
 name: atlas-search-foundations
-description: "Prioritize search problems using crawl, content, and business evidence. Use when the user requests an SEO audit of a site or page set."
+description: "Prioritize search problems using crawl, content, and business evidence. Use when the user requests an SEO audit of a site or page set. Returns: An evidence-linked SEO audit and action backlog."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

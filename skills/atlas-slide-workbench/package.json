@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-slide-workbench",
   "title": "Slide Workbench",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Documents",
-  "description": "Build editable slides whose story and layout survive export.",
+  "description": "Build slides people can read and your team can edit.",
+  "promise": "Build editable slides whose story and layout survive export.",
+  "problem": "A presentation has to hold together as a story and as an editable file. This workflow checks both before calling the deck finished.",
   "trigger": "The user needs a PPTX or POTX deck created, read, or edited.",
   "output": "An editable presentation and render verification",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "17258d1fba2293de657ab9e733f11b03a1394305232c20392ec66db8985e3f88",
-    "SKILL.md": "3213845137ffcc814c20e96f21a61c0bc5962c851227779570aec9f69a0d80d4",
+    "README.md": "6a13f406cb447d2bb1fd8580be7e1d0d1e7374091b99c8854ea28d153b760c09",
+    "SKILL.md": "d27f58a6eb32492b3644bb3504bb8e3c675165f7f96a92e52bd03d9057a6f1c5",
     "agents/openai.yaml": "4276040d06e2808f49ab4723e1c46bef20eb962ee777fcbed0f481822045d678",
     "evals.json": "a44bcbe5d659d8630fcc6f0f5df607a8b58ed7acfa6db7d3398da4807e25545d"
   }

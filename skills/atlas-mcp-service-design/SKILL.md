@@ -1,10 +1,10 @@
 ---
 name: atlas-mcp-service-design
-description: "Expose an integration through a small, well-defined MCP tool surface. Use when the user wants an MCP server or a tool integration designed or built."
+description: "Expose an integration through a small, well-defined MCP tool surface. Use when the user wants an MCP server or a tool integration designed or built. Returns: An MCP server or implementation specification with contract tests."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

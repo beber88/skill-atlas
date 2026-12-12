@@ -1,10 +1,10 @@
 ---
 name: atlas-referral-mechanics
-description: "Design a referral program that rewards real customer value. Use when the user wants a referral or advocacy program."
+description: "Design a referral program that rewards real customer value. Use when the user wants a referral or advocacy program. Returns: A referral-program specification."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

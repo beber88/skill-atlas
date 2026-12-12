@@ -1,10 +1,10 @@
 ---
 name: atlas-change-impact-map
-description: "Explain what a diff can break beyond the edited lines. Use when the user wants change-impact analysis or a diff walkthrough."
+description: "Explain what a diff can break beyond the edited lines. Use when the user wants change-impact analysis or a diff walkthrough. Returns: A change-impact memo linked to the diff."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

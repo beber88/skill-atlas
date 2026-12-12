@@ -1,10 +1,10 @@
 ---
 name: atlas-plan-execution
-description: "Execute an existing plan while keeping status tied to evidence. Use when the user supplies an implementation plan and asks to carry it out."
+description: "Execute an existing plan while keeping status tied to evidence. Use when the user supplies an implementation plan and asks to carry it out. Returns: An executed plan with completion receipts and remaining work."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

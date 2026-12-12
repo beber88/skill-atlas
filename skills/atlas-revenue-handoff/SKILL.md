@@ -1,10 +1,10 @@
 ---
 name: atlas-revenue-handoff
-description: "Find where revenue work loses ownership or information. Use when the user wants a revenue operations process or funnel audit."
+description: "Find where revenue work loses ownership or information. Use when the user wants a revenue operations process or funnel audit. Returns: A revenue process map and prioritized fixes."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

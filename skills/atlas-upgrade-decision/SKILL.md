@@ -1,10 +1,10 @@
 ---
 name: atlas-upgrade-decision
-description: "Make a paid upgrade understandable at the moment it matters. Use when the user needs paywall or upgrade-flow design."
+description: "Make a paid upgrade understandable at the moment it matters. Use when the user needs paywall or upgrade-flow design. Returns: An upgrade-flow specification and copy."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-vault-command-runner",
   "title": "Vault Command Runner",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Make precise Obsidian CLI changes with verified targets.",
+  "description": "Make the exact vault change you intended.",
+  "promise": "Make precise Obsidian CLI changes with verified targets.",
+  "problem": "Similar note titles and guessed command flags can send a vault operation to the wrong place. This workflow resolves the vault and target before making a change.",
   "trigger": "The user requests a vault operation through the Obsidian CLI.",
   "output": "A verified vault command result with exact targets",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "5aaf9c9a04fbf768f0448b3db45351910b5cd8acaad8b38a5738aaf9a079f02d",
-    "SKILL.md": "122af72b1dc4d9582c3ec20f9d52a8a837472b71d9e1281d978b66d7044210b2",
+    "README.md": "94e1404761c255db84d27af92beca482854cd86ae1cb824dd3e8e766a3ee7547",
+    "SKILL.md": "1558285cdb0ccd81351dfa1b1df30077796713c6f93c5dfbc0404bec17e08045",
     "agents/openai.yaml": "28e295676d19f940e3272a3c5be619bed75b77bc926d7b2fd456d8a484c30dc7",
     "evals.json": "1449172b9d3f4859ad34d1ee16c6b328022cfdf45cdb7236cb97fd2002536fc8"
   }

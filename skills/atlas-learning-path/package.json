@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-learning-path",
   "title": "Learning Path",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Find a learning path that matches the user's actual task.",
+  "description": "Learn the part that helps you do the job next.",
+  "promise": "Find a learning path that matches the user's actual task.",
+  "problem": "A useful learning path begins with the task you need to perform. This workflow orders current official resources around that practical payoff.",
   "trigger": "The user asks how to learn a tool, product, or technical capability.",
   "output": "A current learning path with source links and exercises",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "ba7f731a9b0120c55014f6787b598e735aed97c4c4cfab7bc6df1809efeace05",
-    "SKILL.md": "f01a943461c4627305668a35d5ada1328002e91503fefc1ba1edab6f0996b093",
+    "README.md": "d1324d0cab0234e380c5ba1a994a30bbd1d0af529b4af6efcb171ff6db7ec545",
+    "SKILL.md": "b7854c26eefb62b4164bf1529a3e65aa6aadee9ed2d4574397e8a9e0946cddb8",
     "agents/openai.yaml": "39919ee0dff012e24c64ca490696e6a97f4c0c64b1d58df18a0828dbd278aaac",
     "evals.json": "6199592e16ff0fc23f37efd5eb25e3c45f36cf8dc05dfc9b8d93f60d0f11472f"
   }

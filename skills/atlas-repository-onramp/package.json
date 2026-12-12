@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-repository-onramp",
   "title": "Repository Onramp",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Give a new contributor a safe first path through a repository.",
+  "description": "Give the new contributor a first path through the project.",
+  "promise": "Give a new contributor a safe first path through a repository.",
+  "problem": "An onboarding guide helps most when a newcomer can finish a real, bounded task. This workflow connects setup, code ownership, and verification.",
   "trigger": "The user wants developer onboarding for an existing project.",
   "output": "A contributor guide and first-task walkthrough",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "ebe9b1084e5408811ce36229d248d2ce541848faa960396d440f0e3aaab752a2",
-    "SKILL.md": "d5cfa9867951786e44415894e0f9929e641f6d8b5f93d1b67f996170cd462979",
+    "README.md": "5d76abecb8f865bd86f2a22224b5c17ba1c38d87df48d4133bfee5ed4d8dcbbd",
+    "SKILL.md": "5a22f45023b59e07cb7fd030825da9737b38d5dc628649de7b3a5cace03581ee",
     "agents/openai.yaml": "441921e81f5853dcb2d1e6f7b6b055f27bc48b48f2e8fb78d060d7b0a255b578",
     "evals.json": "648f4ddd23b4c0b1ef7256ca0fa742c5174408cc3b5fcb33fb98529d11a4db4a"
   }

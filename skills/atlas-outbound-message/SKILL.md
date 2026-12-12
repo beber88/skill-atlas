@@ -1,10 +1,10 @@
 ---
 name: atlas-outbound-message
-description: "Write a relevant cold email with one credible reason to reply. Use when the user requests a cold outreach draft or sequence."
+description: "Write a relevant cold email with one credible reason to reply. Use when the user requests a cold outreach draft or sequence. Returns: A draft sequence with source notes and a stop condition."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

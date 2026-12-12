@@ -1,10 +1,10 @@
 ---
 name: atlas-buyer-decision-friction
-description: "Use buyer psychology to clarify a decision without deceptive pressure. Use when the user asks how to improve choice architecture, motivation, or trust."
+description: "Use buyer psychology to clarify a decision without deceptive pressure. Use when the user asks how to improve choice architecture, motivation, or trust. Returns: A decision-friction analysis and testable design changes."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

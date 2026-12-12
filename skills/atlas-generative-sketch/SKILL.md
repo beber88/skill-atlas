@@ -1,10 +1,10 @@
 ---
 name: atlas-generative-sketch
-description: "Create a reproducible generative artwork with intentional parameters. Use when the user requests art made with code or an interactive generative sketch."
+description: "Create a reproducible generative artwork with intentional parameters. Use when the user requests art made with code or an interactive generative sketch. Returns: A working generative sketch and reproducible seed notes."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: design
 ---
 

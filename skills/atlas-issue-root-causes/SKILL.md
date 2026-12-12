@@ -1,10 +1,10 @@
 ---
 name: atlas-issue-root-causes
-description: "Turn an issue backlog into a small set of fixable causes. Use when the user wants issue triage or backlog clustering."
+description: "Turn an issue backlog into a small set of fixable causes. Use when the user wants issue triage or backlog clustering. Returns: A root-cause backlog map and prioritized repair queue."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

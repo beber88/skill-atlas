@@ -1,10 +1,10 @@
 ---
 name: atlas-architecture-explorer
-description: "Turn an architecture map into a useful exploration interface. Use when the user wants to view or build an interactive repository map."
+description: "Turn an architecture map into a useful exploration interface. Use when the user wants to view or build an interactive repository map. Returns: A usable map viewer or a clear viewer specification."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

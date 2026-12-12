@@ -1,10 +1,10 @@
 ---
 name: atlas-repository-onramp
-description: "Give a new contributor a safe first path through a repository. Use when the user wants developer onboarding for an existing project."
+description: "Give a new contributor a safe first path through a repository. Use when the user wants developer onboarding for an existing project. Returns: A contributor guide and first-task walkthrough."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

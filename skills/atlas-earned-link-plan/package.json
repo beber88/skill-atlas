@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-earned-link-plan",
   "title": "Earned Link Plan",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Find reasons another site would genuinely reference your work.",
+  "description": "Give another publisher a real reason to reference your work.",
+  "promise": "Find reasons another site would genuinely reference your work.",
+  "problem": "A relevant citation starts with an asset worth pointing to. This workflow finds the original evidence, tool, or explanation you can contribute.",
   "trigger": "The user needs a link-building strategy or outreach asset.",
   "output": "An asset-led link plan and sourced outreach shortlist",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "3bddda12e07174a312a3f19207ca1137321a57af0d29ca1c2f4b40ebfae278a4",
-    "SKILL.md": "794931a923ff534c333fa94c8efb95f35c0802f97ea831fe9c79d951f1caced0",
+    "README.md": "c0f9b69c72a5a7e06520f9839b1b6d30fc4b067af894f5e49f46611cbf6d9c49",
+    "SKILL.md": "036efe8369f5b1b1b143edc05dd4b03de0f88044375627dba95739214ddac898",
     "agents/openai.yaml": "69291d8cf42352fa9075a12238d454e5b3f94dfbd4500d3e62986436e9db6771",
     "evals.json": "8e1b92272fdee016dafb7e582fdb88c3ac26cdc5295309273dfb160a1656d62f"
   }

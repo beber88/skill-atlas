@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-past-work-retrieval",
   "title": "Past Work Retrieval",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Knowledge",
-  "description": "Find the earlier decision without reading every past conversation.",
+  "description": "Find the earlier decision with enough context to trust it.",
+  "promise": "Find the earlier decision without reading every past conversation.",
+  "problem": "Past work often contains the answer, but its date and later changes matter. This workflow narrows the search before reading the relevant record.",
   "trigger": "The user asks about prior work or a previous decision.",
   "output": "A sourced answer about past work",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "4c4f95449eea5c10c71b092ebbacd52f07fdb6b06eb7b2d948034e7cebcbf4de",
-    "SKILL.md": "96d22dab2affa16e7973a9ac6b5ccae844eace00a9dd784a606aa730e456630d",
+    "README.md": "e7353b9dea7f3aea7d8b21818487a0dd08193b8e4f8f428921fdb2ff7b96da20",
+    "SKILL.md": "1ff4dbd371dd9c1789ab6f9c22b1ba0cda594a88419320dfa89816a9ab9abc5f",
     "agents/openai.yaml": "b066d082cf597e429d9b7d7c1a7cd912606e96afe283880ceaf76d1f0f8d5ea9",
     "evals.json": "19aed8ea655420caf57bf974e497f7b49934a384c83dc8b2e69d2881a4055677"
   }

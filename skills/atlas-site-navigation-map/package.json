@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-site-navigation-map",
   "title": "Site Navigation Map",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Organize pages around user journeys and maintainable ownership.",
+  "description": "Organize the site around what visitors came to do.",
+  "promise": "Organize pages around user journeys and maintainable ownership.",
+  "problem": "An internal org chart rarely makes the best navigation. This workflow builds page relationships from user tasks and actual content.",
   "trigger": "The user needs a sitemap, navigation, or website information architecture.",
   "output": "A sitemap and navigation rationale",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "223f419e77ce26756b5af21a04f118a800109eeea84ad22f08bac7cffb69ff10",
-    "SKILL.md": "fdfeac8731b5c47f635304893baddce5f92ba6205f0312ac6356a129d08d4be2",
+    "README.md": "41bec246aa9b756dc4de0585e600f4ff5fd1de2b3e621b8671917ff131ac9893",
+    "SKILL.md": "a7877399a90bea4d64279792a0b3297ddbfd2c3d02b6b16f879a6b6de2ef21f2",
     "agents/openai.yaml": "4e0d167a943c5d4c79bd74cad5c5c62ed63f357c30d2022e8abac7b7d8ab096b",
     "evals.json": "1cf6bf9c4a3f05088e3f5c8bc75c8a5c6cf6f797827fd726fefd3b278567ff33"
   }

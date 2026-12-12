@@ -1,10 +1,10 @@
 ---
 name: atlas-slide-workbench
-description: "Build editable slides whose story and layout survive export. Use when the user needs a PPTX or POTX deck created, read, or edited."
+description: "Build editable slides whose story and layout survive export. Use when the user needs a PPTX or POTX deck created, read, or edited. Returns: An editable presentation and render verification."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: documents
 ---
 

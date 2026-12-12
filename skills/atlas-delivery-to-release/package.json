@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-delivery-to-release",
   "title": "Delivery To Release",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Carry a software change through a verified release boundary.",
+  "description": "Carry the change through the release boundary.",
+  "promise": "Carry a software change through a verified release boundary.",
+  "problem": "Local correctness and a live release are different milestones. This workflow plans the migration, recovery, and readback needed to connect them.",
   "trigger": "The user authorizes implementation and a release or deployment.",
   "output": "A change and release receipt tied to a commit",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "ce288e4975874ced3e89a87b1afe51ffff78a893a3a3bdb294acb8b3a0182452",
-    "SKILL.md": "5b0f2b63d1e06d477b180773f769ff0a5084654910279c3db813baeed198b105",
+    "README.md": "19937b4d1f8a115c6cece13a535634988b3157348506110480c0c6bc6da46889",
+    "SKILL.md": "e3b885ace1a51ccb0445b8e6259477050d811680a55cbc9a501bd1c988750878",
     "agents/openai.yaml": "71b5b02200cd8a5ca8c18c6071fe2e2cf692973cf967fc2ae11458d91e80e434",
     "evals.json": "ed0c2da0e61a15eb4844a51ea14cce474cf92093802cf68f77fcefc6c97e7a8e"
   }

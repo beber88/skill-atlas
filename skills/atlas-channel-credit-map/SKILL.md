@@ -1,10 +1,10 @@
 ---
 name: atlas-channel-credit-map
-description: "Explain channel contribution without pretending attribution is causality. Use when the user needs attribution design or a cross-channel contribution review."
+description: "Explain channel contribution without pretending attribution is causality. Use when the user needs attribution design or a cross-channel contribution review. Returns: An attribution map with model limits and decision use."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

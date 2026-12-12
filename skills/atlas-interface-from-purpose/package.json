@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-interface-from-purpose",
   "title": "Interface From Purpose",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Design",
-  "description": "Build a distinctive interface from the product's purpose and user action.",
+  "description": "Give the product a visual direction with a job to do.",
+  "promise": "Build a distinctive interface from the product's purpose and user action.",
+  "problem": "A distinctive UI needs its layout and interaction states to serve the product's primary task. This workflow develops the direction and checks its behavior.",
   "trigger": "The user wants a new UI or a substantial visual direction.",
   "output": "A working interface with a coherent visual rationale",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "aafdea8efaaa0ea8268f7e8a91d81c09f95712c6697600c7a2a57e5a5a2daae2",
-    "SKILL.md": "c929f8225c20dd5288abe3d3e4631bf5b5aaeeda20641902020948b8a6b5110e",
+    "README.md": "f10e6b383a5583822052808302c9d4d1c044a1944afc383cf9a4767dd600c134",
+    "SKILL.md": "79399afe77b3a96ba3d10f0a20fc46f18994873e0845f7f8f4f66404a4139288",
     "agents/openai.yaml": "e33914a346ed0f72067c2407ad4926530ca5f0ee5ff012f85e0505bb4f935274",
     "evals.json": "0b93a97af03b42594f9639434bb6c1db1b5b1d2856873f4620f8bc29719f65d1"
   }

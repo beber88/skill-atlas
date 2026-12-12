@@ -1,10 +1,10 @@
 ---
 name: atlas-paid-media-review
-description: "Turn paid-media data into a prioritized campaign decision. Use when the user requests a paid advertising audit, plan, or optimization."
+description: "Turn paid-media data into a prioritized campaign decision. Use when the user requests a paid advertising audit, plan, or optimization. Returns: A campaign review with proposed changes and measurement windows."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

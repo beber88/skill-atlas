@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-brand-application",
   "title": "Brand Application",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Design",
-  "description": "Apply the supplied brand consistently across an artifact.",
+  "description": "Make the artifact feel like the approved brand.",
+  "promise": "Apply the supplied brand consistently across an artifact.",
+  "problem": "Brand consistency depends on how type, color, assets, and voice behave in real content. This workflow applies the supplied rules to that content.",
   "trigger": "The user provides brand guidelines or asks to apply an existing brand.",
   "output": "A branded artifact and concise consistency check",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "4194f8ac7c754b6926ee6e1f8807b8b13b78eed02ee611f095b1259eea36fe5c",
-    "SKILL.md": "9cc870e3b501037206a04e47cb953995953065a38583adb665d1ee4105f21b1d",
+    "README.md": "ef90e244eccad60aa8fbf84d85040398a3fbe8e0a9d38493277f9452e3a900c1",
+    "SKILL.md": "2e233fd035797f0a8f88478b759d40b8c00241cb034ee874eaefd59360f496cd",
     "agents/openai.yaml": "6e16e8d1233a2db4379b224f4feacb9d0987e7c626e8b43a078a5ccf3508f963",
     "evals.json": "2427015347308a9eef40afef92c9b9e68ad4fd8c578abd705ceb22843e63e8d4"
   }

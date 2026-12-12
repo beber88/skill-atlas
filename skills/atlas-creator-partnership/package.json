@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-creator-partnership",
   "title": "Creator Partnership",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Evaluate creator fit beyond follower counts.",
+  "description": "Choose a creator for audience fit and a useful outcome.",
+  "promise": "Evaluate creator fit beyond follower counts.",
+  "problem": "Follower counts leave out the audience's interests and the creator's real influence on a decision. This workflow examines fit and deliverables.",
   "trigger": "The user needs creator selection, a sponsorship brief, or partnership evaluation.",
   "output": "A creator-fit scorecard and campaign brief",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "354674d828c60ed2414a40ccc3458f29126b0d7ed0b7497aa70873f6a227712c",
-    "SKILL.md": "f26453cc3cbf31a48395762e0da84c302c43ea57eb9f109628675d96675d40fe",
+    "README.md": "88fa349c428310dea7e50a09e742c5baa8c8cae470209e85499584d7cdffadeb",
+    "SKILL.md": "c53d4fd0bef54b279ec3f6f66358d19e56f7f83b6cd006402e7bc3cc04ae1e1a",
     "agents/openai.yaml": "186f0a72ec0c53ec35d2636e5fa07823124f7b95e3787baa9f2fb0bdb9682d95",
     "evals.json": "5182bb3b8b7b91ed3494260e2c6faed6241950e3dcc926c4136e5fdcf7736ac9"
   }

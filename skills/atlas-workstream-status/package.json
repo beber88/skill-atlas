@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-workstream-status",
   "title": "Workstream Status",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Productivity",
-  "description": "Make parallel work visible without inventing coordination.",
+  "description": "Make handoffs and blockers visible across the work.",
+  "promise": "Make parallel work visible without inventing coordination.",
+  "problem": "A standup helps when it clarifies ownership and dependencies. This workflow ties reported progress to the relevant branches, tasks, and receipts.",
   "trigger": "The user requests a standup across authorized workstreams or contributors.",
   "output": "A workstream status note with source freshness",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "4830500802de68e9b35cd8b7d4c1eeb64a54b3ed9888cdb0e99898a566e79340",
-    "SKILL.md": "86515d0e080944d4f3698e2e190f3e643823529585a5073c8f147143804b8830",
+    "README.md": "d8a7e7a5c2d38d70fdeb74600a6a23f2ddb46712d28df5c5c49ce855c0152f67",
+    "SKILL.md": "25dd823392d1d0a06cb951474b9263f3a3742b6c3213c1cd4546287328883dba",
     "agents/openai.yaml": "145a282928ecf2bb903624eb4fb660e4d4f3da4c8d877470e3ae0362460b2c0a",
     "evals.json": "c14627ed69f90bb6f7a935459c73d54c86157086feb73a96a88e2ce48fe96bfb"
   }

@@ -1,10 +1,10 @@
 ---
 name: atlas-experiment-decision
-description: "Design an experiment that can change a decision. Use when the user needs an A/B test hypothesis, measurement plan, or result review."
+description: "Design an experiment that can change a decision. Use when the user needs an A/B test hypothesis, measurement plan, or result review. Returns: An experiment brief or evidence-limited decision memo."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

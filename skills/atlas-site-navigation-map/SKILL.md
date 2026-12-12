@@ -1,10 +1,10 @@
 ---
 name: atlas-site-navigation-map
-description: "Organize pages around user journeys and maintainable ownership. Use when the user needs a sitemap, navigation, or website information architecture."
+description: "Organize pages around user journeys and maintainable ownership. Use when the user needs a sitemap, navigation, or website information architecture. Returns: A sitemap and navigation rationale."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

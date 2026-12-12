@@ -1,10 +1,10 @@
 ---
 name: atlas-brand-application
-description: "Apply the supplied brand consistently across an artifact. Use when the user provides brand guidelines or asks to apply an existing brand."
+description: "Apply the supplied brand consistently across an artifact. Use when the user provides brand guidelines or asks to apply an existing brand. Returns: A branded artifact and concise consistency check."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: design
 ---
 

@@ -1,57 +1,70 @@
 # Video Story Brief
 
-**Turn one audience insight into a producible video story.**
+## Give the video one message people can follow.
 
-An independently authored workflow package from [Skill Atlas](https://github.com/beber88/skill-atlas). Version `0.1.0-alpha.1` · Growth · MIT.
+A video brief needs a reason to watch and a feasible path to production. This workflow connects the story to shots, proof, captions, and timing.
 
-## When it helps
+**Designed to deliver:** a video script with shot and asset lists.
 
-The user needs a video concept, script, or production brief.
+[Download this skill](https://github.com/beber88/skill-atlas/releases/download/v0.1.0-alpha.2/atlas-video-story-brief.zip) · [Find your next workflow](https://github.com/beber88/skill-atlas/blob/main/docs/CATALOG.md)
 
-## What you get
+Skill Atlas · `atlas-video-story-brief` · `0.1.0-alpha.2` · Growth · MIT · Alpha
 
-A video script with shot and asset lists.
+## Put it to work
+
+Copy this brief into an agent that has the skill installed, then attach the relevant sources or target:
+
+> Write a 30-second product video brief with a hook, story beats, shot list, authorized assets, captions, and a clear next action.
+
+The brief is illustrative. The output is a delivery contract, not a claim that this task has already been run.
+
+## How the workflow approaches the job
 
 1. Define the viewer, viewing context, and single message.
 2. Write the hook, story beats, proof, and next action.
 3. Specify shots, voice, captions, assets, and timing.
 4. Review the script for production feasibility and factual claims.
 
-## Try it
+## Choose it for this situation
 
-> Help me turn one audience insight into a producible video story.
+The user needs a video concept, script, or production brief.
 
-This is a usage brief, not a recorded successful run. Synthetic example: work on a small fictional project called Juniper, using only supplied files and clearly labeled sample data.
+A neighboring request to route elsewhere: a request to generate a static promotional image.
 
-## Install this package
+## Install one useful workflow
 
-From a checked-out Skill Atlas repository:
+From a checked-out [Skill Atlas repository](https://github.com/beber88/skill-atlas):
 
 ```sh
 python3 tools/atlas.py install atlas-video-story-brief --dest ./local-skills
 ```
 
-Review the package, then choose your agent's skill directory as `--dest` if you want to activate it. Existing destinations are never overwritten. The ZIP release also contains this package as one top-level directory.
+Review the files, then choose the skill directory used by your host as `--dest`. The installer verifies package bytes and refuses existing destinations. The download above contains this package as one top-level directory; see [installation guidance](https://github.com/beber88/skill-atlas/blob/main/docs/INSTALL.md) before activating it.
 
-## Automatic selection
+## Know what is checked
 
-The `SKILL.md` description defines the trigger and `agents/openai.yaml` permits implicit invocation. Hosts that support skill discovery can consider it without an exact-name command. Discovery, available tools, context, and the host determine actual routing; this package does not install global agent policy.
+| Included | Current status |
+|---|---|
+| Trigger, domain steps and delivery contract | Written for this workflow |
+| File integrity, discovery metadata and ZIP structure | Checked by repository validation |
+| Model routing and real-task success | Not yet behaviorally evaluated |
+| Four cases in `evals.json` | Authored evaluation briefs |
+| External runtime or connector | Supplied by your host when available |
 
-## Quality status
+The description helps a supporting agent consider this workflow from the conversation, without an exact-name command. Actual selection depends on the host, its available catalog, and context. [See the evaluation method](https://github.com/beber88/skill-atlas/blob/main/docs/EVALUATION.md).
 
-Alpha. Structure, file integrity, package boundaries, and installer behavior are checked by the repository validation tools. The four cases in `evals.json` are authored evaluation briefs; model routing, task success, and superiority over another skill have **not** been demonstrated. See [evaluation guidance](https://github.com/beber88/skill-atlas/blob/main/docs/EVALUATION.md).
-
-## Limits
+## Checks that matter for this task
 
 - Do not claim footage exists when it is planned.
 - Use authorized audio and imagery.
 - Check captions and accessible viewing.
-- Tool-dependent work needs the relevant runtime or connector; this package provisions none.
 
-## Provenance
+## Keep the collection within reach
 
-New instruction text and evaluation briefs authored for Skill Atlas, maintained by [beber88](https://github.com/beber88). Capability inspiration: [video](https://github.com/coreyhaines31/marketingskills). No upstream instruction files, scripts, assets, logos, or private project data are included. This is not an upstream release or an endorsement by the original project.
+If Video Story Brief belongs in your work, [star Skill Atlas](https://github.com/beber88/skill-atlas) to bookmark the collection. Tried it? Share a reproducible result with private data removed so the next revision can improve an actual task.
 
-## License
+## Authorship and license
 
-[MIT](LICENSE), covering the original files in this package. Third-party tools and services retain their own terms.
+The instruction text, descriptions and evaluation briefs were newly authored for Skill Atlas with AI assistance, maintained by [beber88](https://github.com/beber88). Capability inspiration: [video](https://github.com/coreyhaines31/marketingskills). No upstream instruction files, scripts, assets or logos are included. Original projects retain their authorship and brands; this is an independent collection.
+
+[MIT](LICENSE) covers the original files in this package. Third-party tools and services retain their own terms.

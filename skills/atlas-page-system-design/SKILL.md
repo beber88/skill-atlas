@@ -1,10 +1,10 @@
 ---
 name: atlas-page-system-design
-description: "Design scalable pages that each answer a real distinct question. Use when the user requests programmatic SEO or a templated page system."
+description: "Design scalable pages that each answer a real distinct question. Use when the user requests programmatic SEO or a templated page system. Returns: A page-system specification and reviewed sample."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

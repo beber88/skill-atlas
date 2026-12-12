@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-qualified-prospect-plan",
   "title": "Qualified Prospect Plan",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Build a prospecting process around evidence of fit.",
+  "description": "Put evidence of fit before the contact list.",
+  "promise": "Build a prospecting process around evidence of fit.",
+  "problem": "A large lead list can overwhelm the team with people who were never a good match. This workflow makes qualification rules visible and reviewable.",
   "trigger": "The user wants an ideal-customer list or lead qualification workflow.",
   "output": "A qualification rubric and sourced prospect queue",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "8b4d6d2c6f5b00d357a18a0e87f693aae46b461da232d9de80da837b2f36636f",
-    "SKILL.md": "3bfbd8df903cb80fa2b75876a65a61783fd3d2dd896e4485330b1bcf0f4c052a",
+    "README.md": "a92de27fd61a56ec340b11154fd6a32aaca6ccab1c07a22c6f57caadd61e3020",
+    "SKILL.md": "a8ff579d4a22a9adaee7f112c315340477e78e760597e414aea191a5cbacb2b2",
     "agents/openai.yaml": "1c3a897b7bcef10cf407fd969e3f1e8292021465c5e4a419d074a0e5b891a5df",
     "evals.json": "c14e9a9f6fbbc13615fb19bf6e07d50d70967c62595d06af073da277236670aa"
   }

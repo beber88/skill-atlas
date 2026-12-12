@@ -1,10 +1,10 @@
 ---
 name: atlas-growth-feedback-loop
-description: "Design a repeatable marketing loop with a useful stop condition. Use when the user wants a recurring growth process or feedback loop."
+description: "Design a repeatable marketing loop with a useful stop condition. Use when the user wants a recurring growth process or feedback loop. Returns: A loop specification with state and review rules."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-feature-delivery",
   "title": "Feature Delivery",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Engineering",
-  "description": "Deliver a scoped software change with evidence that it works.",
+  "description": "Turn the feature request into a change you can review.",
+  "promise": "Deliver a scoped software change with evidence that it works.",
+  "problem": "Finishing a software request means connecting the behavior to code and a relevant check. This workflow keeps that path visible from acceptance criteria to delivery.",
   "trigger": "The user asks to implement a feature or repair a bounded behavior.",
   "output": "A reviewable change with validation evidence",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "618d186ebc42fe2ce8f918736e32b44efa733d5a4732e7b92dc1d2802428c377",
-    "SKILL.md": "fcb30c0fb654caacd266774ff2dcb4f92b2d9c2249a8fbf3c55671ae7a9ca969",
+    "README.md": "ec89971eca6ab2a36e1e4e7b5af5515e27925469f096920a97b0005762a47b89",
+    "SKILL.md": "911df5374e56af54e63f811543279a169534689f9536d73a8fbdd2181f292811",
     "agents/openai.yaml": "d62268756a2b869bd441318020e70c550936397de56970bde0b7d2759439999f",
     "evals.json": "fd6fa711244646e7105ffa166b6b67bff70997b4855d5b8b47c7031181056e32"
   }

@@ -1,10 +1,10 @@
 ---
 name: atlas-competitor-evidence
-description: "Create a competitor profile that can be traced to evidence. Use when the user asks for a deep profile of a named competitor."
+description: "Create a competitor profile that can be traced to evidence. Use when the user asks for a deep profile of a named competitor. Returns: A dated competitor dossier with linked sources."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

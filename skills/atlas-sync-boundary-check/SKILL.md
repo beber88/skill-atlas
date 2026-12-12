@@ -1,10 +1,10 @@
 ---
 name: atlas-sync-boundary-check
-description: "Set up synchronization without mixing accounts or data scopes. Use when the user wants cloud sync setup, diagnosis, or verification."
+description: "Set up synchronization without mixing accounts or data scopes. Use when the user wants cloud sync setup, diagnosis, or verification. Returns: A sync configuration or diagnosis with a readback receipt."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

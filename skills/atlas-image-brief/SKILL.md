@@ -1,10 +1,10 @@
 ---
 name: atlas-image-brief
-description: "Turn a marketing message into a production-ready image brief. Use when the user needs a campaign image concept or image-generation brief."
+description: "Turn a marketing message into a production-ready image brief. Use when the user needs a campaign image concept or image-generation brief. Returns: An image brief and reviewed output when an image tool is available."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

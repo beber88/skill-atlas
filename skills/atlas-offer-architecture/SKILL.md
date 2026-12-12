@@ -1,10 +1,10 @@
 ---
 name: atlas-offer-architecture
-description: "Build an offer whose value and limits are easy to understand. Use when the user wants to create or improve a commercial offer."
+description: "Build an offer whose value and limits are easy to understand. Use when the user wants to create or improve a commercial offer. Returns: An offer brief with a delivery and claims contract."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: growth
 ---
 

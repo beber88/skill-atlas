@@ -1,10 +1,10 @@
 ---
 name: atlas-repository-map
-description: "Build a navigable architecture map from the actual code. Use when the user asks to understand an unfamiliar repository or its architecture."
+description: "Build a navigable architecture map from the actual code. Use when the user asks to understand an unfamiliar repository or its architecture. Returns: A repository map linked to inspected files."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: engineering
 ---
 

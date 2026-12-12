@@ -2,9 +2,11 @@
   "schema_version": 1,
   "name": "atlas-first-value-path",
   "title": "First Value Path",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "category": "Growth",
-  "description": "Shorten the path from signup to meaningful value.",
+  "description": "Help the new user reach the moment the product matters.",
+  "promise": "Shorten the path from signup to meaningful value.",
+  "problem": "Account creation is only the beginning of adoption. This workflow identifies first value and removes the avoidable steps before it.",
   "trigger": "The user wants product or service onboarding improvements.",
   "output": "An onboarding flow and activation measurement plan",
   "license": "MIT",
@@ -12,8 +14,8 @@
   "quality": "alpha-structural-checks-only",
   "files": {
     "LICENSE": "0687f344c9266409d740a8fe035e92f21ff4992e9e504e215ade1f30d89cef95",
-    "README.md": "82131fcaa4607b8948b3977d2c674d9c39b2562a9f08b91fea1d1571ecc9d48e",
-    "SKILL.md": "8915dbb80079b613822147a7a40a2329c9119afdee6daff3e8157ad0140ee323",
+    "README.md": "0c07a3a00d2b1c9278c0613185d35452badd09a6b5c44c1168b690dfd8b895fd",
+    "SKILL.md": "b3fe4163827009101eea2334c6f341b6ec786c1347ec64048b182e44650f8b2a",
     "agents/openai.yaml": "b6825ca15715dbb4aa0287450d1a2efe6364ecb9ba3a0b7a8d26e729e8ad5a72",
     "evals.json": "34ec46777e2bfc5e6623508e01dc6ec315695df3a1f5418b4ce4ed72567a5f6e"
   }

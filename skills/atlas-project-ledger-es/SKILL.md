@@ -1,10 +1,10 @@
 ---
 name: atlas-project-ledger-es
-description: "Keep a resumable project plan in Spanish. Use when the user requests Spanish planning files or continuity for a multi-step task."
+description: "Keep a resumable project plan in Spanish. Use when the user requests Spanish planning files or continuity for a multi-step task. Returns: A Spanish project ledger with task, findings, and progress files."
 license: MIT
 metadata:
   author: beber88
-  version: "0.1.0-alpha.1"
+  version: "0.1.0-alpha.2"
   category: productivity
 ---
 
